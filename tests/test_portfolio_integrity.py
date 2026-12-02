@@ -40,6 +40,50 @@ class PortfolioIntegrityTests(unittest.TestCase):
         self.assertTrue((ROOT / "assets" / "app.js").exists())
         self.assertTrue((ROOT / "mana-demo" / "index.html").exists())
 
+    def test_galleries_and_monographs_have_no_duplicates_and_files_exist(self):
+        if not shutil.which("node"):
+            self.skipTest("node required for JS evaluation")
+        js_probe = (
+            "const fs=require('fs'),vm=require('vm');"
+            "const c={window:{}};"
+            "vm.runInNewContext(fs.readFileSync(process.argv[1],'utf8')+';this.__o={IMG,T}',c);"
+            "const m={window:{}};"
+            "vm.runInNewContext(fs.readFileSync(process.argv[2],'utf8'),m);"
+            "console.log(JSON.stringify({IMG:c.__o.IMG,T:c.__o.T,M:m.window.MONOGRAPHS_DATA}));"
+        )
+        res = subprocess.run(
+            ["node", "-e", js_probe, str(ROOT / "assets" / "i18n.js"), str(ROOT / "assets" / "monographs-data.js")],
+            capture_output=True, text=True, encoding="utf-8", check=True,
+        )
+        data = json.loads(res.stdout)
+        retired_dups = {"n5-me-booth", "n5-play-b", "n5-play-c", "dojo-group-b", "rapscribe-3", "copilot-3", "archer-complete"}
+
+        for gkey, ids in data["IMG"].items():
+            self.assertEqual(len(ids), len(set(ids)), f"Duplicate IDs in IMG.{gkey}: {ids}")
+            self.assertFalse(retired_dups & set(ids), f"Retired visual duplicate in IMG.{gkey}: {retired_dups & set(ids)}")
+            for img_id in ids:
+                fpath = ROOT / "assets" / "img" / f"{img_id}.jpg"
+                self.assertTrue(fpath.exists() and fpath.stat().st_size > 2000, f"Missing/tiny gallery image {fpath}")
+
+        for lang, ldata in data["T"].items():
+            for item in ldata["proj"]["items"]:
+                imgs = item.get("images") or data["IMG"].get(item["id"], [])
+                self.assertEqual(len(imgs), len(set(imgs)), f"Duplicate IDs in {lang}.proj.{item['id']}: {imgs}")
+                self.assertFalse(retired_dups & set(imgs), f"Retired visual duplicate in {lang}.{item['id']}: {retired_dups & set(imgs)}")
+                for img_id in imgs:
+                    fpath = ROOT / "assets" / "img" / f"{img_id}.jpg"
+                    self.assertTrue(fpath.exists() and fpath.stat().st_size > 2000, f"Missing proj image {fpath}")
+
+        seen_mono_photos = {}
+        seen_ids = set()
+        for entry in data["M"]:
+            self.assertNotIn(entry["id"], seen_ids, f"Duplicate monograph ID {entry['id']}")
+            seen_ids.add(entry["id"])
+            for lang, rel in (entry.get("photos") or {}).items():
+                self.assertNotIn(rel, seen_mono_photos, f"Duplicate monograph photo {rel} on {entry['id']}/{lang}")
+                seen_mono_photos[rel] = (entry["id"], lang)
+                self.assertTrue((ROOT / rel).exists(), f"Missing monograph photo {rel}")
+
 
 if __name__ == "__main__":
     unittest.main()

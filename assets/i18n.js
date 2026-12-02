@@ -17,13 +17,11 @@ const IMG = {
   ],
   "rapscribe": [
     "rapscribe-1",
-    "rapscribe-2",
-    "rapscribe-3"
+    "rapscribe-2"
   ],
   "copilot": [
     "copilot-1",
-    "copilot-2",
-    "copilot-3"
+    "copilot-2"
   ],
   "lango": [
     "lango-1",
@@ -70,8 +68,9 @@ const IMG = {
   ],
   "archer": [
     "archer-menu",
+    "archer-shop",
     "archer-play",
-    "archer-complete"
+    "archer-victory"
   ],
   "traveltown": [
     "traveltown-1"
@@ -93,13 +92,12 @@ const IMG = {
   "event": [
     "n5-cert",
     "n5-me-banner",
-    "n5-me-booth",
+    "n5-standee",
     "n5-team-venue",
+    "n5-cosplay",
     "n5-booth-a",
     "n5-booth-b",
     "n5-play-a",
-    "n5-play-b",
-    "n5-play-c",
     "n5-arrive-a",
     "n5-arrive-b"
   ],
@@ -122,8 +120,7 @@ const IMG = {
     "dojo-organizers",
     "dojo-office",
     "dojo-break",
-    "dojo-group-a",
-    "dojo-group-b"
+    "dojo-group-a"
   ],
   "kid": [
     "root-01",
@@ -381,8 +378,7 @@ const T = {
           ],
           "images": [
             "rapscribe-1",
-            "rapscribe-2",
-            "rapscribe-3"
+            "rapscribe-2"
           ],
           "vsec": "rapscribe"
         },
@@ -411,8 +407,7 @@ const T = {
           ],
           "images": [
             "copilot-1",
-            "copilot-2",
-            "copilot-3"
+            "copilot-2"
           ],
           "vsec": "copilot"
         },
@@ -674,8 +669,9 @@ const T = {
           ],
           "images": [
             "archer-menu",
+            "archer-shop",
             "archer-play",
-            "archer-complete"
+            "archer-victory"
           ],
           "vsec": "commercial",
           "arch": [
@@ -1538,13 +1534,10 @@ const T = {
       "caps": {
         "n5-cert": "گواهی رسمی شتاب‌دهنده Negative Five / Xelerate VR — به نام سید ایمان منصوری",
         "n5-me-banner": "کنار بنر اختصاصی Neon Run روی غرفه رویداد",
-        "n5-me-booth": "کنار بنر Neon Run و لپ‌تاپ‌های نمایشی غرفه در سالن رویداد",
         "n5-team-venue": "همراه با اعضای تیم و کارت‌های شناسایی در سالن اصلی رویداد",
         "n5-booth-a": "غرفه Neon Run در کنار سایر غرفه‌ها",
         "n5-booth-b": "میز غرفه و لپ‌تاپ‌های آماده تست بازدیدکنندگان",
         "n5-play-a": "بازدیدکنندگان هنگام تست Neon Run روی لپ‌تاپ غرفه با راهنمایی تیم",
-        "n5-play-b": "راهنمایی بازدیدکنندگان هنگام تست زنده Neon Run روی لپ‌تاپ غرفه",
-        "n5-play-c": "تجربه بازی توسط بازدیدکننده کنار بنر غرفه و همراهی عضو تیم",
         "n5-arrive-a": "همراه با هم‌تیمی و کارت‌های رویداد مقابل ون کافه در محوطه بیرون سالن",
         "n5-arrive-b": "حضور در محوطه بیرونی رویداد مقابل ون کافه پیش از ورود به سالن",
         "note": "یادداشت دست‌نویس و امضاشده مریم خواجوی پس از تجربه بازی («خیلی اعتیادآور بود!»)",
@@ -1565,8 +1558,7 @@ const T = {
         "dojo-organizers": "تیم برگزاری و اساتید در حال هماهنگی با لپ‌تاپ روی سن کنار پرچم‌های پارک علم و فناوری",
         "dojo-office": "عکس یادگاری تیم و شرکت‌کنندگان در اتاق جلسات کارخانه نوآوری",
         "dojo-break": "میز چای و پذیرایی کنار بنرهای گیم دوجو در زمان استراحت بین بخش‌ها",
-        "dojo-group-a": "عکس یادگاری دسته‌جمعی شرکت‌کنندگان و برگزارکنندگان روی سن (نما ۱)",
-        "dojo-group-b": "عکس یادگاری پایانی همایش روی سن کارخانه نوآوری مشهد (نما ۲)",
+        "dojo-group-a": "عکس دسته‌جمعی یادگاری شرکت‌کنندگان، اساتید و تیم برگزاری روی سن کارخانه نوآوری",
         "root-01": "گواهینامه پایان دوره پیشگامان کامپیوتر ایران — مجتمع فنی دیباگران تهران (۱۳۸۹، ۳۰ ساعت، نمره عالی)",
         "root-02": "لوح تقدیر و یادبود پایان کلاس اول دبستان (اردیبهشت ۱۳۹۱، به نام سید محمد ایمان منصوری)",
         "root-03": "دو کارنامه رسمی زبان انگلیسی شکوه (سطوح J.H.5 و J.H.8، سال ۹۵–۹۶) — نمره ۹۵.۲۵٪ در هر دو",
@@ -1615,7 +1607,6 @@ const T = {
         "parsa-4": "بازی کودکانه پارسا — اتاق بازی با فوتبال‌دستی، منچ، میز کامپیوتر و مینی‌گیم‌ها",
         "archer-play": "آرش کمانگیر — نبرد موج ۲/۲ با تیراندازی کمان و مهارت‌های Bomb، Ice و Volley",
         "archer-menu": "آرش کمانگیر — منوی اصلی بازی (Campaign، Endless، About Us و فروشگاه)",
-        "archer-complete": "آرش کمانگیر — نبرد موج ۱/۱ با حضور کماندار دوم در برابر جادوگر شاخدار",
         "bus-1": "Bus Scape — الگوریتم مسیریابی هوشمند و تفکیک رنگی مسافران",
         "bus-2": "Bus Scape — حل پازل‌های ترافیکی و بهینه‌سازی جریان ایستگاه",
         "neon-menu": "Neon Run — منوی اصلی بازی، انتخاب حالت و فروشگاه ارتقا",
@@ -1632,10 +1623,12 @@ const T = {
         "auro-4": "AuroSocialEngine — شبکه گرافیکی هوشمند ایجنت‌ها (Cyber-Mesh Network)",
         "auro-5": "AuroSocialEngine — برنامه‌ریز کمپین‌های خودران ۲۴/۷",
         "zoho-5": "Zoho People — پورتال سلف‌سرویس پرسنل و حضور و غیاب",
-        "copilot-3": "Jet AI CoPilot — تکمیل خودران ماموریت با کد خروج ۰",
-        "rapscribe-3": "RapScribe-AI — استریم دوزبانه انگلیسی و آلمانی با میله صوتی فعال و موتور Gemini 3.8 Flash",
         "docfactory-1-fa": "Universal Doc Factory — خط لوله ۵ مرحله‌ای پژوهش زنده و راستی‌آزمایی ضد توهم",
-        "docfactory-2-fa": "Universal Doc Factory — موتور تایپوگرافی RTL و تولید همزمان PDF، Word و PowerPoint"
+        "docfactory-2-fa": "Universal Doc Factory — موتور تایپوگرافی RTL و تولید همزمان PDF، Word و PowerPoint",
+        "n5-standee": "کنار استند رسمی شتاب‌دهنده Negative Five در محوطه ورودی رویداد",
+        "n5-cosplay": "همراه با هم‌تیمی و کاسپلیرهای بازی‌های مطرح در سالن نمایشگاه Negative Five",
+        "archer-shop": "آرش کمانگیر — فروشگاه تجهیزات و ارتقای کمان و زره (Iron Bow / Wooden Bow / Craft)",
+        "archer-victory": "آرش کمانگیر — صفحه پیروزی پایان مرحله ۲ با ۳ ستاره و دریافت جایزه"
       }
     },
     "resume": {
@@ -1894,8 +1887,7 @@ const T = {
           ],
           "images": [
             "rapscribe-1",
-            "rapscribe-2",
-            "rapscribe-3"
+            "rapscribe-2"
           ],
           "vsec": "rapscribe"
         },
@@ -1924,8 +1916,7 @@ const T = {
           ],
           "images": [
             "copilot-1",
-            "copilot-2",
-            "copilot-3"
+            "copilot-2"
           ],
           "vsec": "copilot"
         },
@@ -2187,8 +2178,9 @@ const T = {
           ],
           "images": [
             "archer-menu",
+            "archer-shop",
             "archer-play",
-            "archer-complete"
+            "archer-victory"
           ],
           "vsec": "commercial",
           "arch": [
@@ -3051,13 +3043,10 @@ const T = {
       "caps": {
         "n5-cert": "Official Negative Five / Xelerate VR Certificate — Presented to Seyyed Iman Mansouri",
         "n5-me-banner": "Beside the dedicated Neon Run event booth banner",
-        "n5-me-booth": "Standing beside the Neon Run banner and live demo laptops at the booth",
         "n5-team-venue": "With teammates wearing accelerator badges inside the main auditorium",
         "n5-booth-a": "Neon Run booth situated alongside peer exhibition booths",
         "n5-booth-b": "Booth table setup with banners and ready playtest systems",
         "n5-play-a": "Visitors playtesting Neon Run on the booth laptop while the team assists",
-        "n5-play-b": "Guiding event visitors through a live Neon Run playtest on the booth laptop",
-        "n5-play-c": "Visitor testing Neon Run beside the banner with a team member assisting",
         "n5-arrive-a": "With teammate and event badges outside the venue beside the Copa Cafe van",
         "n5-arrive-b": "Outside the accelerator venue beside the Copa Cafe van before entering",
         "note": "Handwritten and signed testimonial from Maryam Khajavi («Very enjoyable… very addictive!»)",
@@ -3078,8 +3067,7 @@ const T = {
         "dojo-organizers": "Organizing team and instructors reviewing on stage beside Khorasan Tech Park flags",
         "dojo-office": "Commemorative group photo inside the Innovation Factory studio conference room",
         "dojo-break": "Tea and refreshment table beside the convention banners during the break",
-        "dojo-group-a": "Closing group commemorative photo of participants and organizers on stage (Frame 1)",
-        "dojo-group-b": "Closing group assembly on stage at Mashhad Innovation Factory (Frame 2)",
+        "dojo-group-a": "Closing commemorative group photo of attendees, instructors, and organizers on stage",
         "root-01": "Iran Computer Pioneers Certificate — Mojtame Fanni Dibagaran Tehran (2010, 30 Hours, Excellent Grade)",
         "root-02": "First-Grade Elementary Completion Commendation Plaque (April 2012 — Seyyed Iman Mansouri)",
         "root-03": "Two Official Shokouh English Report Cards (Levels J.H.5 & J.H.8, 2017) — Score 95.25% in Both",
@@ -3128,7 +3116,6 @@ const T = {
         "parsa-4": "Parsa Kids Game — Game Room with Foosball, Ludo Table, Desktop PC & Mini-Games",
         "archer-play": "Arash Kamangir — Wave 2/2 Bow Combat with Bomb, Ice & Volley Skills",
         "archer-menu": "Arash Kamangir — Main Menu (Campaign, Endless, About Us & Store)",
-        "archer-complete": "Arash Kamangir — Wave 1/1 Dual-Archer Battle Against the Horned Devil Mage",
         "bus-1": "Bus Scape — Intelligent Pathfinding Algorithm & Multi-Color Passenger Sorting",
         "bus-2": "Bus Scape — Grid Jam Resolution & Station Flow Optimization",
         "neon-menu": "Neon Run — Main Menu, Mode Selector & Upgrade Shop",
@@ -3145,10 +3132,12 @@ const T = {
         "auro-4": "AuroSocialEngine — Interactive Multi-Agent Cyber-Mesh Network",
         "auro-5": "AuroSocialEngine — 24/7 Autonomous Campaign & Cadence Planner",
         "zoho-5": "Zoho People — HRMS & Employee Self-Service Portal",
-        "copilot-3": "Jet AI CoPilot — Autonomous Mission Verified (Exit Code 0)",
-        "rapscribe-3": "RapScribe-AI — Live EN & DE -> FA Stream with Active Audio Meter & Gemini 3.8 Flash",
         "docfactory-1-en": "Universal Doc Factory — 5-Stage Live Research & Zero-Hallucination Publishing Pipeline",
-        "docfactory-2-en": "Universal Doc Factory — Native RTL Typography & Simultaneous PDF/DOCX/PPTX Engine"
+        "docfactory-2-en": "Universal Doc Factory — Native RTL Typography & Simultaneous PDF/DOCX/PPTX Engine",
+        "n5-standee": "Standing beside the official Negative Five accelerator banner at the venue entrance",
+        "n5-cosplay": "With teammate posing alongside gaming cosplayers inside the Negative Five exhibition hall",
+        "archer-shop": "Arash Kamangir — Armory & Upgrade Shop (Iron Bow, Wooden Bow, Armor & Craft)",
+        "archer-victory": "Arash Kamangir — Level 2 Complete Screen with 3-Star Rating & Coin Reward"
       }
     },
     "resume": {
@@ -3407,8 +3396,7 @@ const T = {
           ],
           "images": [
             "rapscribe-1",
-            "rapscribe-2",
-            "rapscribe-3"
+            "rapscribe-2"
           ],
           "vsec": "rapscribe"
         },
@@ -3437,8 +3425,7 @@ const T = {
           ],
           "images": [
             "copilot-1",
-            "copilot-2",
-            "copilot-3"
+            "copilot-2"
           ],
           "vsec": "copilot"
         },
@@ -3700,8 +3687,9 @@ const T = {
           ],
           "images": [
             "archer-menu",
+            "archer-shop",
             "archer-play",
-            "archer-complete"
+            "archer-victory"
           ],
           "vsec": "commercial",
           "arch": [
@@ -4563,13 +4551,10 @@ const T = {
       "caps": {
         "n5-cert": "Offizielle Urkunde Negative Five / Xelerate VR — für Seyyed Iman Mansouri",
         "n5-me-banner": "Am offiziellen Ausstellungsbanner von Neon Run",
-        "n5-me-booth": "Neben dem Neon-Run-Banner und den Demo-Laptops am Messestand",
         "n5-team-venue": "Mit Teammitgliedern und Event-Ausweisen im Hauptsaal der Veranstaltung",
         "n5-booth-a": "Neon-Run-Stand neben weiteren Ausstellerteams",
         "n5-booth-b": "Ausstellungstisch mit Bannern und vorbereiteten Testgeräten",
         "n5-play-a": "Besucher testen Neon Run am Stand-Laptop mit Begleitung des Teams",
-        "n5-play-b": "Begleitung von Besuchern beim Live-Playtest von Neon Run am Stand-Laptop",
-        "n5-play-c": "Besucherin testet Neon Run neben dem Banner mit Teammitglied",
         "n5-arrive-a": "Mit Teamkollege und Ausweisen vor dem Copa-Cafe-Van vor der Halle",
         "n5-arrive-b": "Vor der Veranstaltungshalle neben dem Copa-Cafe-Van vor dem Einlass",
         "note": "Handschriftlich verfasstes und signiertes Urteil von Maryam Khajavi («Sehr fesselnd!»)",
@@ -4590,8 +4575,7 @@ const T = {
         "dojo-organizers": "Organisationsteam und Dozenten am Laptop auf der Bühne neben Verbandsfahnen",
         "dojo-office": "Erinnerungsfoto des Teams im Konferenzraum der Innovationsfabrik",
         "dojo-break": "Tee- und Erfrischungstisch neben den Event-Bannern während der Pause",
-        "dojo-group-a": "Abschlussgruppenfoto von Teilnehmenden und Organisatoren auf der Bühne (Aufnahme 1)",
-        "dojo-group-b": "Abschließendes Gruppenbild auf der Bühne der Innovationsfabrik (Aufnahme 2)",
+        "dojo-group-a": "Gemeinsames Erinnerungsfoto aller Teilnehmenden, Dozenten und Organisatoren auf der Bühne",
         "root-01": "Zertifikat „Iran Computer Pioneers“ — Technisches Institut Dibagaran Teheran (2010, 30 Std., Sehr gut)",
         "root-02": "Anerkennungsurkunde zum Abschluss der 1. Grundschulklasse (April 2012 — Seyyed Iman Mansouri)",
         "root-03": "Zwei offizielle Shokouh-Englischzeugnisse (Stufen J.H.5 & J.H.8, 2017) — je 95,25 % Punkte",
@@ -4640,7 +4624,6 @@ const T = {
         "parsa-4": "Kinderspiel Parsa — Spielzimmer mit Kicker, Brettspiel, PC & Minispielen",
         "archer-play": "Arash Kamangir — Welle 2/2 Bogenkampf mit Fähigkeiten Bomb, Ice & Volley",
         "archer-menu": "Arash Kamangir — Hauptmenü (Campaign, Endless, About Us & Store)",
-        "archer-complete": "Arash Kamangir — Welle 1/1 Kampf mit zweitem Bogenschützen gegen gehörnten Magier",
         "bus-1": "Bus Scape — Intelligenter Wegfindungs-Algorithmus & Passagier-Sortierung",
         "bus-2": "Bus Scape — Stauauflösung & Bahnhofs-Flussoptimierung",
         "neon-menu": "Neon Run — Hauptmenü, Modusauswahl & Upgrade-Shop",
@@ -4657,10 +4640,12 @@ const T = {
         "auro-4": "AuroSocialEngine — Interaktives Multi-Agenten-Cyber-Mesh",
         "auro-5": "AuroSocialEngine — Autonomer 24/7-Kampagnenplaner",
         "zoho-5": "Zoho People — HRMS & Mitarbeiter-Self-Service",
-        "copilot-3": "Jet AI CoPilot — Autonome Mission verifiziert",
-        "rapscribe-3": "RapScribe-AI — Zweisprachiger EN/DE -> FA Live-Stream mit Gemini 3.8 Flash",
         "docfactory-1-de": "Universal Doc Factory — 5-stufige Recherche- & Verifikationspipeline",
-        "docfactory-2-de": "Universal Doc Factory — Native RTL-Typografie & gleichzeitiger PDF/DOCX/PPTX-Export"
+        "docfactory-2-de": "Universal Doc Factory — Native RTL-Typografie & gleichzeitiger PDF/DOCX/PPTX-Export",
+        "n5-standee": "Neben dem offiziellen Aufsteller des Negative-Five-Accelerators am Eingang",
+        "n5-cosplay": "Mit Teamkollege und Gaming-Cosplayern in der Ausstellungshalle von Negative Five",
+        "archer-shop": "Arash Kamangir — Waffen- & Upgrade-Shop (Iron Bow, Wooden Bow, Rüstung & Craft)",
+        "archer-victory": "Arash Kamangir — Abschlussbildschirm Level 2 mit 3 Sternen & Münzbelohnung"
       }
     },
     "resume": {
@@ -4919,8 +4904,7 @@ const T = {
           ],
           "images": [
             "rapscribe-1",
-            "rapscribe-2",
-            "rapscribe-3"
+            "rapscribe-2"
           ],
           "vsec": "rapscribe"
         },
@@ -4949,8 +4933,7 @@ const T = {
           ],
           "images": [
             "copilot-1",
-            "copilot-2",
-            "copilot-3"
+            "copilot-2"
           ],
           "vsec": "copilot"
         },
@@ -5212,8 +5195,9 @@ const T = {
           ],
           "images": [
             "archer-menu",
+            "archer-shop",
             "archer-play",
-            "archer-complete"
+            "archer-victory"
           ],
           "vsec": "commercial",
           "arch": [
@@ -6075,13 +6059,10 @@ const T = {
       "caps": {
         "n5-cert": "Certificado Oficial Negative Five / Xelerate VR — otorgado a Seyyed Iman Mansouri",
         "n5-me-banner": "Junto al cartel oficial de Neon Run en el evento",
-        "n5-me-booth": "Junto al cartel de Neon Run y los portátiles de demostración en el stand",
         "n5-team-venue": "Con integrantes del equipo y acreditaciones dentro del auditorio",
         "n5-booth-a": "Stand de Neon Run ubicado junto a otros equipos expositores",
         "n5-booth-b": "Mesa del stand equipada con carteles y portátiles de prueba",
         "n5-play-a": "Visitantes probando Neon Run en el portátil del stand con guía del equipo",
-        "n5-play-b": "Guiando a los visitantes durante una prueba en vivo de Neon Run en el stand",
-        "n5-play-c": "Visitante probando Neon Run junto al cartel con un miembro del equipo",
         "n5-arrive-a": "Con compañero y acreditaciones frente a la furgoneta Copa Cafe en el exterior",
         "n5-arrive-b": "En el exterior del recinto junto a la furgoneta Copa Cafe antes de entrar",
         "note": "Dedicatoria manuscrita y firmada por Maryam Khajavi («¡Muy adictivo!»)",
@@ -6102,8 +6083,7 @@ const T = {
         "dojo-organizers": "Organizadores y docentes revisando en el portátil junto a las banderas del evento",
         "dojo-office": "Fotografía grupal del equipo en la sala de reuniones de la Fábrica de Innovación",
         "dojo-break": "Mesa de té y refrigerios junto a los carteles del evento durante el descanso",
-        "dojo-group-a": "Fotografía grupal de cierre con asistentes y organizadores en el escenario (Toma 1)",
-        "dojo-group-b": "Foto final de clausura en el escenario de la Fábrica de Innovación (Toma 2)",
+        "dojo-group-a": "Fotografía grupal de cierre con participantes, docentes y equipo organizador en el escenario",
         "root-01": "Certificado Pioneros de la Computación — Instituto Técnico Dibagaran Teherán (2010, 30 h, Sobresaliente)",
         "root-02": "Diploma Conmemorativo de Primer Grado de Primaria (Abril 2012 — Seyyed Iman Mansouri)",
         "root-03": "Dos boletines oficiales de inglés Shokouh (niveles J.H.5 y J.H.8, 2017) — Nota 95,25 % en ambos",
@@ -6152,7 +6132,6 @@ const T = {
         "parsa-4": "Juego Infantil Parsa — Sala de Juegos con Futbolín, Parchís, PC y Minijuegos",
         "archer-play": "Arash Kamangir — Oleada 2/2 de Combate con Arco y Habilidades Bomb, Ice y Volley",
         "archer-menu": "Arash Kamangir — Menú de Inicio (Campaign, Endless, About Us y Tienda)",
-        "archer-complete": "Arash Kamangir — Oleada 1/1 Batalla de Dos Arqueros contra el Mago Cornudo",
         "bus-1": "Bus Scape — Algoritmo de Búsqueda de Rutas y Clasificación de Pasajeros",
         "bus-2": "Bus Scape — Resolución de Atascos de Cuadrícula y Optimización de Estación",
         "neon-menu": "Neon Run — Menú Principal, Selector de Modos y Tienda de Mejoras",
@@ -6169,10 +6148,12 @@ const T = {
         "auro-4": "AuroSocialEngine — Red Interactiva Multiagente Cyber-Mesh",
         "auro-5": "AuroSocialEngine — Planificador Autónomo de Campañas 24/7",
         "zoho-5": "Zoho People — HRMS y Portal de Autoservicio",
-        "copilot-3": "Jet AI CoPilot — Misión Autónoma Verificada",
-        "rapscribe-3": "RapScribe-AI — Flujo Bilingüe EN/DE -> FA con Medidor Activo y Gemini 3.8 Flash",
         "docfactory-1-es": "Universal Doc Factory — Pipeline de Investigación y Publicación en 5 Etapas",
-        "docfactory-2-es": "Universal Doc Factory — Tipografía RTL Nativa y Exportación Simultánea PDF/DOCX/PPTX"
+        "docfactory-2-es": "Universal Doc Factory — Tipografía RTL Nativa y Exportación Simultánea PDF/DOCX/PPTX",
+        "n5-standee": "Junto al estandarte oficial del acelerador Negative Five en la entrada del evento",
+        "n5-cosplay": "Con compañero posando junto a cosplayers de videojuegos dentro de la exposición Negative Five",
+        "archer-shop": "Arash Kamangir — Tienda de Armería y Mejoras (Iron Bow, Wooden Bow, Armadura y Craft)",
+        "archer-victory": "Arash Kamangir — Pantalla de Victoria del Nivel 2 con 3 Estrellas y Recompensa"
       }
     },
     "resume": {

@@ -20,6 +20,7 @@
       else if(id.indexOf('root-')===0) extra=' p43';
       var f = el('figure','shot'+extra);
       var im = el('img'); im.src=(id.indexOf('/')>=0?id:'assets/img/'+id+'.jpg'); im.alt=(caps&&caps[id])||id; im.loading='lazy';
+      if(id==='n5-standee' || id==='n5-arrive-b'){ im.style.objectFit='contain'; im.style.background='#04070d'; }
       f.appendChild(im);
       if(caps&&caps[id]) f.appendChild(el('figcaption',null,caps[id]));
       f.addEventListener('click',function(){openLB(ids,id,caps);});
