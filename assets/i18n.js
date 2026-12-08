@@ -1657,7 +1657,6 @@ const T = {
       "sub": "۷۴ رساله کامل (صفر تا صد) برآمده از تحقیقات شخصی، ذهن تحلیلی-سیستمی و آزمایش‌های مستقیم R&D ایمان منصوری در معماری سیستم، هوش مصنوعی، سایبرنتیک و شناخت",
       "chips": [
         "۷۴ رساله کامل از تحقیقات و R&D شخصی من",
-        "متن کامل صفر تا صد به ۴ زبان (FA · EN · DE · ES)",
         "۲۹۶ دیاگرام معماری اختصاصی ۴زبانه",
         "تفکر سیستمی، هوش مصنوعی، سایبرنتیک و معماری شناختی",
         "۱۰۰٪ زاییده ذهن و پژوهش مستقل (Independent R&D)"
@@ -1684,7 +1683,7 @@ const T = {
       "noResults": "هیچ مونوگرافی مطابق با جستجوی شما یافت نشد.",
       "allCount": "مجموعاً ۷۴ رساله R&D و پژوهش مستقل",
       "showingCount": "نمایش %1 از %2 رساله R&D",
-      "originBanner": "🧠 منشأ ۱۰۰٪ مستقل (Personal R&D): تمامی ۷۴ رساله و ۲۹۶ دیاگرام این صفحه مستقیماً حاصل تحقیقات شخصی، ذهن تحلیلی-غیرخطی و آزمایش‌های مستقیم تحقیق و توسعه (R&D) خودم است — متن کامل صفر تا صد و بدون هیچ‌گونه تلخیص یا حذف.",
+      "originBanner": "🧠 منشأ ۱۰۰٪ مستقل (Personal R&D): تمامی ۷۴ رساله و ۲۹۶ دیاگرام این صفحه مستقیماً حاصل تحقیقات شخصی، ذهن تحلیلی-غیرخطی و آزمایش‌های مستقیم تحقیق و توسعه (R&D) خودم است.",
       "viewFullInline": "📖 نمایش متن کامل صفر تا صد همه مطالب در صفحه",
       "viewCompactCards": "🗂 نمای کارت‌های فشرده",
       "expandInline": "نمایش متن کامل در همین کارت ▾",
@@ -3172,7 +3171,6 @@ const T = {
       "sub": "74 unabridged (0-to-100) monographs originating directly from Iman Mansouri’s independent R&D, original systems thinking, and hands-on architectural research",
       "chips": [
         "74 Unabridged Original R&D Treatises",
-        "Complete 0-to-100 Text in 4 Languages (FA · EN · DE · ES)",
         "296 Localized Architectural Diagrams",
         "Systems Architecture, AI Swarms, Cybernetics & Cognition",
         "100% Personal Research & Original Systems Mind"
@@ -3199,7 +3197,7 @@ const T = {
       "noResults": "No monographs matched your search query.",
       "allCount": "Total 74 Original R&D Treatises",
       "showingCount": "Showing %1 of %2 R&D treatises",
-      "originBanner": "🧠 100% Original R&D Authorship: Every single treatise and localized architectural diagram on this page originates directly from my own independent research, non-linear systems mind, and empirical R&D — presented 0-to-100 unabridged across 4 languages.",
+      "originBanner": "🧠 100% Original R&D Authorship: Every single treatise and localized architectural diagram on this page originates directly from my own independent research, non-linear systems mind, and empirical R&D.",
       "viewFullInline": "📖 Show Complete 0-to-100 Text of All Treatises Inline",
       "viewCompactCards": "🗂 Compact Card Grid View",
       "expandInline": "Expand Full Text Here ▾",
@@ -4686,7 +4684,6 @@ const T = {
       "sub": "74 ungekürzte (0-bis-100) Abhandlungen direkt aus Iman Mansouris unabhängiger Forschung & Entwicklung (R&D), eigenem Systemdenken und praktischer Architekturarbeit",
       "chips": [
         "74 Ungekürzte Original-F&E-Monographien",
-        "Vollständiger Text (0–100 %) in 4 Sprachen (FA · EN · DE · ES)",
         "296 Lokalisierte Architekturdiagramme",
         "Systemarchitektur, KI-Schwärme, Kybernetik & Kognition",
         "100 % Unabhängige Eigenforschung & Systemdenken"
@@ -4713,7 +4710,7 @@ const T = {
       "noResults": "Keine Monographien gefunden.",
       "allCount": "Insgesamt 74 eigene F&E-Monographien",
       "showingCount": "Zeige %1 von %2 F&E-Monographien",
-      "originBanner": "🧠 100 % Eigene F&E & Geistige Urheberschaft: Sämtliche 74 Abhandlungen und 296 lokalisierten Architekturdiagramme stammen unmittelbar aus meiner eigenen Forschung (R&D), meinem nichtlinearen Systemdenken und realen Experimenten — vollständig und ungekürzt in 4 Sprachen.",
+      "originBanner": "🧠 100 % Eigene F&E & Geistige Urheberschaft: Sämtliche 74 Abhandlungen und 296 lokalisierten Architekturdiagramme stammen unmittelbar aus meiner eigenen Forschung (R&D), meinem nichtlinearen Systemdenken und realen Experimenten.",
       "viewFullInline": "📖 Vollständigen Text (0–100 %) aller Beiträge auf der Seite anzeigen",
       "viewCompactCards": "🗂 Kompakte Kartenansicht",
       "expandInline": "Volltext hier ausklappen ▾",
@@ -6200,7 +6197,6 @@ const T = {
       "sub": "74 tratados íntegros (de 0 a 100) surgidos directamente de la investigación y desarrollo (I+D) independiente, el pensamiento original y la práctica arquitectónica de Iman Mansouri",
       "chips": [
         "74 Tratados Íntegros de I+D Propia",
-        "Texto Completo 0 a 100 % en 4 Idiomas (FA · EN · DE · ES)",
         "296 Diagramas Arquitectónicos Localizados",
         "Arquitectura de Sistemas, IA, Cibernética y Cognición",
         "100 % Investigación Personal y Mente Original"
@@ -6227,7 +6223,7 @@ const T = {
       "noResults": "No se encontraron monografías que coincidan con la búsqueda.",
       "allCount": "Total 74 Monografías de I+D Propia",
       "showingCount": "Mostrando %1 de %2 tratados de I+D",
-      "originBanner": "🧠 100 % Autoría e I+D Propia: Cada uno de los 74 tratados y 296 diagramas arquitectónicos proviene directamente de mi propia investigación independiente (R&D), mi mente analítico-sistémica y experimentación real — texto completo de 0 a 100 sin recortes en 4 idiomas.",
+      "originBanner": "🧠 100 % Autoría e I+D Propia: Cada uno de los 74 tratados y 296 diagramas arquitectónicos proviene directamente de mi propia investigación independiente (R&D), mi mente analítico-sistémica y experimentación real.",
       "viewFullInline": "📖 Mostrar Texto Completo (0 a 100 %) de Todo en Página",
       "viewCompactCards": "🗂 Vista Compacta de Tarjetas",
       "expandInline": "Desplegar Texto Completo Aquí ▾",
