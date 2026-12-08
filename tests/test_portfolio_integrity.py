@@ -25,8 +25,9 @@ class PortfolioIntegrityTests(unittest.TestCase):
         i18n_path = ROOT / "assets" / "i18n.js"
         text = i18n_path.read_text(encoding="utf-8")
         if shutil.which("node"):
-            res = subprocess.run(["node", "-c", str(i18n_path)], capture_output=True, text=True)
-            self.assertEqual(res.returncode, 0, res.stderr)
+            for js_rel in ("assets/i18n.js", "assets/app.js", "assets/monographs-data.js"):
+                res = subprocess.run(["node", "-c", str(ROOT / js_rel)], capture_output=True, text=True)
+                self.assertEqual(res.returncode, 0, f"{js_rel}: {res.stderr}")
         for forbidden in ("National Winner", "1. Preis", "Primer puesto", "کسب مقام برتر"):
             self.assertNotIn(forbidden, text)
         self.assertNotIn("github.com/albert392392/GeminiLiveCoPilot", text)
@@ -76,13 +77,36 @@ class PortfolioIntegrityTests(unittest.TestCase):
 
         seen_mono_photos = {}
         seen_ids = set()
+        self.assertGreaterEqual(len(data["M"]), 74, "Expected at least 74 R&D monographs")
         for entry in data["M"]:
-            self.assertNotIn(entry["id"], seen_ids, f"Duplicate monograph ID {entry['id']}")
-            seen_ids.add(entry["id"])
-            for lang, rel in (entry.get("photos") or {}).items():
-                self.assertNotIn(rel, seen_mono_photos, f"Duplicate monograph photo {rel} on {entry['id']}/{lang}")
-                seen_mono_photos[rel] = (entry["id"], lang)
-                self.assertTrue((ROOT / rel).exists(), f"Missing monograph photo {rel}")
+            mid = entry["id"]
+            self.assertNotIn(mid, seen_ids, f"Duplicate monograph ID {mid}")
+            seen_ids.add(mid)
+            photos = entry.get("photos") or {}
+            self.assertEqual(set(photos.keys()), {"fa", "en", "de", "es"}, f"Monograph #{mid} missing 4-lang photos: {photos}")
+            fa_text = (entry.get("full_text") or {}).get("fa", "")
+            self.assertGreater(len(fa_text), 150, f"Monograph #{mid} FA text too short")
+            for lang in ("fa", "en", "de", "es"):
+                title_val = (entry.get("title") or {}).get(lang, "")
+                cat_val = (entry.get("category") or {}).get(lang, "")
+                ft_val = (entry.get("full_text") or {}).get(lang, "")
+                tags_val = (entry.get("tags") or {}).get(lang, [])
+                self.assertTrue(title_val.strip(), f"Empty title.{lang} on #{mid}")
+                self.assertTrue(cat_val.strip(), f"Empty category.{lang} on #{mid}")
+                self.assertTrue(ft_val.strip(), f"Empty full_text.{lang} on #{mid}")
+                self.assertGreaterEqual(len(tags_val), 2, f"Too few tags.{lang} on #{mid}")
+                if lang != "fa":
+                    self.assertIsNone(re.search(r"[\u0600-\u06FF]", title_val), f"Persian leak in title.{lang} on #{mid}")
+                    self.assertIsNone(re.search(r"[\u0600-\u06FF]", ft_val), f"Persian leak in full_text.{lang} on #{mid}")
+                    self.assertGreaterEqual(
+                        len(ft_val), int(0.70 * len(fa_text)),
+                        f"Truncated {lang} translation on #{mid}: {len(ft_val)} vs fa={len(fa_text)}",
+                    )
+                rel = photos[lang]
+                self.assertNotIn(rel, seen_mono_photos, f"Duplicate monograph photo {rel} on {mid}/{lang}")
+                seen_mono_photos[rel] = (mid, lang)
+                pfile = ROOT / rel
+                self.assertTrue(pfile.exists() and pfile.stat().st_size > 15_000, f"Missing/tiny monograph diagram {rel}")
 
 
 if __name__ == "__main__":

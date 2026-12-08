@@ -724,11 +724,13 @@
     return p;
   }
 
-  /* ---------- MONOGRAPHS TAB (56 ELITE TECHNICAL ESSAYS) ---------- */
+  /* ---------- MONOGRAPHS TAB (74 ORIGINAL R&D TREATISES) ---------- */
   var monoActiveCat = 'all';
   var monoSearchQuery = '';
   var monoCurrentIdx = 0;
   var monoFilteredList = [];
+  var monoViewMode = 'cards';
+  var monoExpandedIds = {};
 
   function closeMonoModal(){
     var m = document.getElementById('monoModal');
@@ -800,6 +802,32 @@
     return null;
   }
 
+  function countMonoWords(txt, fallback){
+    var w = (txt || '').trim().split(/\s+/).filter(Boolean).length;
+    return w > 0 ? w : (fallback || 50);
+  }
+
+  function formatMonoRichText(rawText){
+    var html = '';
+    var paragraphs = (rawText || '').split('\n').filter(function(p){ return p.trim().length > 0; });
+    paragraphs.forEach(function(p){
+      var trimmed = p.trim();
+      var safe = trimmed.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      safe = safe.replace(/(https?:\/\/[^\s<)]+)/g, '<a href="$1" target="_blank" rel="noopener" class="en">$1</a>');
+      var isBullet = safe.indexOf('•') === 0 || safe.indexOf('-') === 0 || safe.indexOf('*') === 0 || safe.indexOf('▪️') === 0;
+      var isNumberedHdr = safe.length < 115 && /^([۱-۹0-9]+[\.\)]|1️⃣|2️⃣|3️⃣|4️⃣|۱️⃣|۲️⃣|۳️⃣|۴️⃣)/.test(trimmed) && trimmed.indexOf('http') < 0 && trimmed.length < 95;
+      var isColonHdr = trimmed.length < 90 && (trimmed.slice(-1) === ':' || trimmed.slice(-1) === '؛') && trimmed.indexOf('http') < 0;
+      if(isBullet){
+        html += '<p class="mono-bullet">' + safe + '</p>';
+      } else if(isColonHdr || isNumberedHdr){
+        html += '<h4 class="mono-subhdr">' + safe + '</h4>';
+      } else {
+        html += '<p>' + safe + '</p>';
+      }
+    });
+    return html;
+  }
+
   function renderMonoModalContent(item){
     var m = document.getElementById('monoModal');
     if(!m || !item) return;
@@ -812,16 +840,17 @@
     var curFullText = getMonoField(item.full_text, lang);
     var curTags = getMonoTags(item.tags, lang);
     var curPhoto = getMonoPhoto(item.photos, lang);
+    var curWords = countMonoWords(curFullText, item.word_count);
 
-    var minRead = Math.max(1, Math.ceil((item.word_count||50) / 130));
+    var minRead = Math.max(1, Math.ceil(curWords / 130));
     var html = '';
 
     html += '<div class="mono-modal-hdr">';
     html += '<div class="mono-badges">';
     html += '<span class="mono-badge cat">' + (curCategory || '') + '</span>';
-    html += '<span class="mono-badge id">Post #' + num(item.id) + '</span>';
+    html += '<span class="mono-badge id">R&amp;D #' + num(item.id) + '</span>';
     html += '<span class="mono-badge time">⏱ ' + num(minRead) + ' ' + t.minRead + '</span>';
-    html += '<span class="mono-badge words">' + num(item.word_count || 0) + ' ' + t.words + '</span>';
+    html += '<span class="mono-badge words">' + num(curWords) + ' ' + t.words + '</span>';
     html += '</div>';
     html += '<h2 class="mono-modal-title">' + curTitle + '</h2>';
     html += '</div>';
@@ -835,19 +864,7 @@
       html += '</div>';
     }
 
-    html += '<div class="mono-modal-text">';
-    var paragraphs = (curFullText || '').split('\n').filter(function(p){ return p.trim().length > 0; });
-    paragraphs.forEach(function(p){
-      var safe = p.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-      if(safe.startsWith('•') || safe.startsWith('-') || safe.startsWith('*')){
-        html += '<p class="mono-bullet">' + safe + '</p>';
-      } else if(safe.length < 80 && (safe.endsWith(':') || safe.endsWith('؛'))){
-        html += '<h4 class="mono-subhdr">' + safe + '</h4>';
-      } else {
-        html += '<p>' + safe + '</p>';
-      }
-    });
-    html += '</div>';
+    html += '<div class="mono-modal-text">' + formatMonoRichText(curFullText) + '</div>';
 
     if(curTags && curTags.length > 0){
       html += '<div class="mono-modal-tags"><span class="mono-tags-label">' + t.tagsLabel + ':</span>';
@@ -898,6 +915,9 @@
 
     p.appendChild(el('h2', 'sec', tm.title + ' <em>' + tm.sub + '</em>'));
     p.appendChild(chips(tm.chips));
+    if(tm.originBanner){
+      p.appendChild(el('div', 'note mono-origin-banner', tm.originBanner));
+    }
 
     var bar = el('div', 'mono-toolbar');
     
@@ -939,11 +959,24 @@
     bar.appendChild(pills);
     p.appendChild(bar);
 
+    var counterBar = el('div', 'mono-counter-bar');
     var counterInfo = el('div', 'mono-counter-info');
-    p.appendChild(counterInfo);
+    var viewToggleBtn = el('button', 'btn mono-view-toggle' + (monoViewMode === 'full' ? ' on' : ''),
+      monoViewMode === 'full' ? (tm.viewCompactCards || 'Compact View') : (tm.viewFullInline || 'Full Inline View'));
+    counterBar.appendChild(counterInfo);
+    counterBar.appendChild(viewToggleBtn);
+    p.appendChild(counterBar);
 
-    var grid = el('div', 'mono-grid');
+    var grid = el('div', 'mono-grid' + (monoViewMode === 'full' ? ' full-mode' : ''));
     p.appendChild(grid);
+
+    viewToggleBtn.addEventListener('click', function(){
+      monoViewMode = (monoViewMode === 'full' ? 'cards' : 'full');
+      viewToggleBtn.classList.toggle('on', monoViewMode === 'full');
+      viewToggleBtn.textContent = monoViewMode === 'full' ? (tm.viewCompactCards || 'Compact View') : (tm.viewFullInline || 'Full Inline View');
+      grid.classList.toggle('full-mode', monoViewMode === 'full');
+      applyFilterAndRender();
+    });
 
     var rawData = window.MONOGRAPHS_DATA || [];
 
@@ -988,25 +1021,27 @@
       }
 
       filtered.forEach(function(item, idx){
-        var card = el('article', 'mono-card');
-        var minRead = Math.max(1, Math.ceil((item.word_count || 50) / 130));
+        var isFull = (monoViewMode === 'full') || !!monoExpandedIds[item.id];
+        var card = el('article', 'mono-card' + (isFull ? ' expanded' : ''));
 
         var curTitle = getMonoField(item.title, lang);
         var curCategory = getMonoField(item.category, lang);
         var curFullText = getMonoField(item.full_text, lang);
         var curTags = getMonoTags(item.tags, lang);
         var curPhoto = getMonoPhoto(item.photos, lang);
+        var curWords = countMonoWords(curFullText, item.word_count);
+        var minRead = Math.max(1, Math.ceil(curWords / 130));
 
         var top = el('div', 'mono-card-top');
         top.innerHTML = '<span class="mono-badge cat">' + (curCategory || '') + '</span>' +
-                        '<span class="mono-card-meta">Post #' + num(item.id) + ' &middot; ⏱ ' + num(minRead) + ' ' + tm.minRead + '</span>';
+                        '<span class="mono-card-meta">' + (tm.cardBadge ? tm.cardBadge + ' &middot; ' : '') + '#' + num(item.id) + ' &middot; ' + num(curWords) + ' ' + tm.words + ' &middot; ⏱ ' + num(minRead) + ' ' + tm.minRead + '</span>';
         card.appendChild(top);
 
         var h3 = el('h3', 'mono-card-title', curTitle);
         card.appendChild(h3);
 
         if(curPhoto){
-          var thumb = el('div', 'mono-card-thumb');
+          var thumb = el('div', 'mono-card-thumb' + (isFull ? ' full-thumb' : ''));
           var img = el('img');
           img.src = curPhoto;
           img.alt = curTitle;
@@ -1023,22 +1058,38 @@
           card.appendChild(thumb);
         }
 
-        var snippetText = (curFullText || '').replace(/\s+/g, ' ').slice(0, 190) + '...';
-        card.appendChild(el('p', 'mono-card-snippet', snippetText));
+        if(isFull){
+          var fullDiv = el('div', 'mono-inline-fulltext mono-modal-text', formatMonoRichText(curFullText));
+          card.appendChild(fullDiv);
+        } else {
+          var cleanFlat = (curFullText || '').replace(/\s+/g, ' ').trim();
+          var snippetText = cleanFlat.length > 210 ? cleanFlat.slice(0, 210) + '...' : cleanFlat;
+          card.appendChild(el('p', 'mono-card-snippet', snippetText));
+        }
 
         if(curTags && curTags.length > 0){
           var tagWrap = el('div', 'mono-card-tags');
-          curTags.slice(0, 3).forEach(function(tg){
+          curTags.forEach(function(tg){
             tagWrap.appendChild(el('span', 'mono-tag', '#' + tg));
           });
           card.appendChild(tagWrap);
         }
 
+        var actions = el('div', 'mono-card-actions');
+        if(monoViewMode !== 'full'){
+          var expBtn = el('button', 'btn mono-expand-btn', isFull ? (tm.collapseInline || 'Collapse ▴') : (tm.expandInline || 'Expand Full Text ▾'));
+          expBtn.addEventListener('click', function(){
+            monoExpandedIds[item.id] = !monoExpandedIds[item.id];
+            applyFilterAndRender();
+          });
+          actions.appendChild(expBtn);
+        }
         var btn = el('button', 'btn primary mono-read-btn', tm.readMore + ' →');
         btn.addEventListener('click', function(){
           openMonoModal(idx, filtered);
         });
-        card.appendChild(btn);
+        actions.appendChild(btn);
+        card.appendChild(actions);
 
         grid.appendChild(card);
       });
@@ -1116,7 +1167,11 @@
     var t=T[lang];
     document.documentElement.lang=lang;
     document.documentElement.dir=t.dir;
-    document.title = (lang === 'fa' ? 'ایمان منصوری — معمار سیستم و مهندس هوش مصنوعی چندحالته' : (lang === 'de' ? 'Iman Mansouri — Systemarchitekt & Ingenieur für multimodale KI' : (lang === 'es' ? 'Iman Mansouri — Arquitecto de Sistemas e Ingeniero de IA Multimodal' : 'Iman Mansouri — Architect & Multimodal AI Engineer')));
+    if (current === 'monographs' && t.monographs && t.monographs.pageTitle) {
+      document.title = t.monographs.pageTitle;
+    } else {
+      document.title = (lang === 'fa' ? 'ایمان منصوری — معمار سیستم و مهندس هوش مصنوعی چندحالته' : (lang === 'de' ? 'Iman Mansouri — Systemarchitekt & Ingenieur für multimodale KI' : (lang === 'es' ? 'Iman Mansouri — Arquitecto de Sistemas e Ingeniero de IA Multimodal' : 'Iman Mansouri — Architect & Multimodal AI Engineer')));
+    }
 
     var brandSpan = document.querySelector('.brand span');
     if (brandSpan) {

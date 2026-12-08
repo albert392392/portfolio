@@ -135,6 +135,7 @@ const IMG = {
     "root-10"
   ]
 };
+
 const LINKS = {
   "lango": "https://nitrolango-client.vercel.app/",
   "parsa": "https://cafebazaar.ir/app/com.BombCompany.ParsaGame",
@@ -153,6 +154,7 @@ const LINKS = {
   "zoho": "https://albert392392.github.io/portfolio/mana-demo/",
   "auro": "https://auro-social-engine.vercel.app/"
 };
+
 const SVCKEYS = [
   "api-gateway",
   "python-ai",
@@ -173,6 +175,7 @@ const SVCKEYS = [
   "web-frontend",
   "vision-watcher"
 ];
+
 const T = {
   "fa": {
     "dir": "rtl",
@@ -180,7 +183,7 @@ const T = {
     "nav": {
       "home": "خانه",
       "proj": "پروژه‌ها (۱۸)",
-      "monographs": "مونوگراف‌ها و دانش مهندسی (۶۹)",
+      "monographs": "تحقیقات، ذهن و R&D من (۷۴)",
       "sys": "کارخانه هوش مصنوعی و سیستم‌ها",
       "multimodal": "هوش چندحالته",
       "gate": "منشور مهندسی",
@@ -1650,28 +1653,28 @@ const T = {
     },
     "footer": "ایمان منصوری — معمار سیستم‌های نرم‌افزاری و مهندس هوش مصنوعی چندحالته",
     "monographs": {
-      "title": "مونوگراف‌های تخصصی و دانش مهندسی",
-      "sub": "۶۹ رساله تحلیلی-معماری در سیستم‌های توزیع‌شده، سواِرم‌های هوش مصنوعی، و مهندسی پرفورمنس",
+      "title": "یافته‌های تحقیق و توسعه (R&D)، معماری فکری و پژوهش‌های مستقل من",
+      "sub": "۷۴ رساله کامل (صفر تا صد) برآمده از تحقیقات شخصی، ذهن تحلیلی-سیستمی و آزمایش‌های مستقیم R&D ایمان منصوری در معماری سیستم، هوش مصنوعی، سایبرنتیک و شناخت",
       "chips": [
-        "۶۹ مونوگراف عمیق مهندسی سیستم",
-        "معماری Zero-GC در C# .NET 10 و سیستم‌های بلادرنگ",
-        "سواِرم‌های خودمختار هوش مصنوعی و ارکستراسیون ایجنت‌ها",
-        "خط لوله‌های چندحالته صوت، تصویر و روباتیک با تاخیر زیر ثانیه",
-        "۱۰۰٪ مهندسی محض (پالایش کامل و حذف محتوای غیرمرتبط)"
+        "۷۴ رساله کامل از تحقیقات و R&D شخصی من",
+        "متن کامل صفر تا صد به ۴ زبان (FA · EN · DE · ES)",
+        "۲۹۶ دیاگرام معماری اختصاصی ۴زبانه",
+        "تفکر سیستمی، هوش مصنوعی، سایبرنتیک و معماری شناختی",
+        "۱۰۰٪ زاییده ذهن و پژوهش مستقل (Independent R&D)"
       ],
-      "searchPlaceholder": "جستجوی بلادرنگ در ۶۹ مونوگراف، دیاگرام‌ها، معماری‌ها و برچسب‌ها...",
+      "searchPlaceholder": "جستجوی بلادرنگ در ۷۴ رساله R&D، دیاگرام‌ها، معماری‌ها و برچسب‌ها...",
       "clearSearch": "پاک کردن",
-      "filterAll": "همه (۶۹)",
+      "filterAll": "همه (۷۴)",
       "filterAI": "هوش مصنوعی و LLMها",
       "filterSys": "معماری سیستم و زیرساخت",
       "filterSci": "فلسفه هوش و نبوغ",
       "filterCareer": "آینده شغلی و بازار کار",
       "filterCode": "مهندسی نرم‌افزار و کد",
       "filterHw": "سخت‌افزار، گرافیک و لبه",
-      "cardBadge": "مونوگراف مهندسی",
+      "cardBadge": "یافته R&D شخصی",
       "minRead": "دقیقه مطالعه",
       "words": "کلمه",
-      "readMore": "مطالعه کامل رساله مهندسی",
+      "readMore": "مطالعه کامل در نمای تمام‌صفحه",
       "close": "بستن (Esc)",
       "prev": "مونوگراف قبلی",
       "next": "مونوگراف بعدی",
@@ -1679,8 +1682,14 @@ const T = {
       "clickToEnlarge": "برای مشاهده در لایت‌باکس بزرگ کلیک کنید",
       "tagsLabel": "برچسب‌های تخصصی",
       "noResults": "هیچ مونوگرافی مطابق با جستجوی شما یافت نشد.",
-      "allCount": "مجموعاً ۶۹ مونوگراف تخصصی",
-      "showingCount": "نمایش %1 از %2 مونوگراف"
+      "allCount": "مجموعاً ۷۴ رساله R&D و پژوهش مستقل",
+      "showingCount": "نمایش %1 از %2 رساله R&D",
+      "originBanner": "🧠 منشأ ۱۰۰٪ مستقل (Personal R&D): تمامی ۷۴ رساله و ۲۹۶ دیاگرام این صفحه مستقیماً حاصل تحقیقات شخصی، ذهن تحلیلی-غیرخطی و آزمایش‌های مستقیم تحقیق و توسعه (R&D) خودم است — متن کامل صفر تا صد و بدون هیچ‌گونه تلخیص یا حذف.",
+      "viewFullInline": "📖 نمایش متن کامل صفر تا صد همه مطالب در صفحه",
+      "viewCompactCards": "🗂 نمای کارت‌های فشرده",
+      "expandInline": "نمایش متن کامل در همین کارت ▾",
+      "collapseInline": "جمع کردن متن ▴",
+      "pageTitle": "یافته‌های R&D، تحقیقات و معماری فکری ایمان منصوری (۷۴ رساله کامل)"
     }
   },
   "en": {
@@ -1689,7 +1698,7 @@ const T = {
     "nav": {
       "home": "Home",
       "proj": "Projects (18)",
-      "monographs": "Engineering Monographs (69)",
+      "monographs": "My R&D & Original Research (74)",
       "sys": "AI Factory & Systems",
       "multimodal": "Multimodal AI",
       "gate": "Verification Gate",
@@ -3159,28 +3168,28 @@ const T = {
     },
     "footer": "Iman Mansouri — Architect & Multimodal AI Engineer",
     "monographs": {
-      "title": "Engineering Monographs & Deep Tech Knowledge",
-      "sub": "69 rigorous architectural treatises on distributed systems, autonomous AI swarms, sub-second multimodal pipelines, and zero-allocation high-performance computing",
+      "title": "Original R&D Treatises — Born from My Own Research, Systems Mind & Experimentation",
+      "sub": "74 unabridged (0-to-100) monographs originating directly from Iman Mansouri’s independent R&D, original systems thinking, and hands-on architectural research",
       "chips": [
-        "69 Deep-Tech Systems Monographs",
-        "Zero-GC C# .NET 10 & High-Throughput Engines",
-        "Autonomous Multi-Agent Swarms & Orchestration",
-        "Sub-Second Multimodal Audio, Vision & Robotics Pipelines",
-        "100% Pure Engineering (Zero Non-Technical Noise)"
+        "74 Unabridged Original R&D Treatises",
+        "Complete 0-to-100 Text in 4 Languages (FA · EN · DE · ES)",
+        "296 Localized Architectural Diagrams",
+        "Systems Architecture, AI Swarms, Cybernetics & Cognition",
+        "100% Personal Research & Original Systems Mind"
       ],
-      "searchPlaceholder": "Real-time search across 69 monographs, architectures, algorithms & tags...",
+      "searchPlaceholder": "Real-time search across 74 original R&D treatises, architectures, diagrams & tags...",
       "clearSearch": "Clear",
-      "filterAll": "All (69)",
+      "filterAll": "All (74)",
       "filterAI": "AI & LLMs",
       "filterSys": "Systems & Infrastructure",
       "filterSci": "Philosophy of Intelligence",
       "filterCareer": "Career & High Agency",
       "filterCode": "Software Engineering & Code",
       "filterHw": "Hardware, Edge AI & Graphics",
-      "cardBadge": "Technical Monograph",
+      "cardBadge": "Original R&D Treatise",
       "minRead": "min read",
       "words": "words",
-      "readMore": "Read Full Technical Monograph",
+      "readMore": "Open Full-Screen Treatise Reader",
       "close": "Close (Esc)",
       "prev": "Previous Monograph",
       "next": "Next Monograph",
@@ -3188,8 +3197,14 @@ const T = {
       "clickToEnlarge": "Click to enlarge in full-screen lightbox",
       "tagsLabel": "Specialized Tags",
       "noResults": "No monographs matched your search query.",
-      "allCount": "Total 69 Engineering Monographs",
-      "showingCount": "Showing %1 of %2 monographs"
+      "allCount": "Total 74 Original R&D Treatises",
+      "showingCount": "Showing %1 of %2 R&D treatises",
+      "originBanner": "🧠 100% Original R&D Authorship: Every single treatise and localized architectural diagram on this page originates directly from my own independent research, non-linear systems mind, and empirical R&D — presented 0-to-100 unabridged across 4 languages.",
+      "viewFullInline": "📖 Show Complete 0-to-100 Text of All Treatises Inline",
+      "viewCompactCards": "🗂 Compact Card Grid View",
+      "expandInline": "Expand Full Text Here ▾",
+      "collapseInline": "Collapse Text ▴",
+      "pageTitle": "Original R&D, Personal Research & Systems Mind — Iman Mansouri (74 Monographs)"
     }
   },
   "de": {
@@ -3198,7 +3213,7 @@ const T = {
     "nav": {
       "home": "Startseite",
       "proj": "Projekte (18)",
-      "monographs": "Monographien (69)",
+      "monographs": "Meine F&E & Forschung (74)",
       "sys": "KI-Fabrik & Systeme",
       "multimodal": "Multimodale KI",
       "gate": "Verifikations-Gate",
@@ -4667,28 +4682,28 @@ const T = {
     },
     "footer": "Iman Mansouri — Systemarchitekt & Ingenieur für multimodale KI",
     "monographs": {
-      "title": "Engineering-Monographien & Deep-Tech-Wissen",
-      "sub": "69 tiefgehende technische Abhandlungen über verteilte Systeme, autonome KI-Schwärme, Sub-Sekunden-KI-Pipelines und High-Performance-Engineering",
+      "title": "Eigene F&E-Monographien — Aus meiner persönlichen Forschung, Denkweise & Systempraxis",
+      "sub": "74 ungekürzte (0-bis-100) Abhandlungen direkt aus Iman Mansouris unabhängiger Forschung & Entwicklung (R&D), eigenem Systemdenken und praktischer Architekturarbeit",
       "chips": [
-        "69 Deep-Tech-Monographien",
-        "Zero-GC C# .NET 10 & Hochdurchsatz-Systeme",
-        "Autonome Multi-Agent-Schwärme & Orchestrierung",
-        "Sub-Sekunden Multimodale Audio-, Bild- & Robotik-Pipelines",
-        "100% Reines Engineering (Keine irrelevanten Inhalte)"
+        "74 Ungekürzte Original-F&E-Monographien",
+        "Vollständiger Text (0–100 %) in 4 Sprachen (FA · EN · DE · ES)",
+        "296 Lokalisierte Architekturdiagramme",
+        "Systemarchitektur, KI-Schwärme, Kybernetik & Kognition",
+        "100 % Unabhängige Eigenforschung & Systemdenken"
       ],
-      "searchPlaceholder": "Echtzeitsuche in 69 Monographien, Architekturen, Algorithmen & Tags...",
+      "searchPlaceholder": "Echtzeitsuche in 74 eigenen F&E-Monographien, Architekturen, Diagrammen & Tags...",
       "clearSearch": "Löschen",
-      "filterAll": "Alle (69)",
+      "filterAll": "Alle (74)",
       "filterAI": "KI & Sprachmodelle",
       "filterSys": "Systemarchitektur & Infrastruktur",
       "filterSci": "Philosophie der Intelligenz",
       "filterCareer": "Karriere & High Agency",
       "filterCode": "Software-Engineering & Code",
       "filterHw": "Hardware, Edge-KI & Grafik",
-      "cardBadge": "Technische Monographie",
+      "cardBadge": "Eigene F&E-Monographie",
       "minRead": "Min. Lesezeit",
       "words": "Wörter",
-      "readMore": "Vollständige Monographie lesen",
+      "readMore": "Im Vollbild-Reader öffnen",
       "close": "Schließen (Esc)",
       "prev": "Vorherige Monographie",
       "next": "Nächste Monographie",
@@ -4696,8 +4711,14 @@ const T = {
       "clickToEnlarge": "Klicken für Vollbildansicht",
       "tagsLabel": "Fachbegriffe & Tags",
       "noResults": "Keine Monographien gefunden.",
-      "allCount": "Insgesamt 69 Fachmonographien",
-      "showingCount": "Zeige %1 von %2 Monographien"
+      "allCount": "Insgesamt 74 eigene F&E-Monographien",
+      "showingCount": "Zeige %1 von %2 F&E-Monographien",
+      "originBanner": "🧠 100 % Eigene F&E & Geistige Urheberschaft: Sämtliche 74 Abhandlungen und 296 lokalisierten Architekturdiagramme stammen unmittelbar aus meiner eigenen Forschung (R&D), meinem nichtlinearen Systemdenken und realen Experimenten — vollständig und ungekürzt in 4 Sprachen.",
+      "viewFullInline": "📖 Vollständigen Text (0–100 %) aller Beiträge auf der Seite anzeigen",
+      "viewCompactCards": "🗂 Kompakte Kartenansicht",
+      "expandInline": "Volltext hier ausklappen ▾",
+      "collapseInline": "Text einklappen ▴",
+      "pageTitle": "Eigene F&E, Forschung & Systemdenken — Iman Mansouri (74 Monographien)"
     }
   },
   "es": {
@@ -4706,7 +4727,7 @@ const T = {
     "nav": {
       "home": "Inicio",
       "proj": "Proyectos (18)",
-      "monographs": "Monografías (69)",
+      "monographs": "Mi I+D e Investigación (74)",
       "sys": "Fábrica IA y Sistemas",
       "multimodal": "IA Multimodal",
       "gate": "Puerta de Verificación",
@@ -6175,28 +6196,28 @@ const T = {
     },
     "footer": "Iman Mansouri — Arquitecto de Sistemas e Ingeniero de IA Multimodal",
     "monographs": {
-      "title": "Monografías de Ingeniería y Conocimiento Deep Tech",
-      "sub": "69 tratados técnicos exhaustivos sobre sistemas distribuidos, enjambres autónomos de IA, canalizaciones multimodales de subsegundo e ingeniería de alto rendimiento",
+      "title": "Monografías de I+D Propia — Nacidas de Mi Investigación, Mente Sistémica y Experimentación",
+      "sub": "74 tratados íntegros (de 0 a 100) surgidos directamente de la investigación y desarrollo (I+D) independiente, el pensamiento original y la práctica arquitectónica de Iman Mansouri",
       "chips": [
-        "69 Monografías de Deep-Tech",
-        "C# .NET 10 Zero-GC y Sistemas de Alto Rendimiento",
-        "Enjambres Autónomos de Multi-Agentes y Orquestación",
-        "Canales Multimodales de Audio, Visión y Robótica por Debajo del Segundo",
-        "100% Pura Ingeniería (Cero Ruido No Técnico)"
+        "74 Tratados Íntegros de I+D Propia",
+        "Texto Completo 0 a 100 % en 4 Idiomas (FA · EN · DE · ES)",
+        "296 Diagramas Arquitectónicos Localizados",
+        "Arquitectura de Sistemas, IA, Cibernética y Cognición",
+        "100 % Investigación Personal y Mente Original"
       ],
-      "searchPlaceholder": "Búsqueda en tiempo real en 69 monografías, arquitecturas, algoritmos y etiquetas...",
+      "searchPlaceholder": "Búsqueda en tiempo real en 74 monografías de I+D propia, arquitecturas, diagramas y etiquetas...",
       "clearSearch": "Borrar",
-      "filterAll": "Todas (69)",
+      "filterAll": "Todas (74)",
       "filterAI": "IA y Modelos de Lenguaje",
       "filterSys": "Arquitectura de Sistemas e Infraestructura",
       "filterSci": "Filosofía de la Inteligencia y Ciencia",
       "filterCareer": "Carrera y Alta Agencia",
       "filterCode": "Ingeniería de Software y Código",
       "filterHw": "Hardware, IA en el Borde y Gráficos",
-      "cardBadge": "Monografía Técnica",
+      "cardBadge": "Monografía de I+D Propia",
       "minRead": "min de lectura",
       "words": "palabras",
-      "readMore": "Leer Monografía Completa",
+      "readMore": "Abrir Lector a Pantalla Completa",
       "close": "Cerrar (Esc)",
       "prev": "Monografía Anterior",
       "next": "Monografía Siguiente",
@@ -6204,8 +6225,14 @@ const T = {
       "clickToEnlarge": "Clic para ampliar en pantalla completa",
       "tagsLabel": "Etiquetas Especializadas",
       "noResults": "No se encontraron monografías que coincidan con la búsqueda.",
-      "allCount": "Total 69 Monografías de Ingeniería",
-      "showingCount": "Mostrando %1 de %2 monografías"
+      "allCount": "Total 74 Monografías de I+D Propia",
+      "showingCount": "Mostrando %1 de %2 tratados de I+D",
+      "originBanner": "🧠 100 % Autoría e I+D Propia: Cada uno de los 74 tratados y 296 diagramas arquitectónicos proviene directamente de mi propia investigación independiente (R&D), mi mente analítico-sistémica y experimentación real — texto completo de 0 a 100 sin recortes en 4 idiomas.",
+      "viewFullInline": "📖 Mostrar Texto Completo (0 a 100 %) de Todo en Página",
+      "viewCompactCards": "🗂 Vista Compacta de Tarjetas",
+      "expandInline": "Desplegar Texto Completo Aquí ▾",
+      "collapseInline": "Contraer Texto ▴",
+      "pageTitle": "I+D Propia, Investigación y Mente Sistémica — Iman Mansouri (74 Monografías)"
     }
   }
 };

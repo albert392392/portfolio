@@ -867,3 +867,89 @@ footer a{color:var(--tx2)}
   font-size: 13.5px;
   cursor: pointer;
 }
+
+/* ---------- MONOGRAPHS PERSONAL R&D BANNER & FULL 0-TO-100 INLINE VIEW ---------- */
+.mono-origin-banner {
+  margin: 14px 0 18px;
+  background: linear-gradient(135deg, rgba(34,211,238,.11), rgba(168,85,247,.09));
+  border: 1px solid rgba(34,211,238,.36);
+  border-inline-start: 4px solid var(--cy);
+  color: var(--tx);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.mono-counter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.mono-counter-bar .mono-counter-info {
+  margin-bottom: 0;
+}
+
+.mono-view-toggle {
+  font-size: 13px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(34,211,238,.38);
+  background: rgba(34,211,238,.09);
+  color: #8ee6f5;
+}
+
+.mono-view-toggle.on {
+  background: linear-gradient(92deg, var(--cy2), #7c3aed);
+  border-color: transparent;
+  color: #fff;
+}
+
+.mono-grid.full-mode {
+  grid-template-columns: 1fr;
+}
+
+.mono-card.expanded {
+  grid-column: 1 / -1;
+}
+
+.mono-card-thumb.full-thumb {
+  aspect-ratio: auto;
+  max-height: 520px;
+  background: #05080f;
+}
+
+.mono-card-thumb.full-thumb img {
+  object-fit: contain;
+  max-height: 520px;
+}
+
+.mono-inline-fulltext {
+  margin: 8px 0 18px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: rgba(5,8,15,.58);
+  border: 1px solid var(--line);
+}
+
+.mono-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.mono-card-actions .mono-expand-btn {
+  flex: 1 1 auto;
+  justify-content: center;
+  font-size: 13px;
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+
+.mono-card-actions .mono-read-btn {
+  flex: 1 1 auto;
+  width: auto;
+}
