@@ -56,8 +56,8 @@
     var meta = el('div','meta'); t.hero.chips.forEach(function(c){meta.appendChild(el('span','chip',c));});
     box.appendChild(meta);
     var cta = el('div','cta');
-    cta.innerHTML = '<a class="btn primary" href="#resume">'+t.hero.cta1+'</a>'+
-      '<a class="btn" href="#proj">'+t.hero.cta2+'</a>'+
+    cta.innerHTML = '<a class="btn primary" href="#proj">'+t.hero.cta2+'</a>'+
+      '<a class="btn" href="#monographs">'+t.nav.monographs+'</a>'+
       '<a class="btn" href="'+LINKS.telegram+'" target="_blank" rel="noopener">Telegram: @imanmansouri1 &#8599;</a>';
     box.appendChild(cta);
     hero.appendChild(ph); hero.appendChild(box); p.appendChild(hero);
@@ -540,43 +540,6 @@
     p.appendChild(el('h3','sub',h.kidT));
     p.appendChild(el('p','lead',h.kid));
     p.appendChild(gallery(IMG.kid, h.caps, 'g3'));
-    return p;
-  }
-
-  /* ---------- RÉSUMÉ WITH 2 HIGH-RES EXECUTIVE PAGES ---------- */
-  var rdoc='fa';
-  function pageResume(t){
-    var r = t.resume, p = el('div');
-    p.appendChild(el('h2','sec',r.title+' <em>'+r.sub+'</em>'));
-    p.appendChild(el('p','lead',r.intro));
-
-    var tabs = el('div','rtabs');
-    [['fa',r.fa],['en',r.en]].forEach(function(x){
-      var b=el('button',(x[0]===rdoc?'on':''),x[1]);
-      b.addEventListener('click',function(){ rdoc=x[0]; render(); });
-      tabs.appendChild(b);
-    });
-    p.appendChild(tabs);
-
-    var file='assets/resume-'+rdoc+'.pdf';
-    var row = el('div','cta'); row.style.marginTop='0';
-    row.innerHTML = '<a class="btn primary" href="'+file+'" target="_blank" rel="noopener">'+r.open+' &#8599;</a>'+
-                    '<a class="btn" href="'+file+'" download>'+r.dl+' &#8595;</a>';
-    p.appendChild(row);
-
-    var viewer = el('div','viewer');
-    viewer.innerHTML = '<iframe title="resume" src="'+file+'#view=FitH"></iframe>';
-    p.appendChild(viewer);
-    p.appendChild(el('p','lead',r.hint)).style.cssText='font-size:13.5px;margin-top:16px;font-weight:600';
-
-    var name = (rdoc==='fa'?r.fa:r.en);
-    var ids=[], caps={};
-    for(var i=1;i<=2;i++){
-      var src='assets/resume/exec-'+rdoc+'-'+i+'.jpg';
-      ids.push(src);
-      caps[src]=name+' — '+num(i)+'/'+num(2);
-    }
-    p.appendChild(gallery(ids, caps, 'g2'));
     return p;
   }
 
@@ -1140,7 +1103,6 @@
     gate: pageGate,
     neon: pageNeon,
     honors: pageHonors,
-    resume: pageResume,
     videos: pageVideos
   };
   var ICONS = {
@@ -1152,7 +1114,6 @@
     gate: '🛡',
     neon: '▶',
     honors: '★',
-    resume: '▣',
     videos: '▷'
   };
   var current='home';

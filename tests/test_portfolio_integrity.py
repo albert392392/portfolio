@@ -41,6 +41,31 @@ class PortfolioIntegrityTests(unittest.TestCase):
         self.assertTrue((ROOT / "assets" / "app.js").exists())
         self.assertTrue((ROOT / "mana-demo" / "index.html").exists())
 
+    def test_resume_section_is_removed_from_portfolio(self):
+        app_js = (ROOT / "assets" / "app.js").read_text(encoding="utf-8")
+        i18n_js = (ROOT / "assets" / "i18n.js").read_text(encoding="utf-8")
+        index_html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertNotIn("#resume", app_js)
+        self.assertNotIn("pageResume", app_js)
+        self.assertNotIn("resume:", app_js)
+        self.assertNotIn("#resume", index_html)
+        if shutil.which("node"):
+            probe = (
+                "const fs=require('fs'),vm=require('vm');"
+                "const c={window:{}};"
+                "vm.runInNewContext(fs.readFileSync(process.argv[1],'utf8')+';this.__o={T}',c);"
+                "console.log(JSON.stringify(c.__o.T));"
+            )
+            res = subprocess.run(
+                ["node", "-e", probe, str(ROOT / "assets" / "i18n.js")],
+                capture_output=True, text=True, encoding="utf-8", check=True,
+            )
+            T = json.loads(res.stdout)
+            for lang, ldata in T.items():
+                self.assertNotIn("resume", ldata, f"{lang}.resume should be removed")
+                self.assertNotIn("resume", ldata.get("nav", {}), f"{lang}.nav.resume should be removed")
+                self.assertNotIn("cta1", ldata.get("hero", {}), f"{lang}.hero.cta1 should be removed")
+
     def test_galleries_and_monographs_have_no_duplicates_and_files_exist(self):
         if not shutil.which("node"):
             self.skipTest("node required for JS evaluation")

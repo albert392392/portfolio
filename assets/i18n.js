@@ -189,7 +189,6 @@ const T = {
       "gate": "منشور مهندسی",
       "neon": "Neon Run",
       "honors": "افتخارات و اسناد",
-      "resume": "رزومه رسمی (PDF)",
       "videos": "ویدیوها"
     },
     "hero": {
@@ -202,7 +201,6 @@ const T = {
         "کارت پایان خدمت (معافیت دائم)",
         "آماده همکاری و استخدام بین‌المللی"
       ],
-      "cta1": "دانلود و مشاهده رزومه (PDF)",
       "cta2": "مشاهده همه پروژه‌ها (۱۸)",
       "cta3": "تماس و گفت‌وگو"
     },
@@ -1634,16 +1632,6 @@ const T = {
         "archer-victory": "آرش کمانگیر — صفحه پیروزی پایان مرحله ۲ با ۳ ستاره و دریافت جایزه"
       }
     },
-    "resume": {
-      "title": "رزومه رسمی مهندسی (فارسی و انگلیسی)",
-      "sub": "فایل PDF اجرایی ۲ صفحه‌ای آماده پرینت + پیش‌نمایش هر ۲ صفحه با کیفیت بالا",
-      "intro": "نسخه اجرایی، فشرده و به‌روزشده رزومه به دو زبان فارسی و انگلیسی در قالب استاندارد ۲ صفحه‌ای A4 آماده شده است. می‌توانید فایل PDF را مستقیماً دانلود کنید یا هر دو صفحه را با وضوح بالا همین‌جا بررسی کنید.",
-      "fa": "نسخه فارسی (PDF)",
-      "en": "نسخه انگلیسی (PDF)",
-      "open": "باز کردن فایل کامل PDF",
-      "dl": "دانلود فایل PDF",
-      "hint": "پیش‌نمایش ۲ صفحه نسخه اجرایی با وضوح بالا (روی هر صفحه کلیک کنید تا بزرگ شود):"
-    },
     "videos": {
       "title": "آرشیو ویدیوهای واقعی محصولات و دموها",
       "sub": "۲۶ ویدیوی واقعی از کارکرد نرم‌افزارها · بیش از ۵۰ دقیقه مستندات بدون نیاز به نصب",
@@ -1703,7 +1691,6 @@ const T = {
       "gate": "Verification Gate",
       "neon": "Neon Run",
       "honors": "Honors & Proofs",
-      "resume": "Official Résumé (PDF)",
       "videos": "Videos"
     },
     "hero": {
@@ -1716,7 +1703,6 @@ const T = {
         "Military Service Exempt",
         "Open to Global & Remote Roles"
       ],
-      "cta1": "View & Download Résumé (PDF)",
       "cta2": "Explore All 18 Projects",
       "cta3": "Contact & Discuss"
     },
@@ -3148,16 +3134,6 @@ const T = {
         "archer-victory": "Arash Kamangir — Level 2 Complete Screen with 3-Star Rating & Coin Reward"
       }
     },
-    "resume": {
-      "title": "Official Engineering Résumé",
-      "sub": "Print-ready A4 PDF editions and high-resolution page previews",
-      "intro": "My streamlined executive engineering résumé is published in both English and Persian in crisp 2-page A4 format. Download either PDF directly or inspect both pages in high resolution below.",
-      "fa": "Persian Edition (RTL PDF)",
-      "en": "English Edition (PDF)",
-      "open": "Open Fullscreen PDF",
-      "dl": "Download PDF File",
-      "hint": "High-resolution preview of both executive A4 pages (click either page to zoom):"
-    },
     "videos": {
       "title": "Product Video Archive — Real Working Demos",
       "sub": "26 recorded walkthroughs · 50+ minutes of live footage · plays in browser",
@@ -3217,7 +3193,6 @@ const T = {
       "gate": "Verifikations-Gate",
       "neon": "Neon Run",
       "honors": "Auszeichnungen",
-      "resume": "Lebenslauf (PDF)",
       "videos": "Videos (26)"
     },
     "hero": {
@@ -3230,7 +3205,6 @@ const T = {
         "Vollständige Reisefreiheit & Standortflexibilität",
         "Offen für internationale & Remote-Rollen"
       ],
-      "cta1": "Lebenslauf ansehen & laden (PDF)",
       "cta2": "Alle 18 Projekte entdecken",
       "cta3": "Kontakt aufnehmen"
     },
@@ -4661,16 +4635,6 @@ const T = {
         "archer-victory": "Arash Kamangir — Abschlussbildschirm Level 2 mit 3 Sternen & Münzbelohnung"
       }
     },
-    "resume": {
-      "title": "Offizieller Ingenieur-Lebenslauf",
-      "sub": "Druckfertige A4-PDF-Ausgaben und hochauflösende Seitenvorschau",
-      "intro": "Mein kompakter Executive-Lebenslauf (2 A4-Seiten) liegt auf Englisch und Persisch vor. Laden Sie die PDF-Datei direkt herunter oder betrachten Sie beide Seiten hochauflösend in der Vorschau.",
-      "fa": "Persische Ausgabe (RTL PDF)",
-      "en": "Englische Ausgabe (PDF)",
-      "open": "PDF im Vollbild öffnen",
-      "dl": "PDF-Datei herunterladen",
-      "hint": "Hochauflösende Vorschau beider A4-Seiten (zum Vergrößern anklicken):"
-    },
     "videos": {
       "title": "Produkt-Videoarchiv — Echte Live-Demos",
       "sub": "26 aufgenommene Demonstrationen · 50+ Minuten Laufzeit · direkt im Browser",
@@ -4730,7 +4694,6 @@ const T = {
       "gate": "Puerta de Verificación",
       "neon": "Neon Run",
       "honors": "Premios y Títulos",
-      "resume": "Currículum (PDF)",
       "videos": "Videos (26)"
     },
     "hero": {
@@ -4743,7 +4706,6 @@ const T = {
         "Situación militar resuelta (Exento)",
         "Disponible para roles globales y remotos"
       ],
-      "cta1": "Ver y Descargar Currículum (PDF)",
       "cta2": "Explorar los 18 Proyectos",
       "cta3": "Contactar y Conversar"
     },
@@ -6173,16 +6135,6 @@ const T = {
         "archer-shop": "Arash Kamangir — Tienda de Armería y Mejoras (Iron Bow, Wooden Bow, Armadura y Craft)",
         "archer-victory": "Arash Kamangir — Pantalla de Victoria del Nivel 2 con 3 Estrellas y Recompensa"
       }
-    },
-    "resume": {
-      "title": "Currículum Oficial de Ingeniería",
-      "sub": "Ediciones PDF en formato A4 listas para imprimir y vista previa HD",
-      "intro": "Mi currículum ejecutivo de ingeniería (2 páginas A4) está disponible en inglés y persa. Descarga el PDF directamente o inspecciona ambas páginas en alta resolución aquí mismo.",
-      "fa": "Edición Persa (PDF RTL)",
-      "en": "Edición Inglesa (PDF)",
-      "open": "Abrir PDF en pantalla completa",
-      "dl": "Descargar archivo PDF",
-      "hint": "Vista previa de alta resolución de ambas páginas A4 (haz clic para ampliar):"
     },
     "videos": {
       "title": "Archivo de Videos — Demostraciones Reales",
