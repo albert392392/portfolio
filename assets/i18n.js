@@ -146,6 +146,7 @@ const LINKS = {
   "mail": "mailto:iman392392@gmail.com",
   "tel": "tel:+989331655416",
   "telegram": "https://t.me/imanmansouri1/",
+  "youtube": "https://www.youtube.com/@iman_albert_6606moderngeek",
   "instagram": "https://instagram.com/albert.net01",
   "github": "https://github.com/albert392392",
   "antigravity": "https://github.com/albert392392/antigravity-scroll-unpin",

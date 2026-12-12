@@ -49,6 +49,8 @@ class PortfolioIntegrityTests(unittest.TestCase):
         self.assertNotIn("pageResume", app_js)
         self.assertNotIn("resume:", app_js)
         self.assertNotIn("#resume", index_html)
+        self.assertIn("LINKS.youtube", app_js)
+        self.assertIn("https://www.youtube.com/@iman_albert_6606moderngeek", i18n_js)
         if shutil.which("node"):
             probe = (
                 "const fs=require('fs'),vm=require('vm');"

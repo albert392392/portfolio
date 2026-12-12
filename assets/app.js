@@ -1161,6 +1161,7 @@
       '<div class="footer-socials">' +
         '<a class="fs-btn" href="'+LINKS.mail+'">✉ Email</a>' +
         '<a class="fs-btn" href="'+LINKS.telegram+'" target="_blank" rel="noopener">✈ Telegram (@imanmansouri1)</a>' +
+        '<a class="fs-btn" href="'+LINKS.youtube+'" target="_blank" rel="noopener">▶ YouTube (@iman_albert_6606moderngeek)</a>' +
         '<a class="fs-btn" href="'+LINKS.instagram+'" target="_blank" rel="noopener">📷 Instagram (@albert.net01)</a>' +
         '<a class="fs-btn" href="'+LINKS.github+'" target="_blank" rel="noopener">🐙 GitHub (albert392392)</a>' +
         '<a class="fs-btn" href="'+LINKS.antigravity+'" target="_blank" rel="noopener">⭐ antigravity-scroll-unpin</a>' +
