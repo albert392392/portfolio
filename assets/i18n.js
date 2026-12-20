@@ -208,19 +208,19 @@ const T = {
     "stats": [
       [
         "۱۴ مخزن",
-        "کدبیس ممیزی‌شده با ۷۵۸ هزار فایل و ۶۱ گیگابایت کد و دارایی"
+        "کدبیس‌های مهندسی فعال با تاریخچه گیت و تست‌های خودکار"
       ],
       [
-        "۱۷ / ۱۷",
-        "سرویس زنده کانتینری با تست سلامت فعال در UniversalSystem"
+        "178 RCAs",
+        "درس ریشه‌ای (L01–L182) با هارنس Mutation-Tested"
       ],
       [
-        "+۳۰۷٬۰۰۰",
-        "خط کد پروداکشن واقعی (۲۳۸K C# + ۶۹K Python)"
+        "۱٬۲۰۰+",
+        "تست خودکار واقعی (952 Universal + 248 CoPilot)"
       ],
       [
-        "۶۷۱ RPS",
-        "توان پردازش ۶۷۱ درخواست در ثانیه اندازه‌گیری‌شده تحت بار"
+        "158.5 RPS",
+        "بنچمارک k6 (p95 enqueue 7.05ms · 0% خطا)"
       ],
       [
         "رویداد Negative Five",
@@ -235,7 +235,7 @@ const T = {
       "title": "من در یک نگاه — هم برای مدیران، هم برای مهندسان",
       "sub": "پل بین ایده‌های هوش مصنوعی و نرم‌افزارهای قابل اعتمادِ آماده بازار",
       "p1": "به زبان ساده، من <b>نرم‌افزارهایی می‌سازم که کارهای سنگین انسانی را به‌صورت خودکار، سریع و بدون خطا انجام می‌دهند</b> — از ربات‌های هوشمندِ کنترل کامپیوتر و مترجم هم‌زمان صوت و تصویر تا سامانه‌های حسابداری سازمانی، موتورهای محتوا و بازی‌های تجاری. از نظر فنی، تخصص من <b>معماری سیستم‌های توزیع‌شده، تیم‌های هماهنگ ایجنت‌های هوش مصنوعی و پردازش بلادرنگ صوت/تصویر روی GPU</b> است: طراحی ماشین‌های حالت قطعی، بازیابی مستند از پایگاه برداری (RAG)، ممیزی امنیتی زنجیره‌ای و بهینه‌سازی بدون افت فریم در C#.",
-      "p2": "طی سال‌های اخیر <b>۱۸ سیستم کامل و محصول واقعی</b> را از صفر تا استقرار نهایی ساخته‌ام: کارخانه اسناد پژوهشی (۶۹ هزار خط کد پایتون)، دستیار خودمختار کنترل دسکتاپ، مترجم لحظه‌ای روی کارت گرافیک، پلتفرم کامل حسابداری ابری Zoho Books Clone با ۱۱۸ صفحه، سامانه زردیجیت، مرکز فرماندهی محتوای Auro، پلتفرم آموزش زبان با ۷۲ درس، پلتفرم خودکارسازی UniversalSystem و بازی‌های منتشرشده در کافه‌بازار و مایکت.",
+      "p2": "طی سال‌های اخیر <b>۱۸ سیستم کامل و محصول واقعی</b> را از صفر تا استقرار نهایی ساخته‌ام: کارخانه اسناد پژوهشی (۴۶٬۵۵۷ خط کد پایتون)، دستیار خودمختار کنترل دسکتاپ (GeminiLiveCoPilot v5.1.0 با ۲۴۸ تست)، مترجم لحظه‌ای روی کارت گرافیک، پلتفرم حسابداری ابری Zoho Books Clone (تیم ۵ نفره، ۱۱۸ صفحه)، سامانه زردیجیت، مرکز محتوای Auro، پلتفرم آموزش زبان با ۷۲ درس (۳۰۰ کامیت)، هارنس محلی UniversalSystem و بازی‌های منتشرشده در کافه‌بازار و مایکت.",
       "cards": [
         {
           "t": "۱. اتوماسیون نرم‌افزار، ایجنت‌ها و پژوهش بدون توهم",
@@ -275,7 +275,7 @@ const T = {
           "badgeText": "🔒 پلتفرم یکپارچه سازمانی",
           "name": "UniversalSystem — پلتفرم یکپارچه اتوماسیون و سیستم‌سازی نرم‌افزار",
           "role": "معمار سیستم و طراح زیرساخت",
-          "desc": "<b>کاربرد:</b> بستر مهندسی یکپارچه برای هماهنگ‌سازی ایجنت‌های هوش مصنوعی، ساخت سریع سرویس‌های جدید، مدیریت حافظه سازمانی و کنترل کیفیت خودکار پیش از تحویل.<br><br><b>نحوه کارکرد و قابلیت‌ها:</b> از ۱۷ مایکروسرویس مستقل کانتینری تشکیل شده که هسته FastAPI پایتون، بک‌اند .NET 10، جست‌وجوی برداری Qdrant، صف‌های پردازش موازی و داشبوردهای مانیتورینگ زنده را زیر یک دروازه واحد متحد می‌کند تا پروژه‌ها با سرعت بالا، تست سلامت و ردیابی امنیتی (۶۷۱ درخواست در ثانیه) اجرا شوند.",
+          "desc": "<b>کاربرد:</b> بستر آزمایشگاهی/محلی یکپارچه برای هماهنگ‌سازی ایجنت‌های هوش مصنوعی، ساخت سریع سرویس‌های جدید، مدیریت حافظه سازمانی و کنترل کیفیت خودکار پیش از تحویل.<br><br><b>نحوه کارکرد و قابلیت‌ها:</b> از ۲۱ سرویس مستقل Compose کانتینری (۵۷۶ کامیت و ۹۵۲ تست pytest) تشکیل شده که هسته FastAPI پایتون، بک‌اند .NET 10، جست‌وجوی برداری Qdrant، صف اولویت‌دار Celery و داشبوردهای مانیتورینگ زنده را زیر یک دروازه واحد متحد می‌کند؛ تست‌شده با k6 (۱۵۸.۵ RPS، p95 enqueue 7.05ms، ۰٪ خطا) و بنچمارک ۴ورکر API (۶۷۱ در برابر ۲۳۱ RPS).",
           "tags": [
             "FastAPI",
             "C# .NET 10",
@@ -286,10 +286,10 @@ const T = {
             "Observability"
           ],
           "arch": [
-            "معماری ۱۷ مایکروسرویس مجزا با دروازه ورودی متمرکز YARP و داشبورد مدیریت Next.js 15",
-            "حافظه بلندمدت جست‌وجوی معنایی (RAG) روی Qdrant برای دسترسی مستند به سوابق و تصمیم‌های فنی",
-            "ثبت رخدادها و تأییدیه‌های انسانی در دفترکل رمزنگاری‌شده با استاندارد HMAC-SHA256",
-            "تست‌شده زیر بار واقعی با توان اندازه‌گیری‌شده ۶۷۱ درخواست در ثانیه و گیت‌های سلامت مداوم"
+            "معماری آزمایشگاهی/محلی ۲۱ سرویس Compose با دروازه ورودی متمرکز YARP و داشبورد مدیریت Next.js 15",
+            "حافظه بلندمدت جست‌وجوی معنایی (RAG) روی Qdrant برای دسترسی مستند به سوابق و ۱۷۸ درس ریشه‌ای (RCA)",
+            "ثبت رخدادها و تأییدیه‌های انسانی در دفترکل رمزنگاری‌شده با استاندارد HMAC-SHA256 (3,638/3,638 معتبر در CoPilot)",
+            "بنچمارک زنده k6 (۱۵۸.۵ RPS · p95 enqueue 7.05ms · 0% خطا) و تست ۴ورکر API (۶۷۱ در برابر ۲۳۱ RPS)"
           ],
           "images": [
             "us-arch-fa",
@@ -304,10 +304,10 @@ const T = {
           "badgeText": "🔒 مخزن سازمانی خصوصی",
           "name": "Universal Doc Factory — کارخانه پژوهش زنده و تولید اسناد بدون توهم",
           "role": "معمار سیستم و مهندس تایپوگرافی RTL",
-          "desc": "<b>کاربرد:</b> حل بزرگ‌ترین مشکل ابزارهای متنی هوش مصنوعی — یعنی تولید آمار و جملات ساختگی. این سامانه برای پژوهشگران، مدیران و تیم‌های فنی گزارش‌ها، پیشنهادها و ارائه‌های کاملاً مستند تولید می‌کند.<br><br><b>نحوه کارکرد:</b> ابتدا موضوع و مخاطب تحلیل می‌شود، سپس موتور پژوهش در وب واقعی جست‌وجو کرده و صفحات اصلی را می‌خواند؛ بعد ساختار سند، جدول‌ها و نمودارها چیده می‌شود و در پایان ربات ناظر در ۳ دور متوالی تک‌تک جملات و اعداد را با منبع اصلی تطبیق می‌دهد تا اگر ادعایی سند نداشت، اجازه خروجی ندهد.<br><br><b>قابلیت‌های کلیدی:</b> تولید هم‌زمان سه خروجی آماده چاپ و ویرایش (PDF چاپی، Word و پاورپوینت PPTX) با یک فرمان بدون نیاز به نصب Microsoft Office، پشتیبانی کامل از فارسی راست‌به‌چپ (RTL) و انگلیسی کنار هم، رسم خودکار نمودارهای واقعی و پوشاندن ۹ دامنه تخصصی در ۶۹٬۰۴۴ خط کد پایتون.",
+          "desc": "<b>کاربرد:</b> حل بزرگ‌ترین مشکل ابزارهای متنی هوش مصنوعی — یعنی تولید آمار و جملات ساختگی. این سامانه برای پژوهشگران، مدیران و تیم‌های فنی گزارش‌ها، پیشنهادها و ارائه‌های کاملاً مستند تولید می‌کند.<br><br><b>نحوه کارکرد:</b> ابتدا موضوع و مخاطب تحلیل می‌شود، سپس موتور پژوهش در وب واقعی جست‌وجو کرده و صفحات اصلی را می‌خواند؛ بعد ساختار سند، جدول‌ها و نمودارها چیده می‌شود و در پایان ربات ناظر در ۳ دور متوالی تک‌تک جملات و اعداد را با منبع اصلی تطبیق می‌دهد تا اگر ادعایی سند نداشت، اجازه خروجی ندهد.<br><br><b>قابلیت‌های کلیدی:</b> تولید هم‌زمان سه خروجی PDF (رندر Chromium/Edge)، Word و پاورپوینت PPTX با یک فرمان، پشتیبانی از فارسی راست‌به‌چپ (RTL) و انگلیسی کنار هم، رسم نمودارهای واقعی و ۹ دامنه تخصصی در ۴۶٬۵۵۷ خط کد پایتون (۱۳۷ فایل). مصالحه فنی: در سرویس جداگانه document_service، برای PDF فارسیِ RTL به‌دلیل محدودیت reportlab از پل Word استفاده می‌شود و در نبود آن Fail-Closed خطا می‌دهد.",
           "tags": [
             "Python 3.12",
-            "69,044 LOC",
+            "46,557 LOC",
             "Multi-Agent Swarm",
             "Zero-Hallucination",
             "DuckDuckGo DDGS",
@@ -317,7 +317,7 @@ const T = {
           "arch": [
             "پایپ‌لاین ۵ مرحله‌ای پژوهش تا چاپ: تحلیل نیاز ➔ پژوهش زنده وب ➔ معماری سند ➔ نگارش مستند ➔ ۳ دور ممیزی مسدودکننده",
             "راستی‌آزمایی کاراکتر‌به‌کاراکتر نقل‌قول‌ها و اعداد در برابر متن صفحات وبِ خوانده‌شده پیش از خروجی نهایی",
-            "موتور اختصاصی تایپوگرافی فارسی (RTL) با شکل‌دهی بی‌نقص حروف دوزبانه و امبد کامل فونت‌های استاندارد بدون آفیس",
+            "موتور اختصاصی تایپوگرافی فارسی (RTL) با رندر Chromium/Edge و پل Word در document_service (با رفتار Fail-Closed)",
             "ساخت خودکار کارت‌های شاخص (KPI)، جدول‌های مقایسه، نمودارهای Matplotlib و گزارش ممیزی کیفیت"
           ],
           "images": [
@@ -792,24 +792,24 @@ const T = {
     },
     "sys": {
       "title": "پلتفرم اتوماسیون و سیستم‌سازی هوشمند",
-      "sub": "UniversalSystem — یکپارچه‌سازی ۱۷ سرویس ابری و ماژول‌های هوش مصنوعی",
-      "intro": "UniversalSystem ستون فقرات مهندسی پروژه‌های من است: بستری یکپارچه که زیرساخت، صف‌های پردازش، حافظه برداری، امنیت و آزمایش خودکار را به‌صورت آماده در اختیار هر پروژه جدید قرار می‌دهد تا ساخت یک محصول جدید از صفر بسیار سریع‌تر، امن‌تر و قابل پیش‌بینی باشد. این بستر با ۱۷ سرویس مجزای کانتینری، گیت‌های کیفیت خودکار و توان اندازه‌گیری‌شده ۶۷۱ درخواست در ثانیه کار می‌کند.",
+      "sub": "UniversalSystem — یکپارچه‌سازی ۲۱ سرویس محلی Compose و ماژول‌های هوش مصنوعی",
+      "intro": "UniversalSystem ستون فقرات مهندسی محلی پروژه‌های من است: بستری یکپارچه که زیرساخت، صف‌های پردازش، حافظه برداری، امنیت و آزمایش خودکار (۱۷۸ درس ریشه‌ای RCA و Mutation Testing) را در اختیار هر پروژه قرار می‌دهد. این بستر با ۲۱ سرویس Compose، ۵۷۶ کامیت، ۹۵۲ تست pytest، بنچمارک k6 (۱۵۸.۵ RPS) و تست ۴ورکر API (۶۷۱ در برابر ۲۳۱ RPS) راستی‌آزمایی شده است.",
       "kpis": [
         [
-          "۸۴٬۰۰۰+",
-          "خط کد در هسته هوشمند سیستم"
+          "178 RCAs",
+          "درس ریشه‌ای (L01–L182) با Mutation Testing"
         ],
         [
-          "۱۷ / ۱۷",
-          "سرویس کانتینری با تست سلامت فعال"
+          "۲۱",
+          "سرویس کانتینری Compose (آزمایشگاهی/محلی)"
         ],
         [
-          "+۳۸۵",
-          "آزمون خودکار و گارد دفاعی"
+          "۹۵۲+",
+          "آزمون خودکار pytest در مخزن"
         ],
         [
-          "۶۷۱ RPS",
-          "توان پردازش اندازه‌گیری‌شده در پروداکشن"
+          "158.5 RPS",
+          "بنچمارک زنده k6 (p95 enqueue 7.05ms)"
         ],
         [
           "۰",
@@ -1710,19 +1710,19 @@ const T = {
     "stats": [
       [
         "14 Repos",
-        "Audited engineering codebases (~758K files, 61GB assets/code)"
+        "Active Git-backed engineering codebases with automated test suites"
       ],
       [
-        "17 / 17",
-        "Live containerized microservices passing automated health checks"
+        "178 RCAs",
+        "Written root-cause lessons (L01–L182) & mutation-tested harnesses"
       ],
       [
-        "307K+",
-        "Measured production lines of code (238K C# + 69K Python)"
+        "1,200+",
+        "Real automated tests (952 Universal + 248 CoPilot)"
       ],
       [
-        "671 RPS",
-        "Measured peak production throughput (requests per second)"
+        "158.5 RPS",
+        "k6 load benchmark (7.05ms p95 enqueue · 0% fail)"
       ],
       [
         "Selected Exhibitor",
@@ -1737,7 +1737,7 @@ const T = {
       "title": "Executive Summary — Clear for Leaders, Deep for Engineers",
       "sub": "Bridging frontier AI models and rock-solid production software",
       "p1": "In plain terms, I design and ship <b>software systems that automate complex workflows reliably and verifiably</b>—from desktop AI copilots that see your screen and translate live speech under 250ms, to cloud accounting suites, content studios, and commercial games. Under the hood, I specialize in <b>distributed microservices, deterministic state machines, GPU-accelerated multimodal pipelines, and empirical quality gates</b> built on C# .NET 10, Python FastAPI, vector search, and zero-allocation runtime tuning.",
-      "p2": "Over recent years, I have engineered and shipped <b>18 complete software products</b> end to end: citation-verified research & publishing pipelines (69K LOC), desktop fly-by-wire AI copilots, CUDA speech translation HUDs, Zoho Books Clone (118-page cloud accounting), ZarDigit AP suite, Auro command center, NitroLango (72 lessons), UniversalSystem automation platform, and commercially released mobile games.",
+      "p2": "Over recent years, I have engineered and shipped <b>18 complete software products</b> end to end: citation-verified research & publishing pipelines (46,557 Python LOC), desktop fly-by-wire AI copilots (GeminiLiveCoPilot v5.1.0, 248 pytest), CUDA speech translation HUDs, Zoho Books Clone (5-contributor team, 118 pages), ZarDigit AP suite, Auro command center, NitroLango (300 commits, 72 lessons), UniversalSystem local automation harness, and commercially released mobile games.",
       "cards": [
         {
           "t": "1. Intelligent Automation, Agents & Verified Research",
@@ -1777,7 +1777,7 @@ const T = {
           "badgeText": "🔒 Unified Enterprise Platform",
           "name": "UniversalSystem — Integrated AI Automation & Engineering Backbone",
           "role": "Systems Architect & Infrastructure Designer",
-          "desc": "<b>What it does:</b> A unified engineering backbone that powers multi-agent orchestration, rapid service scaffolding, semantic project memory, and automated pre-release verification under one roof.<br><br><b>How it works & capabilities:</b> Built from 17 containerized microservices connecting Python FastAPI AI pipelines, a .NET 10 transactional backend, Qdrant vector search, distributed background queues, and live observability dashboards behind a single gateway—benchmarked at 671 requests/sec.",
+          "desc": "<b>What it does:</b> A local multi-container engineering harness powering multi-agent orchestration, rapid service scaffolding, semantic project memory, and automated pre-release verification under one roof.<br><br><b>How it works & capabilities:</b> Built from 21 Compose services (576 commits, 952 repo pytest passing) connecting Python FastAPI AI pipelines, a .NET 10 transactional backend, Qdrant vector search, Celery priority queues, and live observability dashboards behind a single gateway—benchmarked via k6 (158.5 RPS, 7.05ms p95 enqueue, 0% fail) and 4-worker API throughput (671 vs 231 RPS).",
           "tags": [
             "FastAPI",
             "C# .NET 10",
@@ -1788,10 +1788,10 @@ const T = {
             "Observability"
           ],
           "arch": [
-            "17 coordinated containerized services fronted by a unified YARP gateway and Next.js 15 operator console",
-            "Persistent Qdrant vector retrieval (RAG) storing project architecture decisions without fabrication",
-            "Cryptographically chained HMAC-SHA256 audit history recording workflow runs and human approvals",
-            "Load-tested at 671 requests per second with continuous automated container health monitoring"
+            "21 coordinated local Compose services fronted by a unified YARP gateway and Next.js 15 operator console",
+            "Persistent Qdrant vector retrieval (RAG) storing project architecture decisions & 178 written RCA lessons",
+            "Cryptographically chained HMAC-SHA256 audit history (3,638/3,638 valid in GeminiLiveCoPilot)",
+            "Benchmarked via k6 (158.5 RPS, 7.05ms p95 enqueue, 0% fail) & 4-worker API (671 vs 231 RPS)"
           ],
           "images": [
             "us-arch-en",
@@ -1806,10 +1806,10 @@ const T = {
           "badgeText": "🔒 Private Enterprise Repository",
           "name": "Universal Doc Factory — Live Web Research & Zero-Hallucination Publishing Engine",
           "role": "System Architect & RTL Typography Engineer",
-          "desc": "<b>What it does:</b> Solves AI's biggest flaw in business writing—polished prose filled with made-up statistics. It produces citation-backed reports, technical handbooks, proposals, and slide decks where every claim is verified.<br><br><b>How it works:</b> First a planner analyzes scope and language; then the research engine queries real web pages and reads them; next an architect lays out chapters, KPI cards, and data charts; finally three review passes check every quote character-for-character against fetched pages before export is allowed.<br><br><b>Key capabilities:</b> Outputs print-ready PDF, editable Word (.docx), and PowerPoint (.pptx) simultaneously with zero Microsoft Office dependency, native Persian RTL + English mixed typesetting, live Matplotlib charts, and 9 specialized domain packs across 69,044 lines of Python.",
+          "desc": "<b>What it does:</b> Solves AI's biggest flaw in business writing—polished prose filled with made-up statistics. It produces citation-backed reports, technical handbooks, proposals, and slide decks where every claim is verified.<br><br><b>How it works:</b> First a planner analyzes scope and language; then the research engine queries real web pages and reads them; next an architect lays out chapters, KPI cards, and data charts; finally three review passes check every quote character-for-character against fetched pages before export is allowed.<br><br><b>Key capabilities:</b> Outputs HTML→PDF (Chromium/Edge), editable Word (.docx), and PowerPoint (.pptx) simultaneously with native Persian RTL + English mixed typesetting, live Matplotlib charts, and 9 specialized domain packs across 46,557 lines of Python (137 files). Explicit tradeoff: UniversalSystem's companion document_service routes Persian/Arabic RTL PDFs through a Word host bridge (reportlab cannot shape RTL script) and fails closed when unavailable.",
           "tags": [
             "Python 3.12",
-            "69,044 LOC",
+            "46,557 LOC",
             "Multi-Agent Swarm",
             "Zero-Hallucination",
             "DuckDuckGo DDGS",
@@ -2295,23 +2295,23 @@ const T = {
     "sys": {
       "title": "AI Automation Platform & 17-Service Foundation",
       "sub": "UniversalSystem — Modular Backbone Behind Production Products",
-      "intro": "UniversalSystem is the shared engineering backbone powering my automation projects: it provides ready-to-use service orchestration, background job queues, vector memory, cryptographic auditability, and automated QA under one roof so new products ship faster and more reliably—benchmarked at 671 requests/sec across 17 healthy services.",
+      "intro": "UniversalSystem is the local multi-container engineering harness powering my automation projects: it combines service orchestration, priority job queues, vector memory, cryptographic auditability, and mutation-tested QA (178 written RCAs)—576 commits, 952 repo pytest passing, k6 benchmarked at 158.5 RPS (7.05ms p95 enqueue), and 4-worker API at 671 vs 231 RPS across 21 Compose services.",
       "kpis": [
         [
-          "84,000+",
-          "Lines of Code in Core Platform"
+          "178 RCAs",
+          "Root-Cause Lessons (L01–L182)"
         ],
         [
-          "17 / 17",
-          "Healthy Containerized Services"
+          "21",
+          "Local Compose Services"
         ],
         [
-          "385+",
-          "Automated Tests & Safety Checks"
+          "952+",
+          "Repo pytest Tests Passing"
         ],
         [
-          "671 RPS",
-          "Measured Peak Throughput"
+          "158.5 RPS",
+          "k6 Load Benchmark (0% Fail)"
         ],
         [
           "0",
@@ -3212,19 +3212,19 @@ const T = {
     "stats": [
       [
         "14 Repos",
-        "Geprüfte Codebases (~758K Dateien, 61 GB Code & Assets)"
+        "Aktive Git-basierte Codebases mit automatisierten Testsuiten"
       ],
       [
-        "17 / 17",
-        "Produktive Docker-Microservices mit bestandenem Health-Check"
+        "178 RCAs",
+        "Dokumentierte Ursachenanalysen (L01–L182) & Mutation-Testing"
       ],
       [
-        "307K+",
-        "Produktive Codezeilen (238K C# + 69K Python)"
+        "1.200+",
+        "Reale automatisierte Tests (952 Universal + 248 CoPilot)"
       ],
       [
-        "671 RPS",
-        "Gemessener Spitzendurchsatz (Anfragen pro Sekunde)"
+        "158,5 RPS",
+        "k6-Lasttest (7,05 ms p95 Enqueue · 0 % Fehler)"
       ],
       [
         "Ausgewählter Aussteller",
@@ -3239,7 +3239,7 @@ const T = {
       "title": "Überblick — Verständlich für Entscheider, präzise für Ingenieure",
       "sub": "Die Brücke zwischen moderner KI und robuster Unternehmenssoftware",
       "p1": "Einfach gesagt entwickle ich <b>Softwaresysteme, die komplexe Arbeitsabläufe zuverlässig und nachprüfbar automatisieren</b> — von Desktop-Assistenten mit 1440p-Bildschirmblick und Live-Übersetzung unter 250 ms über Cloud-Buchhaltung bis zu Content-Studios und kommerziellen Spielen. Technisch arbeite ich an <b>verteilten Microservices, deterministischen Zustandsmaschinen, GPU-gestützten Audio-/Vision-Pipelines und Zero-GC-Performance</b> mit C# .NET 10, Python FastAPI und Qdrant-Vektorsuche.",
-      "p2": "In den letzten Jahren habe ich <b>18 vollständige Softwaresysteme</b> vom Konzept bis zur Produktion umgesetzt: zitiergeprüfte Dokumentenerstellung (69K LOC), autonome Desktop-Copiloten, CUDA-Übersetzungs-HUDs, Zoho-Books-Klon (118 Seiten), ZarDigit-Finanzplattform, Auro-Kontrollzentrum, NitroLango (72 Lektionen), UniversalSystem und veröffentlichte Mobile-Games.",
+      "p2": "In den letzten Jahren habe ich <b>18 vollständige Softwaresysteme</b> vom Konzept bis zur Produktion umgesetzt: zitiergeprüfte Dokumentenerstellung (46.557 Python-LOC), autonome Desktop-Copiloten (GeminiLiveCoPilot v5.1.0, 248 pytest), CUDA-Übersetzungs-HUDs, Zoho-Books-Klon (5-köpfiges Team, 118 Seiten), ZarDigit-Finanzplattform, Auro-Kontrollzentrum, NitroLango (300 Commits, 72 Lektionen), UniversalSystem und veröffentlichte Mobile-Games.",
       "cards": [
         {
           "t": "1. Intelligente Automatisierung & Verifizierte Recherche",
@@ -3279,7 +3279,7 @@ const T = {
           "badgeText": "🔒 Einheitliche Enterprise-Plattform",
           "name": "UniversalSystem — Integrierte KI-Automatisierungs- & Systemplattform",
           "role": "Systemarchitekt & Infrastrukturdesigner",
-          "desc": "<b>Funktion:</b> Das zentrale technische Rückgrat für Multi-Agent-Orchestrierung, schnelles Erstellen neuer Services, Vektor-Wissensspeicher und automatische Qualitätskontrolle unter einem Dach.<br><br><b>Funktionsweise & Fähigkeiten:</b> Besteht aus 17 containerisierten Microservices, die FastAPI-KI-Pipelines, ein .NET-10-Backend, Qdrant-Vektorsuche, verteilte Job-Queues und Live-Monitoring hinter einem Gateway verbinden — gemessen bei 671 Anfragen/Sekunde.",
+          "desc": "<b>Funktion:</b> Das lokale Multi-Container-Rückgrat für Multi-Agent-Orchestrierung, schnelles Erstellen neuer Services, Vektor-Wissensspeicher und automatische Qualitätskontrolle unter einem Dach.<br><br><b>Funktionsweise & Fähigkeiten:</b> Besteht aus 21 Compose-Services (576 Commits, 952 pytest-Tests), die FastAPI-KI-Pipelines, ein .NET-10-Backend, Qdrant-Vektorsuche, Celery-Queues und Live-Monitoring hinter einem Gateway verbinden — gemessen per k6 bei 158,5 RPS (7,05 ms p95 Enqueue, 0 % Fehler) und 4-Worker-API (671 vs. 231 RPS).",
           "tags": [
             "FastAPI",
             "C# .NET 10",
@@ -3290,10 +3290,10 @@ const T = {
             "Observability"
           ],
           "arch": [
-            "17 koordinierte Docker-Microservices hinter einem zentralen YARP-Gateway samt Next.js-15-Konsole",
-            "Dauerhaftes Qdrant-Vektor-Gedächtnis (RAG) speichert technische Entscheidungen faktenbasiert",
-            "Kryptografisch verkettetes HMAC-SHA256-Audit-Log protokolliert Abläufe und Freigaben unveränderlich",
-            "Unter Last mit 671 Anfragen pro Sekunde getestet bei kontinuierlicher automatischer Gesundheitsprüfung"
+            "21 koordinierte lokale Compose-Services hinter einem zentralen YARP-Gateway samt Next.js-15-Konsole",
+            "Dauerhaftes Qdrant-Vektor-Gedächtnis (RAG) inkl. 178 dokumentierter Ursachenanalysen (RCA)",
+            "Kryptografisch verkettetes HMAC-SHA256-Audit-Log (3.638/3.638 gültig in GeminiLiveCoPilot)",
+            "Per k6 getestet (158,5 RPS, 7,05 ms p95 Enqueue, 0 % Fehler) & 4-Worker-API (671 vs. 231 RPS)"
           ],
           "images": [
             "us-arch-de",
@@ -3308,10 +3308,10 @@ const T = {
           "badgeText": "🔒 Privates Enterprise-Repository",
           "name": "Universal Doc Factory — Zitiergeprüfte Forschungs- & Publikationspipeline",
           "role": "Systemarchitekt & RTL-Typografie-Ingenieur",
-          "desc": "<b>Funktion:</b> Löst das größte Problem von KI-Texten — erfundene Zahlen und Quellen. Erzeugt belegbare Fachberichte, Handbücher und Präsentationen ohne Office-Installation.<br><br><b>Funktionsweise:</b> Zuerst analysiert ein Planer Thema und Sprache; dann durchsucht die Recherche-Engine reale Webseiten, gliedert Kapitel, KPIs sowie Diagramme, und drei Prüfrunden vergleichen jedes Zitat zeichengenau gegen das Original bevor der Export startet.<br><br><b>Hauptfunktionen:</b> Gleichzeitige Ausgabe druckfertiger PDF-, Word-(DOCX)- und PowerPoint-(PPTX)-Dateien, fehlerfreies Mischen von Persisch RTL und Englisch, echte Matplotlib-Diagramme und 9 Fachpakete auf 69.044 Zeilen Python.",
+          "desc": "<b>Funktion:</b> Löst das größte Problem von KI-Texten — erfundene Zahlen und Quellen. Erzeugt belegbare Fachberichte, Handbücher und Präsentationen.<br><br><b>Funktionsweise:</b> Zuerst analysiert ein Planer Thema und Sprache; dann durchsucht die Recherche-Engine reale Webseiten, gliedert Kapitel, KPIs sowie Diagramme, und drei Prüfrunden vergleichen jedes Zitat zeichengenau gegen das Original bevor der Export startet.<br><br><b>Hauptfunktionen:</b> Gleichzeitige Ausgabe von HTML→PDF (Chromium/Edge), Word-(DOCX)- und PowerPoint-(PPTX)-Dateien, Persisch RTL und Englisch, echte Matplotlib-Diagramme und 9 Fachpakete auf 46.557 Zeilen Python (137 Dateien). Bewusster Tradeoff: Der separate document_service in UniversalSystem routet persische RTL-PDFs über eine Word-Bridge (reportlab beherrscht kein RTL-Shaping) und schlägt fail-closed fehl, falls sie nicht läuft.",
           "tags": [
             "Python 3.12",
-            "69.044 LOC",
+            "46.557 LOC",
             "Multi-Agent-Schwarm",
             "Zero-Hallucination",
             "DuckDuckGo DDGS",
@@ -3321,7 +3321,7 @@ const T = {
           "arch": [
             "5-stufige Pipeline von Brief-Analyse über Live-Webrecherche bis zur 3-fachen Prüfschranke",
             "Zeichengenaue Zitatsperre lehnt jede unbelegte Zahl oder Behauptung automatisch ab",
-            "Native Persisch-RTL-Typografie mit gemischten Schriften und sauberem A4-Seitenumbruch ohne Microsoft Office",
+            "Persisch-RTL-Typografie via Chromium/Edge; Word-Host-Bridge im separaten document_service (fail-closed)",
             "Automatische KPI-Karten, Vergleichstabellen, echte Matplotlib-Diagramme und QA-Bericht"
           ],
           "images": [
@@ -3797,23 +3797,23 @@ const T = {
     "sys": {
       "title": "KI-Automatisierungsplattform & Modulares Fundament",
       "sub": "UniversalSystem — 17 Container-Services als Basis für Produktionssysteme",
-      "intro": "UniversalSystem bildet das gemeinsame technische Rückgrat meiner Automatisierungsprojekte: Es stellt Orchestrierung, Hintergrund-Warteschlangen, Vektor-Gedächtnis, Sicherheitsprüfungen und automatisierte Qualitätssicherung aus einem Guss bereit — getestet mit 671 Anfragen pro Sekunde über 17 produktive Services.",
+      "intro": "UniversalSystem bildet das lokale Multi-Container-Rückgrat meiner Automatisierungsprojekte: Orchestrierung, Prioritäts-Queues, Vektor-Gedächtnis, kryptografische Nachweisbarkeit und Mutation-Testing (178 RCAs) — 576 Commits, 952 pytest-Tests, k6 mit 158,5 RPS (7,05 ms p95) und 4-Worker-API (671 vs. 231 RPS) über 21 Compose-Services.",
       "kpis": [
         [
-          "84.000+",
-          "Codezeilen im Plattformkern"
+          "178 RCAs",
+          "Ursachenanalysen (L01–L182)"
         ],
         [
-          "17 / 17",
-          "Gesunde Container-Microservices"
+          "21",
+          "Lokale Compose-Services"
         ],
         [
-          "385+",
-          "Automatisierte Tests & Schutzregeln"
+          "952+",
+          "Repo-pytest-Tests bestanden"
         ],
         [
-          "671 RPS",
-          "Gemessener Spitzendurchsatz"
+          "158,5 RPS",
+          "k6-Lasttest (0 % Fehler)"
         ],
         [
           "0",
@@ -4713,19 +4713,19 @@ const T = {
     "stats": [
       [
         "14 Repos",
-        "Repositorios auditados (~758K archivos, 61 GB de código y recursos)"
+        "Repositorios activos con historial Git y pruebas automatizadas"
       ],
       [
-        "17 / 17",
-        "Microservicios en contenedores con verificación de salud activa"
+        "178 RCAs",
+        "Análisis de causa raíz (L01–L182) con mutation testing"
       ],
       [
-        "307K+",
-        "Líneas de código en producción (238K C# + 69K Python)"
+        "1.200+",
+        "Pruebas automatizadas reales (952 Universal + 248 CoPilot)"
       ],
       [
-        "671 RPS",
-        "Rendimiento pico medido (peticiones por segundo)"
+        "158,5 RPS",
+        "Benchmark k6 (7,05 ms p95 enqueue · 0 % fallos)"
       ],
       [
         "Expositor Oficial",
@@ -4740,7 +4740,7 @@ const T = {
       "title": "Resumen Ejecutivo — Claro para Directivos, Preciso para Ingenieros",
       "sub": "Uniendo modelos de IA avanzados con ingeniería de software de producción",
       "p1": "En términos claros, diseño y entrego <b>sistemas que automatizan procesos complejos con fiabilidad comprobable</b>: desde copilotos de escritorio con visión de pantalla y traducción en menos de 250 ms hasta suites contables en la nube, estudios de contenido y videojuegos comerciales. A nivel técnico me especializo en <b>microservicios distribuidos, máquinas de estados, pipelines multimodales en GPU y optimización sin pausas de memoria</b> sobre C# .NET 10, Python FastAPI y búsqueda vectorial.",
-      "p2": "En los últimos años he diseñado y desplegado <b>18 sistemas completos de principio a fin</b>: publicación verificada (69K líneas), copilotos autónomos en Windows, traductores CUDA en vivo, clon de Zoho Books (118 páginas), plataforma financiera ZarDigit, centro de mando Auro, NitroLango (72 lecciones), UniversalSystem y títulos móviles publicados.",
+      "p2": "En los últimos años he diseñado y desplegado <b>18 sistemas completos de principio a fin</b>: publicación verificada (46.557 líneas Python), copilotos autónomos en Windows (GeminiLiveCoPilot v5.1.0, 248 pytest), traductores CUDA en vivo, clon de Zoho Books (equipo de 5 personas, 118 páginas), plataforma ZarDigit, centro de mando Auro, NitroLango (300 commits, 72 lecciones), UniversalSystem y títulos móviles publicados.",
       "cards": [
         {
           "t": "1. Automatización Inteligente e Investigación Verificada",
@@ -4780,7 +4780,7 @@ const T = {
           "badgeText": "🔒 Plataforma Empresarial Unificada",
           "name": "UniversalSystem — Plataforma Integrada de Automatización IA e Ingeniería",
           "role": "Arquitecto de Sistemas y Diseñador de Infraestructura",
-          "desc": "<b>Qué hace:</b> La columna vertebral técnica que unifica orquestación multi-agente, creación rápida de servicios, memoria semántica vectorial y control automático de calidad antes de cada entrega.<br><br><b>Cómo funciona y capacidades:</b> Compuesta por 17 microservicios en contenedores que enlazan pipelines IA en Python FastAPI, backend transaccional .NET 10, búsqueda Qdrant, colas distribuidas y telemetría en vivo tras un gateway único medido a 671 peticiones/segundo.",
+          "desc": "<b>Qué hace:</b> Arnés local multicontenedor que unifica orquestación multi-agente, creación rápida de servicios, memoria semántica vectorial y control automático de calidad antes de cada entrega.<br><br><b>Cómo funciona y capacidades:</b> Compuesto por 21 servicios Compose (576 commits, 952 pytest) que enlazan pipelines IA en Python FastAPI, backend .NET 10, búsqueda Qdrant, colas Celery y telemetría en vivo tras un gateway único — probado con k6 (158,5 RPS, 7,05 ms p95 enqueue, 0 % fallos) y API de 4 workers (671 frente a 231 RPS).",
           "tags": [
             "FastAPI",
             "C# .NET 10",
@@ -4791,10 +4791,10 @@ const T = {
             "Observabilidad"
           ],
           "arch": [
-            "17 microservicios Docker coordinados tras un gateway unificado YARP y consola operativa Next.js 15",
-            "Memoria vectorial persistente en Qdrant (RAG) que conserva decisiones técnicas verificadas sin inventar datos",
-            "Historial de auditoría encadenado mediante HMAC-SHA256 registrando flujos y aprobaciones humanas",
-            "Probado bajo carga real a 671 peticiones por segundo con comprobación automática continua de salud"
+            "21 servicios locales Compose coordinados tras un gateway unificado YARP y consola operativa Next.js 15",
+            "Memoria vectorial persistente en Qdrant (RAG) junto con 178 análisis de causa raíz (RCA)",
+            "Historial de auditoría encadenado mediante HMAC-SHA256 (3.638/3.638 válidos en GeminiLiveCoPilot)",
+            "Benchmark k6 (158,5 RPS, 7,05 ms p95 enqueue, 0 % fallos) y API de 4 workers (671 frente a 231 RPS)"
           ],
           "images": [
             "us-arch-es",
@@ -4809,10 +4809,10 @@ const T = {
           "badgeText": "🔒 Repositorio Empresarial Privado",
           "name": "Universal Doc Factory — Investigación Web y Publicación Cero Alucinaciones",
           "role": "Arquitecto de Sistemas e Ingeniero de Tipografía RTL",
-          "desc": "<b>Qué hace:</b> Resuelve el mayor defecto de la IA al redactar documentos: cifras y citas inventadas. Genera informes técnicos, manuales, propuestas y presentaciones donde cada afirmación está verificada.<br><br><b>Cómo funciona:</b> Analiza objetivo e idioma, consulta páginas web reales y lee su contenido, estructura capítulos, tarjetas KPI y gráficos reales, y somete cada frase a tres rondas de revisión literal antes de exportar.<br><br><b>Capacidades clave:</b> Produce simultáneamente PDF de imprenta, Word (.docx) editable y PowerPoint (.pptx) sin depender de Office, soporta escritura RTL persa mixta con inglés, gráficos Matplotlib y 9 paquetes de dominio en 69.044 líneas de Python.",
+          "desc": "<b>Qué hace:</b> Resuelve el mayor defecto de la IA al redactar documentos: cifras y citas inventadas. Genera informes técnicos, manuales, propuestas y presentaciones donde cada afirmación está verificada.<br><br><b>Cómo funciona:</b> Analiza objetivo e idioma, consulta páginas web reales y lee su contenido, estructura capítulos, tarjetas KPI y gráficos reales, y somete cada frase a tres rondas de revisión literal antes de exportar.<br><br><b>Capacidades clave:</b> Produce simultáneamente HTML→PDF (Chromium/Edge), Word (.docx) editable y PowerPoint (.pptx), soporta escritura RTL persa mixta con inglés, gráficos Matplotlib y 9 paquetes de dominio en 46.557 líneas de Python (137 archivos). Compromiso técnico explícito: el servicio separado document_service en UniversalSystem genera PDFs RTL persas mediante un puente de Word (reportlab no da forma a escritura RTL) y falla de forma segura (fail-closed) si no está disponible.",
           "tags": [
             "Python 3.12",
-            "69.044 LOC",
+            "46.557 LOC",
             "Enjambre Multi-Agente",
             "Cero Alucinaciones",
             "DuckDuckGo DDGS",
@@ -5301,20 +5301,20 @@ const T = {
       "intro": "UniversalSystem constituye la columna vertebral compartida de mis proyectos de automatización: integra orquestación, colas de trabajo, memoria vectorial, auditoría criptográfica y control de calidad en un solo núcleo medido a 671 peticiones por segundo sobre 17 servicios saludables.",
       "kpis": [
         [
-          "84.000+",
-          "Líneas en el Núcleo de Plataforma"
+          "178 RCAs",
+          "Análisis de Causa Raíz (L01–L182)"
         ],
         [
-          "17 / 17",
-          "Microservicios Activos Saludables"
+          "21",
+          "Servicios Locales Compose"
         ],
         [
-          "385+",
-          "Pruebas Automatizadas y Guardas"
+          "952+",
+          "Pruebas pytest del Repositorio"
         ],
         [
-          "671 RPS",
-          "Rendimiento Pico Medido"
+          "158,5 RPS",
+          "Benchmark k6 (0 % Fallos)"
         ],
         [
           "0",
