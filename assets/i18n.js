@@ -133,6 +133,18 @@ const IMG = {
     "root-08",
     "root-09",
     "root-10"
+  ],
+  "wp-hr-arch": [
+    "wp-hr-arch"
+  ],
+  "wp-deals-arch": [
+    "wp-deals-arch"
+  ],
+  "wp-studio-arch": [
+    "wp-studio-arch"
+  ],
+  "wp-invoice-arch": [
+    "wp-invoice-arch"
   ]
 };
 
@@ -183,7 +195,7 @@ const T = {
     "label": "فارسی",
     "nav": {
       "home": "خانه",
-      "proj": "پروژه‌ها (۱۸)",
+      "proj": "پروژه‌ها (۲۲)",
       "monographs": "تحقیقات، ذهن و R&D من (۷۴)",
       "sys": "کارخانه هوش مصنوعی و سیستم‌ها",
       "multimodal": "هوش چندحالته",
@@ -202,7 +214,7 @@ const T = {
         "کارت پایان خدمت (معافیت دائم)",
         "آماده همکاری و استخدام بین‌المللی"
       ],
-      "cta2": "مشاهده همه پروژه‌ها (۱۸)",
+      "cta2": "مشاهده همه پروژه‌ها (۲۲)",
       "cta3": "تماس و گفت‌وگو"
     },
     "stats": [
@@ -235,7 +247,7 @@ const T = {
       "title": "من در یک نگاه — هم برای مدیران، هم برای مهندسان",
       "sub": "پل بین ایده‌های هوش مصنوعی و نرم‌افزارهای قابل اعتمادِ آماده بازار",
       "p1": "به زبان ساده، من <b>نرم‌افزارهایی می‌سازم که کارهای سنگین انسانی را به‌صورت خودکار، سریع و بدون خطا انجام می‌دهند</b> — از ربات‌های هوشمندِ کنترل کامپیوتر و مترجم هم‌زمان صوت و تصویر تا سامانه‌های حسابداری سازمانی، موتورهای محتوا و بازی‌های تجاری. از نظر فنی، تخصص من <b>معماری سیستم‌های توزیع‌شده، تیم‌های هماهنگ ایجنت‌های هوش مصنوعی و پردازش بلادرنگ صوت/تصویر روی GPU</b> است: طراحی ماشین‌های حالت قطعی، بازیابی مستند از پایگاه برداری (RAG)، ممیزی امنیتی زنجیره‌ای و بهینه‌سازی بدون افت فریم در C#.",
-      "p2": "طی سال‌های اخیر <b>۱۸ سیستم کامل و محصول واقعی</b> را از صفر تا استقرار نهایی ساخته‌ام: کارخانه اسناد پژوهشی (۴۶٬۵۵۷ خط کد پایتون)، دستیار خودمختار کنترل دسکتاپ (GeminiLiveCoPilot v5.1.0 با ۲۴۸ تست)، مترجم لحظه‌ای روی کارت گرافیک، پلتفرم حسابداری ابری Zoho Books Clone (تیم ۵ نفره، ۱۱۸ صفحه)، سامانه زردیجیت، مرکز محتوای Auro، پلتفرم آموزش زبان با ۷۲ درس (۳۰۰ کامیت)، هارنس محلی UniversalSystem و بازی‌های منتشرشده در کافه‌بازار و مایکت.",
+      "p2": "طی سال‌های اخیر <b>۲۲ سیستم کامل و محصول واقعی (شامل ۳ افزونه اختصاصی وردپرس)</b> را از صفر تا استقرار نهایی ساخته‌ام: کارخانه اسناد پژوهشی (۴۶٬۵۵۷ خط کد پایتون)، دستیار خودمختار کنترل دسکتاپ (GeminiLiveCoPilot v5.1.0 با ۲۴۸ تست)، مترجم لحظه‌ای روی کارت گرافیک، پلتفرم حسابداری ابری Zoho Books Clone (تیم ۵ نفره، ۱۱۸ صفحه)، سامانه زردیجیت، مرکز محتوای Auro، پلتفرم آموزش زبان با ۷۲ درس (۳۰۰ کامیت)، هارنس محلی UniversalSystem و بازی‌های منتشرشده در کافه‌بازار و مایکت.",
       "cards": [
         {
           "t": "۱. اتوماسیون نرم‌افزار، ایجنت‌ها و پژوهش بدون توهم",
@@ -256,12 +268,12 @@ const T = {
       ]
     },
     "proj": {
-      "title": "پروژه‌ها و سیستم‌های مهندسی (۱۸ سیستم کامل)",
+      "title": "پروژه‌ها و سیستم‌های مهندسی (۲۲ سیستم کامل)",
       "sub": "هر پروژه با توضیح کاملاً روشن از کاربرد واقعی، نحوه کارکرد گام‌به‌گام، قابلیت‌های کلیدی و معماری مهندسی ارائه شده است.",
-      "filterAll": "همه (۱۸)",
-      "filterAI": "اتوماسیون و هوش مصنوعی (۳)",
+      "filterAll": "همه (۲۲)",
+      "filterAI": "اتوماسیون و هوش مصنوعی (۵)",
       "filterMulti": "صوت، تصویر و آموزش هوشمند (۴)",
-      "filterEnt": "حسابداری، سازمانی و محتوا (۳)",
+      "filterEnt": "سازمانی، حسابداری و افزونه وردپرس (۵)",
       "filterSys": "ابزارهای سیستم و اوپن‌سورس (۲)",
       "filterGames": "بازی‌های تجاری و موتور فیزیک (۶)",
       "btnCode": "مشاهده سورس در گیت‌هاب",
@@ -355,6 +367,60 @@ const T = {
             "msai-4"
           ],
           "vsec": "msai"
+        },
+        {
+          "id": "wp-design-studio",
+          "cat": "ai",
+          "badge": "priv",
+          "badgeText": "🔒 پروژه خصوصی (محرمانه / NDA)",
+          "name": "استودیو هوشمند طراحی وردپرس/المنتور + افزونه اتصال اختصاصی (v2.0.0)",
+          "role": "معمار سیستم، فول‌استک و توسعه‌دهنده افزونه وردپرس",
+          "desc": "<b>کاربرد:</b> تبدیل ایده و دیزاین‌سیستم RTL به قالب‌های آماده Elementor 3.x و انتشار مستقیم روی وردپرس با گیت‌های تأیید انسانی.<br><br><b>معماری دوگانه (کاملاً ناشناس‌شده):</b> هسته <b>Python FastAPI DAG</b> (۴۳ فایل، ۱۶٬۶۸۰ خط کد، ۱۲ ماژول موتور) + استودیو <b>React/TypeScript</b> (۴۳ فایل TS/TSX، ۳۵٬۰۸۸ خط کد) با مسیریاب چندمدله BYOK (Gemini، OpenAI، Claude، OpenRouter، Ollama)، ممیزی خودکار کنتراست WCAG 2.1 AA/AAA، بوم طراحی ترتیبی ۴ تصویر (Slot 1→4) و <b>افزونه اتصال اختصاصی وردپرس v2.0.0</b> (۷ فایل PHP، ۶٬۰۹۴ خط کد با تست زمان اجرا و <b>۱۳ مسیر REST API</b>).",
+          "tags": [
+            "FastAPI DAG",
+            "React / TS",
+            "WordPress Plugin v2.0",
+            "13 REST Routes",
+            "Elementor 3.x",
+            "WCAG 2.1",
+            "BYOK Multi-LLM"
+          ],
+          "arch": [
+            "پایپ‌لاین DAG قابل ادامه با پژوهش موازی، چک‌پوینت، Retry/Circuit Breaker و استریم زنده SSE",
+            "گیت‌های تأیید قطعی پیش از ارسال به وردپرس: استراتژی، نقشه سایت و قفل کامل سیستم طراحی (WCAG 2.1 AA/AAA)",
+            "بوم بصری ترتیبی ۴ مرحله‌ای (Slot 1→4) همراه با ارزیابی ۴بعدی و نسخه‌بندی مجزا برای هر بخش",
+            "افزونه وردپرس اتصال v2.0.0 با ۱۳ مسیر REST API، پنل مدیریت احراز هویت‌شده و خروجی JSON Flexbox المنتور"
+          ],
+          "images": [
+            "wp-studio-arch"
+          ]
+        },
+        {
+          "id": "wp-deal-hunter",
+          "cat": "ai",
+          "badge": "priv",
+          "badgeText": "🔒 پروژه خصوصی (محرمانه / NDA)",
+          "name": "سامانه هوشمند شکار تخفیف ووکامرس + هسته AI و افزونه اختصاصی (v2.10.2)",
+          "role": "معمار سیستم، مهندس AI و توسعه‌دهنده افزونه ووکامرس",
+          "desc": "<b>کاربرد:</b> پایش هم‌زمان ۱۰ تا ۲۰ تأمین‌کننده، تطبیق هوشمند دوزبانه محصولات مشابه، فعال نگه‌داشتن بیشترین درصد تخفیف (با جابه‌جایی خودکار در صورت اتمام موجودی) و پردازش سفارش.<br><br><b>معماری دوبخشی:</b> هسته <b>Python FastAPI Async</b> (۹ ماژول، ۶٬۲۲۶ خط کد) با محافظ کامل SSRF و ربات تلگرام عملیاتی + <b>افزونه اختصاصی وردپرس / ووکامرس / وودمارت / المنتور v2.10.2</b> (۵۱ فایل PHP: ۷ آداپتور، ۱۴ سرویس، ۵ ریپازیتوری، ۲ ویجت بومی المنتور و تایمر/بج حراج وودمارت) متصل با پل امضاشده <b>HMAC-SHA256</b>.",
+          "tags": [
+            "WordPress Plugin v2.10",
+            "WooCommerce HPOS",
+            "WoodMart",
+            "Elementor Widgets",
+            "FastAPI Async",
+            "HMAC-SHA256",
+            "SSRF Guard"
+          ],
+          "arch": [
+            "خزش ناهمگام ۱۰ تا ۲۰ سایت تأمین‌کننده از طریق Store API، Woo REST v3، JSON Feed و HTML/JSON-LD با گارد SSRF",
+            "تطبیق دوزبانه فارسی/انگلیسی و انتخاب خودکار آفر با بیشترین تخفیف همراه با سوییچ خودکار به نفر دوم",
+            "افزونه وردپرس v2.10.2 سازگار با HPOS وودمارت، ۲ ویجت بومی المنتور و محافظ لحظه‌ای موجودی در تسویه‌حساب",
+            "ثبت سفارش با گیت تأیید مدیر + تست‌های واحد PHP، تأیید runtime وردپرس، قراردادهای Python و E2E با Playwright"
+          ],
+          "images": [
+            "wp-deals-arch"
+          ]
         },
         {
           "id": "rapscribe",
@@ -573,6 +639,59 @@ const T = {
             "auro-5"
           ],
           "vsec": "auro"
+        },
+        {
+          "id": "hr-bot-platform",
+          "cat": "enterprise",
+          "badge": "priv",
+          "badgeText": "🔒 پروژه خصوصی (محرمانه / NDA)",
+          "name": "سامانه استخدام و اتوماسیون ربات تلگرام (PHP 8.2+ MVC · MySQL)",
+          "role": "معمار سیستم و توسعه‌دهنده فول‌استک PHP / Telegram",
+          "desc": "<b>کاربرد:</b> پلتفرم کامل، مستقل و امن برای مدیریت فرایند جذب و استخدام، دریافت رزومه، پرسشنامه اختصاصی، رزرو بدون تداخل مصاحبه‌ها و مدیریت کامل از طریق ربات تلگرام.<br><br><b>مشخصات مهندسی (کاملاً ناشناس‌شده):</b> معماری <b>PHP 8.2/8.3+ MVC</b> بدون وابستگی به فریم‌ورک سنگین (۱۱۷ فایل PHP، ۴۲٬۹۱۵ خط کد)، <b>۵۳ جدول یکتا InnoDB</b> در MariaDB/MySQL (۱۸ مایگریشن SQL)، ۲۶ صفحه پنل مدیریت RTL و پنل مصاحبه‌گر، موتور رزرو بدون تداخل با <b>SELECT ... FOR UPDATE</b>، جریان ثبت‌نام ۲۳ مرحله‌ای تلگرام، آرشیو Topics، پل مستقل <b>bot_worker + Node Relay</b> با امضای <b>HMAC-SHA256</b> و پروکسی لبه Cloudflare Worker/Nginx.",
+          "tags": [
+            "PHP 8.2+ MVC",
+            "MySQL 53 Tables",
+            "SELECT FOR UPDATE",
+            "Telegram Bot",
+            "HMAC-SHA256",
+            "Cloudflare Worker",
+            "RTL Admin"
+          ],
+          "arch": [
+            "۱۱۷ فایل PHP (۴۲٬۹۱۵ خط کد): ۱۰ کنترلر، ۲۶ سرویس، ۶ ماژول ربات و ۲۶ صفحه پنل مدیریت راست‌به‌چپ + پنل مصاحبه‌گر",
+            "رزرو بدون تداخل مصاحبه با قفل سطری SELECT ... FOR UPDATE و تقویم بومی شمسی روی ۵۳ جدول InnoDB",
+            "ربات مستقل با امضای HMAC-SHA256، صف پیام، آرشیو Topics و اسکریپت‌های پروکسی Nginx / Cloudflare Worker",
+            "تست‌های خودکار PHP و Python E2E به همراه تست هم‌زمانی (Race Worker) روی شرایط مسابقه‌ای"
+          ],
+          "images": [
+            "wp-hr-arch"
+          ]
+        },
+        {
+          "id": "wp-quick-invoice",
+          "cat": "enterprise",
+          "badge": "priv",
+          "badgeText": "🔒 افزونه خصوصی وردپرس (NDA)",
+          "name": "افزونه فاکتورساز سریع و لینک پرداخت ووکامرس (v1.5.0)",
+          "role": "توسعه‌دهنده افزونه وردپرس و ووکامرس",
+          "desc": "<b>کاربرد:</b> ساخت سریع فاکتور آماده پرداخت از محصولات ووکامرس و ارسال لینک پرداخت اختصاصی برای مشتری از طریق پیامک با سازگاری کامل با المنتور.<br><br><b>مشخصات فنی (کاملاً ناشناس‌شده):</b> افزونه ماژولار و سبک وردپرس/ووکامرس نسخه <b>v1.5.0</b> شامل ۸ فایل PHP (۲٬۵۸۸ خط کد و ۱۱۰ تابع در ۶ trait مستقل: core، cart، frontend، admin، sms و private)، شورت‌کد سازگار با المنتور، سبد و جریان پرداخت اختصاصی و چرخه پاک‌سازی تمیز هنگام حذف افزونه.",
+          "tags": [
+            "WordPress Plugin v1.5",
+            "WooCommerce",
+            "6 PHP Traits",
+            "SMS Dispatch",
+            "Elementor Shortcode",
+            "2,588 LOC"
+          ],
+          "arch": [
+            "معماری ماژولار مبتنی بر ۶ trait مجزا (core, cart, frontend, admin, sms, private) بدون سربار اضافی",
+            "پنل ساخت فاکتور از محصولات ووکامرس با تولید لینک پرداخت یکتا و سبد اختصاصی تسویه‌حساب",
+            "ماژول ارسال پیامک خودکار لینک فاکتور و شورت‌کد آماده برای استفاده در صفحات المنتور",
+            "فایل uninstall استاندارد برای پاک‌سازی ایمن داده‌ها و تنظیمات بدون باقی گذاشتن زباله در دیتابیس"
+          ],
+          "images": [
+            "wp-invoice-arch"
+          ]
         },
         {
           "id": "unpin",
@@ -1685,7 +1804,7 @@ const T = {
     "label": "English",
     "nav": {
       "home": "Home",
-      "proj": "Projects (18)",
+      "proj": "Projects (22)",
       "monographs": "My R&D & Original Research (74)",
       "sys": "AI Factory & Systems",
       "multimodal": "Multimodal AI",
@@ -1737,7 +1856,7 @@ const T = {
       "title": "Executive Summary — Clear for Leaders, Deep for Engineers",
       "sub": "Bridging frontier AI models and rock-solid production software",
       "p1": "In plain terms, I design and ship <b>software systems that automate complex workflows reliably and verifiably</b>—from desktop AI copilots that see your screen and translate live speech under 250ms, to cloud accounting suites, content studios, and commercial games. Under the hood, I specialize in <b>distributed microservices, deterministic state machines, GPU-accelerated multimodal pipelines, and empirical quality gates</b> built on C# .NET 10, Python FastAPI, vector search, and zero-allocation runtime tuning.",
-      "p2": "Over recent years, I have engineered and shipped <b>18 complete software products</b> end to end: citation-verified research & publishing pipelines (46,557 Python LOC), desktop fly-by-wire AI copilots (GeminiLiveCoPilot v5.1.0, 248 pytest), CUDA speech translation HUDs, Zoho Books Clone (5-contributor team, 118 pages), ZarDigit AP suite, Auro command center, NitroLango (300 commits, 72 lessons), UniversalSystem local automation harness, and commercially released mobile games.",
+      "p2": "Over recent years, I have engineered and shipped <b>22 complete software products (incl. 3 custom WordPress plugins)</b> end to end: citation-verified research & publishing pipelines (46,557 Python LOC), desktop fly-by-wire AI copilots (GeminiLiveCoPilot v5.1.0, 248 pytest), CUDA speech translation HUDs, Zoho Books Clone (5-contributor team, 118 pages), ZarDigit AP suite, Auro command center, NitroLango (300 commits, 72 lessons), UniversalSystem local automation harness, and commercially released mobile games.",
       "cards": [
         {
           "t": "1. Intelligent Automation, Agents & Verified Research",
@@ -1758,12 +1877,12 @@ const T = {
       ]
     },
     "proj": {
-      "title": "Engineering Portfolio (18 Complete Systems)",
+      "title": "Engineering Portfolio (22 Complete Systems)",
       "sub": "Every project clearly explains what problem it solves, how it works step by step, its real capabilities, and its underlying engineering.",
-      "filterAll": "All (18)",
-      "filterAI": "Autonomous AI & Swarms (3)",
+      "filterAll": "All (22)",
+      "filterAI": "Autonomous AI & Swarms (5)",
       "filterMulti": "Voice, Vision & Adaptive Learning (4)",
-      "filterEnt": "Enterprise Accounting & Content (3)",
+      "filterEnt": "Enterprise, ERP & WordPress Plugins (5)",
       "filterSys": "Systems Tooling & Open Source (2)",
       "filterGames": "Game Engines & Published Titles (6)",
       "btnCode": "View on GitHub",
@@ -1857,6 +1976,60 @@ const T = {
             "msai-4"
           ],
           "vsec": "msai"
+        },
+        {
+          "id": "wp-design-studio",
+          "cat": "ai",
+          "badge": "priv",
+          "badgeText": "🔒 Private Client Project (NDA)",
+          "name": "AI WordPress / Elementor Design Studio & Connector Plugin (v2.0.0)",
+          "role": "Systems Architect, Full-Stack & WordPress Plugin Engineer",
+          "desc": "<b>What it does:</b> Turns brand goals and RTL design systems into importable Elementor 3.x Flexbox templates pushed directly to WordPress behind deterministic approval gates.<br><br><b>Two-tier architecture (anonymized):</b> <b>Python FastAPI DAG backend</b> (43 files, 16,680 LOC, 12 engine modules) + <b>React/TypeScript studio</b> (43 TS/TSX files, 35,088 LOC) with BYOK multi-LLM routing (Gemini, OpenAI, Claude, OpenRouter, Ollama), WCAG 2.1 AA/AAA palette audits, sequential 4-slot visual canvas, and a <b>custom WordPress Connector Plugin v2.0.0</b> (7 PHP files, 6,094 LOC incl. runtime tests, <b>13 REST API routes</b>).",
+          "tags": [
+            "FastAPI DAG",
+            "React / TS",
+            "WordPress Plugin v2.0",
+            "13 REST Routes",
+            "Elementor 3.x",
+            "WCAG 2.1",
+            "BYOK Multi-LLM"
+          ],
+          "arch": [
+            "Resumable DAG pipeline with parallel research fan-out, checkpoints, retries/circuit breaker, and live SSE",
+            "Mandatory approval gates before WordPress push: macro strategy, sitemap, and WCAG 2.1-audited design tokens",
+            "Sequential 4-slot canvas (Slot 1→4) with 4D visual QA and isolated per-slot version revisions",
+            "Custom WP Connector Plugin v2.0.0 exposing 13 authenticated REST routes and Elementor 3.x Flexbox JSON push"
+          ],
+          "images": [
+            "wp-studio-arch"
+          ]
+        },
+        {
+          "id": "wp-deal-hunter",
+          "cat": "ai",
+          "badge": "priv",
+          "badgeText": "🔒 Private Client Project (NDA)",
+          "name": "Multi-Supplier WooCommerce Deal-Hunter AI Core & Plugin (v2.10.2)",
+          "role": "Systems Architect, AI & WooCommerce Plugin Engineer",
+          "desc": "<b>What it does:</b> Monitors 10–20 supplier storefronts simultaneously, matches equivalent bilingual products, keeps only the highest active discount live (with automatic failover on stock-out), and gates order execution.<br><br><b>Two-part architecture (anonymized):</b> <b>Python FastAPI async core</b> (9 modules, 6,226 LOC) with SSRF guards and Telegram ops bot + <b>custom WooCommerce / WoodMart / Elementor plugin v2.10.2</b> (51 PHP files: 7 adapters, 14 services, 5 repositories, 2 native Elementor widgets, WoodMart sale countdown/badges) synced via an <b>HMAC-SHA256</b> signed bridge.",
+          "tags": [
+            "WordPress Plugin v2.10",
+            "WooCommerce HPOS",
+            "WoodMart",
+            "Elementor Widgets",
+            "FastAPI Async",
+            "HMAC-SHA256",
+            "SSRF Guard"
+          ],
+          "arch": [
+            "Async crawler across Store API, Woo REST v3, JSON Feed, and HTML/JSON-LD sources with SSRF protection",
+            "Bilingual (FA/EN) product matcher picking highest-discount active offer with runner-up auto-failover",
+            "HPOS-ready WooCommerce plugin v2.10.2 with WoodMart hooks, 2 Elementor widgets, and checkout stock guards",
+            "Approval-gated order runner verified with PHP unit tests, WP runtime checks, Python contract tests & Playwright E2E"
+          ],
+          "images": [
+            "wp-deals-arch"
+          ]
         },
         {
           "id": "rapscribe",
@@ -2075,6 +2248,59 @@ const T = {
             "auro-5"
           ],
           "vsec": "auro"
+        },
+        {
+          "id": "hr-bot-platform",
+          "cat": "enterprise",
+          "badge": "priv",
+          "badgeText": "🔒 Private Client Project (NDA)",
+          "name": "Enterprise Hiring & Telegram Automation Platform (PHP 8.2+ MVC)",
+          "role": "Systems Architect & Full-Stack PHP / Telegram Engineer",
+          "desc": "<b>What it does:</b> Self-contained recruitment, résumé intake, custom questionnaires, conflict-free interview scheduling, and full Telegram-bot operations platform.<br><br><b>Verified engineering specs (anonymized):</b> Framework-light <b>PHP 8.2/8.3+ MVC</b> (117 PHP files, 42,915 LOC), <b>53 unique InnoDB tables</b> across 18 SQL migrations, 26 RTL admin views + interviewer portal, atomic booking via <b>SELECT ... FOR UPDATE</b>, 23-step Telegram intake & Supergroup Topics archive, standalone <b>bot worker + Node relay</b> signed with <b>HMAC-SHA256</b>, and Cloudflare Worker / Nginx edge proxy configs.",
+          "tags": [
+            "PHP 8.2+ MVC",
+            "MySQL 53 Tables",
+            "SELECT FOR UPDATE",
+            "Telegram Bot",
+            "HMAC-SHA256",
+            "Cloudflare Worker",
+            "RTL Admin"
+          ],
+          "arch": [
+            "117 PHP files (42,915 LOC): 10 controllers, 26 services, 6 bot modules, 26 RTL admin views & interviewer panel",
+            "Conflict-free interview slot booking using row-level SELECT ... FOR UPDATE locks + Jalali calendar across 53 InnoDB tables",
+            "Standalone HMAC-SHA256 bot runner & Node relay with Topics archiving and Cloudflare Worker / Nginx edge proxies",
+            "Automated PHP & Python E2E verification plus concurrency race-worker tests"
+          ],
+          "images": [
+            "wp-hr-arch"
+          ]
+        },
+        {
+          "id": "wp-quick-invoice",
+          "cat": "enterprise",
+          "badge": "priv",
+          "badgeText": "🔒 Private WordPress Plugin (NDA)",
+          "name": "WooCommerce Quick-Invoice & Payment-Link Plugin (v1.5.0)",
+          "role": "WordPress & WooCommerce Plugin Developer",
+          "desc": "<b>What it does:</b> Generates instant payable invoices from WooCommerce catalog items and sends dedicated checkout links to customers via SMS, fully compatible with Elementor.<br><br><b>Verified specs (anonymized):</b> Lightweight modular plugin <b>v1.5.0</b> built across 8 PHP files (2,588 LOC, 110 functions organized into 6 traits: core, cart, frontend, admin, sms, private), Elementor shortcode, dedicated checkout cart flow, and clean uninstall lifecycle.",
+          "tags": [
+            "WordPress Plugin v1.5",
+            "WooCommerce",
+            "6 PHP Traits",
+            "SMS Dispatch",
+            "Elementor Shortcode",
+            "2,588 LOC"
+          ],
+          "arch": [
+            "Modular 6-trait PHP architecture (core, cart, frontend, admin, sms, private) with zero framework bloat",
+            "Admin invoice builder generating unique one-click payable WooCommerce checkout links",
+            "Integrated SMS dispatch module and Elementor-compatible shortcode for flexible placement",
+            "Clean uninstall.php teardown removing plugin options safely without orphan database entries"
+          ],
+          "images": [
+            "wp-invoice-arch"
+          ]
         },
         {
           "id": "unpin",
@@ -3187,7 +3413,7 @@ const T = {
     "label": "Deutsch",
     "nav": {
       "home": "Startseite",
-      "proj": "Projekte (18)",
+      "proj": "Projekte (22)",
       "monographs": "Meine F&E & Forschung (74)",
       "sys": "KI-Fabrik & Systeme",
       "multimodal": "Multimodale KI",
@@ -3239,7 +3465,7 @@ const T = {
       "title": "Überblick — Verständlich für Entscheider, präzise für Ingenieure",
       "sub": "Die Brücke zwischen moderner KI und robuster Unternehmenssoftware",
       "p1": "Einfach gesagt entwickle ich <b>Softwaresysteme, die komplexe Arbeitsabläufe zuverlässig und nachprüfbar automatisieren</b> — von Desktop-Assistenten mit 1440p-Bildschirmblick und Live-Übersetzung unter 250 ms über Cloud-Buchhaltung bis zu Content-Studios und kommerziellen Spielen. Technisch arbeite ich an <b>verteilten Microservices, deterministischen Zustandsmaschinen, GPU-gestützten Audio-/Vision-Pipelines und Zero-GC-Performance</b> mit C# .NET 10, Python FastAPI und Qdrant-Vektorsuche.",
-      "p2": "In den letzten Jahren habe ich <b>18 vollständige Softwaresysteme</b> vom Konzept bis zur Produktion umgesetzt: zitiergeprüfte Dokumentenerstellung (46.557 Python-LOC), autonome Desktop-Copiloten (GeminiLiveCoPilot v5.1.0, 248 pytest), CUDA-Übersetzungs-HUDs, Zoho-Books-Klon (5-köpfiges Team, 118 Seiten), ZarDigit-Finanzplattform, Auro-Kontrollzentrum, NitroLango (300 Commits, 72 Lektionen), UniversalSystem und veröffentlichte Mobile-Games.",
+      "p2": "In den letzten Jahren habe ich <b>22 vollständige Softwaresysteme (inkl. 3 WordPress-Plugins)</b> vom Konzept bis zur Produktion umgesetzt: zitiergeprüfte Dokumentenerstellung (46.557 Python-LOC), autonome Desktop-Copiloten (GeminiLiveCoPilot v5.1.0, 248 pytest), CUDA-Übersetzungs-HUDs, Zoho-Books-Klon (5-köpfiges Team, 118 Seiten), ZarDigit-Finanzplattform, Auro-Kontrollzentrum, NitroLango (300 Commits, 72 Lektionen), UniversalSystem und veröffentlichte Mobile-Games.",
       "cards": [
         {
           "t": "1. Intelligente Automatisierung & Verifizierte Recherche",
@@ -3260,12 +3486,12 @@ const T = {
       ]
     },
     "proj": {
-      "title": "Engineering-Portfolio (18 vollständige Systeme)",
+      "title": "Engineering-Portfolio (22 vollständige Systeme)",
       "sub": "Jedes Projekt erklärt klar den praktischen Nutzen, die schrittweise Funktionsweise, alle Hauptfunktionen und die technische Architektur.",
-      "filterAll": "Alle (18)",
-      "filterAI": "Autonome KI & Schwärme (3)",
+      "filterAll": "Alle (22)",
+      "filterAI": "Autonome KI & Schwärme (5)",
       "filterMulti": "Sprache, Vision & Adaptives Lernen (4)",
-      "filterEnt": "Enterprise-Buchhaltung & Content (3)",
+      "filterEnt": "Enterprise, ERP & WordPress-Plugins (5)",
       "filterSys": "Systemwerkzeuge & Open Source (2)",
       "filterGames": "Game Engines & Kommerzielle Titel (6)",
       "btnCode": "Auf GitHub ansehen",
@@ -3359,6 +3585,60 @@ const T = {
             "msai-4"
           ],
           "vsec": "msai"
+        },
+        {
+          "id": "wp-design-studio",
+          "cat": "ai",
+          "badge": "priv",
+          "badgeText": "🔒 Privates Kundenprojekt (NDA)",
+          "name": "KI-WordPress-/Elementor-Designstudio & Connector-Plugin (v2.0.0)",
+          "role": "Systemarchitekt, Full-Stack- & WordPress-Plugin-Entwickler",
+          "desc": "<b>Funktion:</b> Übersetzt Markenstrategien und RTL-Designsysteme über deterministische Freigabe-Gates in fertige Elementor-3.x-Flexbox-Vorlagen mit direktem WordPress-Push.<br><br><b>Architektur (anonymisiert):</b> <b>Python FastAPI DAG-Backend</b> (43 Dateien, 16.680 LOC, 12 Engine-Module) + <b>React/TypeScript-Studio</b> (43 TS/TSX-Dateien, 35.088 LOC) mit BYOK-Multi-LLM-Router, WCAG-2.1-Audit, sequenziellem 4-Slot-Canvas und <b>eigenem WordPress-Connector-Plugin v2.0.0</b> (7 PHP-Dateien, 6.094 LOC inkl. Laufzeittests, <b>13 REST-Routen</b>).",
+          "tags": [
+            "FastAPI DAG",
+            "React / TS",
+            "WordPress-Plugin v2.0",
+            "13 REST-Routen",
+            "Elementor 3.x",
+            "WCAG 2.1",
+            "BYOK Multi-LLM"
+          ],
+          "arch": [
+            "Fortsetzbare DAG-Pipeline mit paralleler Recherche, Checkpoints, Retry/Circuit-Breaker und Live-SSE",
+            "Verbindliche Freigabe-Gates vor WordPress-Push: Strategie, Sitemap und WCAG-2.1-geprüfte Design-Tokens",
+            "Sequenzielles 4-Slot-Canvas (Slot 1→4) mit 4D-Visual-QA und isolierten Slot-Revisionen",
+            "Eigenes WP-Connector-Plugin v2.0.0 mit 13 authentifizierten REST-Routen und Elementor-3.x-Integration"
+          ],
+          "images": [
+            "wp-studio-arch"
+          ]
+        },
+        {
+          "id": "wp-deal-hunter",
+          "cat": "ai",
+          "badge": "priv",
+          "badgeText": "🔒 Privates Kundenprojekt (NDA)",
+          "name": "Multi-Lieferanten WooCommerce Deal-Hunter KI-Core & Plugin (v2.10.2)",
+          "role": "Systemarchitekt, KI- & WooCommerce-Plugin-Entwickler",
+          "desc": "<b>Funktion:</b> Überwacht 10–20 Lieferanten parallel, ordnet zweisprachige Produktangebote automatisch zu, aktiviert stets den höchsten Rabatt (mit Failover bei Ausverkauf) und sichert Bestellabläufe ab.<br><br><b>Architektur (anonymisiert):</b> <b>Python FastAPI Async-Core</b> (9 Module, 6.226 LOC) mit SSRF-Schutz und Telegram-Ops-Bot + <b>eigenes WooCommerce-/WoodMart-/Elementor-Plugin v2.10.2</b> (51 PHP-Dateien: 7 Adapter, 14 Services, 5 Repositories, 2 native Elementor-Widgets) über signierte <b>HMAC-SHA256</b>-Bridge.",
+          "tags": [
+            "WordPress-Plugin v2.10",
+            "WooCommerce HPOS",
+            "WoodMart",
+            "Elementor-Widgets",
+            "FastAPI Async",
+            "HMAC-SHA256",
+            "SSRF-Schutz"
+          ],
+          "arch": [
+            "Asynchroner Crawler für Store API, Woo REST v3, JSON-Feed und HTML/JSON-LD mit SSRF-Schutz",
+            "Zweisprachiger Matcher (FA/EN) wählt den höchsten Rabatt inkl. automatischem Failover auf Platz 2",
+            "HPOS-fähiges WooCommerce-Plugin v2.10.2 mit WoodMart-Badges, 2 Elementor-Widgets & Bestandsprüfung",
+            "Freigabegesteuerte Bestellung samt PHP-Unit-, WP-Laufzeit-, Contract-Tests & Playwright-E2E"
+          ],
+          "images": [
+            "wp-deals-arch"
+          ]
         },
         {
           "id": "rapscribe",
@@ -3577,6 +3857,59 @@ const T = {
             "auro-5"
           ],
           "vsec": "auro"
+        },
+        {
+          "id": "hr-bot-platform",
+          "cat": "enterprise",
+          "badge": "priv",
+          "badgeText": "🔒 Privates Kundenprojekt (NDA)",
+          "name": "Recruiting- & Telegram-Automatisierungsplattform (PHP 8.2+ MVC)",
+          "role": "Systemarchitekt & Full-Stack-PHP-/Telegram-Entwickler",
+          "desc": "<b>Funktion:</b> Eigenständige Plattform für Bewerbungsmanagement, Lebenslauf-Upload, Fragebögen, konfliktfreie Terminbuchung und kompletten Telegram-Bot-Betrieb.<br><br><b>Verifizierte Specs (anonymisiert):</b> Schlankes <b>PHP 8.2/8.3+ MVC</b> (117 PHP-Dateien, 42.915 LOC), <b>53 eindeutige InnoDB-Tabellen</b> (18 Migrationen), 26 RTL-Admin-Ansichten + Interviewer-Panel, konfliktfreie Buchung via <b>SELECT ... FOR UPDATE</b>, 23-stufiger Telegram-Flow, eigenständiger <b>HMAC-SHA256 Bot-Worker + Node-Relay</b> und Cloudflare-Worker-/Nginx-Proxys.",
+          "tags": [
+            "PHP 8.2+ MVC",
+            "MySQL 53 Tabellen",
+            "SELECT FOR UPDATE",
+            "Telegram-Bot",
+            "HMAC-SHA256",
+            "Cloudflare Worker",
+            "RTL-Admin"
+          ],
+          "arch": [
+            "117 PHP-Dateien (42.915 LOC): 10 Controller, 26 Services, 6 Bot-Module, 26 Admin-Ansichten & Interviewer-Portal",
+            "Konfliktfreie Terminbuchung per SELECT ... FOR UPDATE Zeilensperre auf 53 InnoDB-Tabellen",
+            "Eigenständiger HMAC-SHA256 Bot-Runner & Node-Relay samt Topics-Archiv und Edge-Proxy-Skripten",
+            "Automatisierte PHP-/Python-E2E-Tests inklusive Race-Worker-Nebenläufigkeitsprüfung"
+          ],
+          "images": [
+            "wp-hr-arch"
+          ]
+        },
+        {
+          "id": "wp-quick-invoice",
+          "cat": "enterprise",
+          "badge": "priv",
+          "badgeText": "🔒 Privates WordPress-Plugin (NDA)",
+          "name": "WooCommerce Schnellrechnung & Zahlungslink-Plugin (v1.5.0)",
+          "role": "WordPress- & WooCommerce-Plugin-Entwickler",
+          "desc": "<b>Funktion:</b> Erstellt sofort zahlbare Rechnungen aus WooCommerce-Produkten und versendet individuelle Zahlungslinks per SMS, vollständig Elementor-kompatibel.<br><br><b>Specs (anonymisiert):</b> Modulares Plugin <b>v1.5.0</b> aus 8 PHP-Dateien (2.588 LOC, 110 Funktionen in 6 Traits: core, cart, frontend, admin, sms, private), Elementor-Shortcode, dedizierter Checkout-Flow und saubere Deinstallationsroutine.",
+          "tags": [
+            "WordPress-Plugin v1.5",
+            "WooCommerce",
+            "6 PHP-Traits",
+            "SMS-Versand",
+            "Elementor-Shortcode",
+            "2.588 LOC"
+          ],
+          "arch": [
+            "Modulare 6-Trait-PHP-Architektur ohne unnötige Framework-Abhängigkeiten",
+            "Admin-Rechnungsgenerator mit eindeutigen Ein-Klick-Zahlungslinks für WooCommerce",
+            "Integrierter SMS-Versand und flexibler Elementor-Shortcode",
+            "Sauberes uninstall.php zum rückstandsfreien Entfernen aller Plugin-Daten"
+          ],
+          "images": [
+            "wp-invoice-arch"
+          ]
         },
         {
           "id": "unpin",
@@ -4688,7 +5021,7 @@ const T = {
     "label": "Español",
     "nav": {
       "home": "Inicio",
-      "proj": "Proyectos (18)",
+      "proj": "Proyectos (22)",
       "monographs": "Mi I+D e Investigación (74)",
       "sys": "Fábrica IA y Sistemas",
       "multimodal": "IA Multimodal",
@@ -4740,7 +5073,7 @@ const T = {
       "title": "Resumen Ejecutivo — Claro para Directivos, Preciso para Ingenieros",
       "sub": "Uniendo modelos de IA avanzados con ingeniería de software de producción",
       "p1": "En términos claros, diseño y entrego <b>sistemas que automatizan procesos complejos con fiabilidad comprobable</b>: desde copilotos de escritorio con visión de pantalla y traducción en menos de 250 ms hasta suites contables en la nube, estudios de contenido y videojuegos comerciales. A nivel técnico me especializo en <b>microservicios distribuidos, máquinas de estados, pipelines multimodales en GPU y optimización sin pausas de memoria</b> sobre C# .NET 10, Python FastAPI y búsqueda vectorial.",
-      "p2": "En los últimos años he diseñado y desplegado <b>18 sistemas completos de principio a fin</b>: publicación verificada (46.557 líneas Python), copilotos autónomos en Windows (GeminiLiveCoPilot v5.1.0, 248 pytest), traductores CUDA en vivo, clon de Zoho Books (equipo de 5 personas, 118 páginas), plataforma ZarDigit, centro de mando Auro, NitroLango (300 commits, 72 lecciones), UniversalSystem y títulos móviles publicados.",
+      "p2": "En los últimos años he diseñado y desplegado <b>22 sistemas completos (incl. 3 plugins propios de WordPress)</b>: publicación verificada (46.557 líneas Python), copilotos autónomos en Windows (GeminiLiveCoPilot v5.1.0, 248 pytest), traductores CUDA en vivo, clon de Zoho Books (equipo de 5 personas, 118 páginas), plataforma ZarDigit, centro de mando Auro, NitroLango (300 commits, 72 lecciones), UniversalSystem y títulos móviles publicados.",
       "cards": [
         {
           "t": "1. Automatización Inteligente e Investigación Verificada",
@@ -4761,12 +5094,12 @@ const T = {
       ]
     },
     "proj": {
-      "title": "Portafolio de Ingeniería (18 Sistemas Completos)",
+      "title": "Portafolio de Ingeniería (22 Sistemas Completos)",
       "sub": "Cada proyecto explica con total claridad qué problema resuelve, cómo funciona paso a paso, sus capacidades reales y su arquitectura técnica.",
-      "filterAll": "Todos (18)",
-      "filterAI": "IA Autónoma y Enjambres (3)",
+      "filterAll": "Todos (22)",
+      "filterAI": "IA Autónoma y Enjambres (5)",
       "filterMulti": "Voz, Visión y Aprendizaje Adaptativo (4)",
-      "filterEnt": "Contabilidad Empresarial y Contenido (3)",
+      "filterEnt": "Empresa, ERP y Plugins WordPress (5)",
       "filterSys": "Herramientas de Sistema y Código Abierto (2)",
       "filterGames": "Motores de Juego y Títulos Comerciales (6)",
       "btnCode": "Ver en GitHub",
@@ -4860,6 +5193,60 @@ const T = {
             "msai-4"
           ],
           "vsec": "msai"
+        },
+        {
+          "id": "wp-design-studio",
+          "cat": "ai",
+          "badge": "priv",
+          "badgeText": "🔒 Proyecto Privado (NDA)",
+          "name": "Estudio IA de Diseño WordPress/Elementor y Plugin Conector (v2.0.0)",
+          "role": "Arquitecto de Sistemas, Full-Stack y Plugins WordPress",
+          "desc": "<b>Qué hace:</b> Convierte objetivos de marca y sistemas de diseño RTL en plantillas Elementor 3.x Flexbox listas para WordPress mediante compuertas deterministas de aprobación.<br><br><b>Arquitectura (anonimizada):</b> <b>Backend Python FastAPI DAG</b> (43 archivos, 16.680 LOC, 12 módulos de motor) + <b>Estudio React/TypeScript</b> (43 archivos TS/TSX, 35.088 LOC) con router multi-LLM BYOK, auditoría WCAG 2.1 AA/AAA, lienzo secuencial de 4 bloques y <b>plugin conector WordPress v2.0.0</b> (7 archivos PHP, 6.094 LOC incl. pruebas, <b>13 rutas REST</b>).",
+          "tags": [
+            "FastAPI DAG",
+            "React / TS",
+            "Plugin WP v2.0",
+            "13 Rutas REST",
+            "Elementor 3.x",
+            "WCAG 2.1",
+            "BYOK Multi-LLM"
+          ],
+          "arch": [
+            "Pipeline DAG reanudable con investigación paralela, checkpoints, reintentos/circuit breaker y SSE en vivo",
+            "Compuertas obligatorias antes de publicar: estrategia, sitemap y tokens auditados WCAG 2.1 AA/AAA",
+            "Lienzo secuencial de 4 bloques (Slot 1→4) con QA visual 4D y revisiones aisladas por bloque",
+            "Plugin conector v2.0.0 con 13 rutas REST autenticadas y envío directo JSON Flexbox a Elementor 3.x"
+          ],
+          "images": [
+            "wp-studio-arch"
+          ]
+        },
+        {
+          "id": "wp-deal-hunter",
+          "cat": "ai",
+          "badge": "priv",
+          "badgeText": "🔒 Proyecto Privado (NDA)",
+          "name": "Cazador de Ofertas WooCommerce Multi-Proveedor + Núcleo IA (v2.10.2)",
+          "role": "Arquitecto de Sistemas, IA y Plugins WooCommerce",
+          "desc": "<b>Qué hace:</b> Monitorea de 10 a 20 proveedores simultáneamente, agrupa productos equivalentes bilingües, mantiene activo el mayor descuento (con cambio automático ante falta de stock) y protege pedidos.<br><br><b>Arquitectura (anonimizada):</b> <b>Núcleo asíncrono Python FastAPI</b> (9 módulos, 6.226 LOC) con guardas SSRF y bot de Telegram + <b>plugin propio WooCommerce / WoodMart / Elementor v2.10.2</b> (51 archivos PHP: 7 adaptadores, 14 servicios, 5 repositorios, 2 widgets Elementor) vía puente firmado <b>HMAC-SHA256</b>.",
+          "tags": [
+            "Plugin WP v2.10",
+            "WooCommerce HPOS",
+            "WoodMart",
+            "Widgets Elementor",
+            "FastAPI Async",
+            "HMAC-SHA256",
+            "Guardia SSRF"
+          ],
+          "arch": [
+            "Rastreador asíncrono para Store API, Woo REST v3, JSON Feed y HTML/JSON-LD con protección SSRF",
+            "Emparejador bilingüe (FA/EN) que selecciona la mayor oferta con respaldo automático al segundo proveedor",
+            "Plugin WooCommerce HPOS v2.10.2 con contadores WoodMart, 2 widgets Elementor y validación en checkout",
+            "Ejecución con aprobación humana verificada con pruebas PHP, runtime WP, contratos Python y Playwright E2E"
+          ],
+          "images": [
+            "wp-deals-arch"
+          ]
         },
         {
           "id": "rapscribe",
@@ -5078,6 +5465,59 @@ const T = {
             "auro-5"
           ],
           "vsec": "auro"
+        },
+        {
+          "id": "hr-bot-platform",
+          "cat": "enterprise",
+          "badge": "priv",
+          "badgeText": "🔒 Proyecto Privado (NDA)",
+          "name": "Plataforma de Selección y Automatización Telegram (PHP 8.2+ MVC)",
+          "role": "Arquitecto de Sistemas y Desarrollador PHP / Telegram",
+          "desc": "<b>Qué hace:</b> Plataforma autónoma para gestión de contrataciones, recepción de currículums, cuestionarios, agenda de entrevistas sin conflictos y operación completa vía bot de Telegram.<br><br><b>Especificaciones verificadas (anonimizadas):</b> <b>PHP 8.2/8.3+ MVC</b> ligero (117 archivos PHP, 42.915 LOC), <b>53 tablas InnoDB únicas</b> (18 migraciones SQL), 26 vistas admin RTL + panel de entrevistadores, reservas con <b>SELECT ... FOR UPDATE</b>, flujo Telegram de 23 pasos, <b>worker independiente + Node relay</b> firmado con <b>HMAC-SHA256</b> y proxy Cloudflare Worker/Nginx.",
+          "tags": [
+            "PHP 8.2+ MVC",
+            "MySQL 53 Tablas",
+            "SELECT FOR UPDATE",
+            "Bot Telegram",
+            "HMAC-SHA256",
+            "Cloudflare Worker",
+            "Admin RTL"
+          ],
+          "arch": [
+            "117 archivos PHP (42.915 LOC): 10 controladores, 26 servicios, 6 módulos de bot y 26 vistas administrativas RTL",
+            "Agenda sin colisiones mediante bloqueo de filas SELECT ... FOR UPDATE en 53 tablas InnoDB",
+            "Bot worker autónomo y Node relay firmados con HMAC-SHA256, archivo por Topics y proxys de borde",
+            "Pruebas automatizadas PHP/Python E2E y validación de concurrencia (race worker)"
+          ],
+          "images": [
+            "wp-hr-arch"
+          ]
+        },
+        {
+          "id": "wp-quick-invoice",
+          "cat": "enterprise",
+          "badge": "priv",
+          "badgeText": "🔒 Plugin Privado WordPress (NDA)",
+          "name": "Plugin WooCommerce de Factura Rápida y Enlace de Pago (v1.5.0)",
+          "role": "Desarrollador de Plugins WordPress y WooCommerce",
+          "desc": "<b>Qué hace:</b> Genera facturas listas para pagar desde productos WooCommerce y envía enlaces de pago personalizados por SMS, compatible con Elementor.<br><br><b>Especificaciones (anonimizadas):</b> Plugin modular <b>v1.5.0</b> en 8 archivos PHP (2.588 LOC, 110 funciones en 6 traits: core, cart, frontend, admin, sms, private), shortcode Elementor, carrito dedicado y desinstalación limpia.",
+          "tags": [
+            "Plugin WP v1.5",
+            "WooCommerce",
+            "6 Traits PHP",
+            "Envío SMS",
+            "Shortcode Elementor",
+            "2.588 LOC"
+          ],
+          "arch": [
+            "Arquitectura PHP modular en 6 traits sin dependencias pesadas",
+            "Generador de facturas en administración con enlaces únicos de pago en un clic",
+            "Despacho SMS integrado y shortcode compatible con Elementor",
+            "Limpieza segura mediante uninstall.php sin dejar residuos en base de datos"
+          ],
+          "images": [
+            "wp-invoice-arch"
+          ]
         },
         {
           "id": "unpin",
