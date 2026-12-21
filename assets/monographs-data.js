@@ -60,7 +60,7 @@ window.MONOGRAPHS_DATA = [
   {
     "id": 4402,
     "date": "07.12.2026 22:42:32 UTC+03:30",
-    "word_count": 65,
+    "word_count": 168,
     "views": 22,
     "shares": 2,
     "category": {
@@ -70,41 +70,45 @@ window.MONOGRAPHS_DATA = [
       "es": "Filosofía de la Inteligencia y Ciencia"
     },
     "title": {
-      "fa": "فروپاشی الگوریتم و ذهنیت گله‌ای در شبکه‌های اجتماعی",
-      "en": "The Collapse of the Algorithm and Herd Mentality in Social Networks",
-      "de": "Der Zusammenbruch des Algorithmus und die Herdenmentalität in sozialen Netzwerken",
-      "es": "El colapso del algoritmo y la mentalidad de rebaño en las redes sociales"
+      "fa": "فیدهای پسالگوریتمی و فیلتر کردن هوشمند سیگنال از نویز دیجیتال",
+      "en": "Post-Algorithmic Information Feeds & High-Signal Technical Curation",
+      "de": "Post-algorithmische Informationsfeeds und gezielte Signal-Kuration",
+      "es": "Feeds Post-Algorítmicos y Curación Técnica de Alta Señal"
     },
     "full_text": {
-      "fa": "خبر کم کم برداشته شدن ساختار الگوریتم وار بودن اینستاگرام میاد...\n\nحماقت و گله ی گوسفند توده ی مردمی از زمان های قدیم تا همین امروز وایرال شدن محتوای سمی و هدفدار\nانواع جنگ فرهنگی و جنسیتی و سیاسی و غیره ...\n\nمحتوای وایرال سمی توده مردمی\n\nهمیشه جامعه ی علمی و نخبه گرا\nبراساس فلسفه زندگی و زیست شناسی و اخلاق پیش میرود.\n\n#نه_به_گوسفند",
-      "en": "Reports are gradually emerging about the removal of Instagram's algorithmic structure...\n\nThe idiocy and herd-like mentality of the mass public from ancient times until today regarding the viral spread of toxic and purposeful content\nVarious cultural, gender, political wars, and beyond...\n\nToxic viral content of the mass public\n\nAlways the scientific and elitist society\nProceeds based on the philosophy of life, biology, and ethics.\n\n#SayNoToTheHerd",
-      "de": "Es verdichten sich allmählich die Berichte über die Abschaffung der algorithmischen Struktur von Instagram...\n\nDie Idiotie und Herdenmentalität der Massenbevölkerung von der Antike bis heute hinsichtlich der viralen Verbreitung toxischer und zielgerichteter Inhalte\nVerschiedene Kultur-, Geschlechter-, politische Kriege und darüber hinaus...\n\nToxische virale Inhalte der Massenbevölkerung\n\nImmer schreitet die wissenschaftliche und elitäre Gesellschaft\nauf Basis der Lebensphilosophie, Biologie und Ethik voran.\n\n#NeinZurHerde",
-      "es": "Los informes sobre la eliminación de la estructura algorítmica de Instagram surgen gradualmente...\n\nLa idiotez y la mentalidad de rebaño del público masivo desde la antigüedad hasta hoy sobre la difusión viral de contenido tóxico e intencionado\nVarias guerras culturales, de género, políticas y más allá...\n\nContenido viral tóxico del público masivo\n\nSiempre la sociedad científica y elitista\nAvanza basada en la filosofía de la vida, la biología y la ética.\n\n#NoAlRebaño"
+      "fa": "بحث درباره تغییر یا کاهش وابستگی شبکه‌های اجتماعی به الگوریتم‌های مبتنی بر درگیری احساسی، یک پرسش طراحی سیستم را دوباره زنده می‌کند: وقتی معیار بهینه‌سازی یک پلتفرم «زمان ماندگاری» و «واکنش هیجانی» باشد، خروجی طبیعی آن تقویت محتوای جنجالی به جای دانش دقیق خواهد بود.\n\n۱. انحراف هدف در سیستم‌های توصیه‌گر (Objective Misalignment): الگوریتم‌ها ذاتاً به دنبال حقیقت نیستند؛ بلکه تابع هدفی را بیشینه می‌کنند که طراح تعریف کرده است. اگر این تابع بر پایه خشم یا کلیک باشد، اطلاعات عمیق فنی و علمی در حاشیه قرار می‌گیرد.\n\n۲. گذار به مصرف آگاهانه و کیوریشن فعال: مهندسان و پژوهشگران برای حفظ عمق فکری نیاز دارند از فیدهای کاملاً خودکار فاصله بگیرند و روی منابع اولیه، مستندات رسمی، خبرنامه‌های تخصصی، خواندن کد منبع و گفتگوهای فنی ساختاریافته تمرکز کنند.\n\n۳. ارزش اخلاق، علم و راستی‌آزمایی: در عصر تولید انبوه محتوا با هوش مصنوعی، کمیاب‌ترین دارایی هر تیم فنی توانایی تشخیص سیگنال معتبر از نویز سطحی است—مهارتی که بر پایه تفکر انتقادی، احترام به شواهد و همکاری شفاف شکل می‌گیرد.",
+      "en": "Ongoing debates about loosening social platforms' reliance on engagement-maximizing feeds bring a classic systems-design problem back into focus: when a recommender optimizes primarily for watch time and emotional arousal, polarizing content naturally outranks accurate technical knowledge.\n\n1. Objective Misalignment in Recommenders: Ranking algorithms do not inherently optimize for truth; they maximize the proxy metric set by their designers. When clicks and outrage drive reward signals, nuanced engineering analysis gets buried beneath short-lived controversy.\n\n2. Active, High-Signal Curation: To protect deep focus, engineers benefit from stepping back from passive algorithmic streams and curating primary sources—official documentation, peer-reviewed papers, source code reviews, RSS feeds, and structured technical communities.\n\n3. Evidence, Ethics & Signal Discipline: In an era of abundant AI-generated media, the rarest competitive asset for any engineering team is reliably separating verified signal from surface noise through critical thinking, transparent evidence, and respectful discourse.",
+      "de": "Diskussionen über eine Abkehr sozialer Plattformen von rein interaktionsgetriebenen Feeds rücken ein klassisches Systemdesign-Problem in den Mittelpunkt: Wenn Empfehlungssysteme vor allem auf Verweildauer und emotionale Reaktionen optimieren, verdrängen polarisierende Inhalte zwangsläufig fundiertes Fachwissen.\n\n1. Zielkonflikt in Empfehlungssystemen: Ranking-Algorithmen optimieren nicht auf Wahrheit, sondern auf definierte Ersatzmetriken. Sobald Klicks und Aufregung das Belohnungssignal bestimmen, verschwinden präzise technische Analysen hinter kurzlebiger Kontroverse.\n\n2. Aktive, signalstarke Kuration: Um tiefe Konzentration zu schützen, lohnt sich der bewusste Wechsel von passiven Feeds hin zu Primärquellen – offizielle Dokumentation, Fachpapiere, Code-Reviews, RSS-Feeds und strukturierte Entwicklergemeinschaften.\n\n3. Evidenz, Ethik und Signaldisziplin: In einer Zeit massenhafter KI-Inhalte wird die Fähigkeit, verlässliche Signale von oberflächlichem Rauschen zu trennen, zum entscheidenden Vorteil jedes Teams – getragen von kritischem Denken, Belegen und respektvoller Zusammenarbeit.",
+      "es": "El debate actual sobre reducir la dependencia de las redes sociales respecto a los feeds optimizados para interacción vuelve a poner sobre la mesa un problema clásico de diseño de sistemas: cuando un recomendador prioriza tiempo en pantalla y reacción emocional, el contenido polarizante desplaza de forma natural al conocimiento técnico riguroso.\n\n1. Desalineación de Objetivos en Recomendadores: Los algoritmos de ranking no optimizan la veracidad, sino la métrica proxy definida. Si los clics y la indignación dominan la señal de recompensa, el análisis profundo queda enterrado bajo polémicas pasajeras.\n\n2. Curación Activa de Alta Señal: Para proteger la concentración profunda, los ingenieros ganan claridad al sustituir flujos pasivos por fuentes primarias: documentación oficial, artículos revisados, lectura de código, RSS y comunidades técnicas estructuradas.\n\n3. Evidencia, Ética y Criterio: En la era del contenido masivo generado por IA, la ventaja más escasa de un equipo es distinguir señal verificada frente al ruido superficial mediante pensamiento crítico, transparencia y diálogo respetuoso."
     },
     "tags": {
       "fa": [
-        "معماری سیستم",
-        "شناخت‌شناسی",
+        "فیلتر اطلاعات",
+        "سیستم‌های توصیه‌گر",
         "فرهنگ دیجیتال",
-        "نخبگان"
+        "تفکر انتقادی",
+        "کیوریشن فنی"
       ],
       "en": [
-        "Systems Architecture",
-        "Epistemology",
+        "Information Hygiene",
+        "Recommender Systems",
         "Digital Culture",
-        "Elites"
+        "Critical Thinking",
+        "Technical Curation"
       ],
       "de": [
-        "Systemarchitektur",
-        "Erkenntnistheorie",
+        "Informationshygiene",
+        "Empfehlungssysteme",
         "Digitale Kultur",
-        "Eliten"
+        "Kritisches Denken",
+        "Technische Kuration"
       ],
       "es": [
-        "Arquitectura de Sistemas",
-        "Epistemología",
+        "Higiene Informativa",
+        "Sistemas de Recomendación",
         "Cultura Digital",
-        "Élites"
+        "Pensamiento Crítico",
+        "Curación Técnica"
       ]
     },
     "photos": {
@@ -117,7 +121,7 @@ window.MONOGRAPHS_DATA = [
   {
     "id": 4389,
     "date": "06.12.2026 19:33:15 UTC+03:30",
-    "word_count": 93,
+    "word_count": 143,
     "views": 25,
     "shares": 3,
     "category": {
@@ -127,41 +131,45 @@ window.MONOGRAPHS_DATA = [
       "es": "Filosofía de la Inteligencia y Ciencia"
     },
     "title": {
-      "fa": "ماهیت اراده، نیروی درونی و تجربه شهودی انسان فراتر از منطق الگوریتمی",
-      "en": "The Mechanics of Human Will and Control",
-      "de": "Die Mechanik des menschlichen Willens und der Kontrolle",
-      "es": "La mecánica de la voluntad y el control humano"
+      "fa": "قضاوت انسانی، عاملیت و مرز تصمیم‌گیری غیروابسته به الگوریتم",
+      "en": "Human Judgment, Agency & Non-Algorithmic Decision-Making in AI Systems",
+      "de": "Menschliches Urteilsvermögen, Agency und nicht-algorithmische Entscheidungen in KI-Systemen",
+      "es": "Juicio Humano, Agencia y Decisiones No Algorítmicas en Sistemas de IA"
     },
     "full_text": {
-      "fa": "مسئله اینجاست آدم ها بر اساس مذهب و سیاست و الگوریتم و منطق هدایت شده یا کنترل شده جمعی یا تکی کار نمیکنند شاید در ربات ها اینطور باشه که اونم کم کم تغییر میکنه.\n\nمسئله اینجاست که انسان ها بر اساس اراده بیرونی و معنوی و نیرو و انرژی هر نفر کار میکنند.\n\nاراده ایی که از درون هر نفر و شاید جمع کنترل اش از بیرون توسط کسی دیگه ایی زده میشود.\n\nو هیچ وقت هم به صورت فرمول اثبات نخواهد شد\nولی\nهرکسی که توجه کند\nتجربه خواهد شد.\n\nbut",
-      "en": "The issue is that humans do not act based on religion, politics, algorithms, and guided logic, whether collectively or individually controlled; perhaps it is so in robots, though that too is gradually changing.\n\nThe issue is that human beings act based on external and spiritual will, and the force and energy of each individual.\n\nA will that springs from within each person, and perhaps its collective control is triggered from the outside by someone else.\n\nAnd it will never be proven through a formula\nbut\nanyone who pays attention\nwill experience it.\n\nbut",
-      "de": "Das Problem ist, dass Menschen nicht basierend auf Religion, Politik, Algorithmen und geleiteter Logik handeln, weder kollektiv noch individuell gesteuert; vielleicht ist das bei Robotern so, obwohl sich auch das allmählich ändert.\n\nDas Problem ist, dass menschliche Wesen basierend auf äußerem und spirituellem Willen sowie der Kraft und Energie jedes einzelnen Individuums handeln.\n\nEin Wille, der aus dem Inneren jedes Menschen entspringt, und dessen kollektive Kontrolle vielleicht von außen durch jemand anderen ausgelöst wird.\n\nUnd er wird niemals durch eine Formel bewiesen werden\naber\nwer auch immer aufmerksam ist\nwird es erfahren.\n\naber",
-      "es": "El problema es que los seres humanos no actúan basándose en la religión, la política, los algoritmos y la lógica guiada, ya sea de forma colectiva o controlada individualmente; tal vez sea así en los robots, aunque eso también está cambiando gradualmente.\n\nEl problema es que los seres humanos actúan basándose en la voluntad externa y espiritual, y en la fuerza y energía de cada individuo.\n\nUna voluntad que surge del interior de cada persona, y cuyo control colectivo tal vez sea activado desde el exterior por alguien más.\n\nY nunca será demostrada mediante una fórmula\npero\ncualquier persona que preste atención\nlo experimentará.\n\npero"
+      "fa": "الگوریتم‌ها در محاسبه احتمال، جستجوی الگو و بهینه‌سازی اهداف عددی دقیق بسیار توانمند هستند؛ اما تصمیم‌های مهم مهندسی و محصولی معمولاً در فضاهایی گرفته می‌شوند که داده‌های ناقص، ارزش‌های متعارض و پیامدهای غیرقابل بازگشت دارند.\n\n۱. تفاوت محاسبه با مسئولیت: یک مدل می‌تواند ۱۰ گزینه معماری را در چند ثانیه رتبه‌بندی کند، اما پیامد مالی، امنیتی، حقوقی یا انسانی انتخاب نهایی همیشه بر دوش یک تصمیم‌گیرنده انسان باقی می‌ماند.\n\n۲. عاملیت درونی و تعریف مسئله: مدل‌ها پاسخ تولید می‌کنند، ولی تعریف اینکه *چه مسئله‌ای اصلاً ارزش حل شدن دارد*، نیازمند درک زمینه کسب‌وکار، هم‌دلی با کاربر واقعی و انگیزه‌ای است که از یک فرمول بهینه ساده استخراج نمی‌شود.\n\n۳. الگوی Human-in-the-Loop در معماری واقعی: بهترین سیستم‌های اتوماسیون کارهای تکرارپذیر و قابل‌اعتبارسنجی را به ایجنت می‌سپارند، اما روی نقاط برگشت‌ناپذیر (انتشار، پرداخت، حذف داده و تغییر سیاست امنیتی) یک دروازه تأیید انسانی قرار می‌دهند.",
+      "en": "Algorithms excel at estimating probabilities, scanning patterns, and optimizing sharply defined objective functions. Yet consequential engineering and product decisions usually unfold in ambiguous environments characterized by incomplete data, competing values, and irreversible trade-offs.\n\n1. Calculation vs. Accountability: A model can rank ten architectural options in seconds, but financial, security, legal, and human consequences remain owned by accountable people—never by a statistical process.\n\n2. Problem Framing & Context: AI accelerates answers, yet deciding which problem is actually worth solving requires business context, empathy for real users, and judgment that cannot be collapsed into a single scalar reward.\n\n3. Human-in-the-Loop Architecture: Mature automation systems delegate repeatable, verifiable tasks to agents while placing explicit human approval gates in front of irreversible actions such as production releases, financial transfers, data deletion, or security-policy changes.",
+      "de": "Algorithmen sind stark darin, Wahrscheinlichkeiten zu schätzen, Muster zu erkennen und klar definierte Zielfunktionen zu optimieren. Entscheidende Engineering- und Produktweichen werden jedoch meist unter Unsicherheit gestellt – bei unvollständigen Daten, konkurrierenden Werten und unumkehrbaren Folgen.\n\n1. Berechnung vs. Verantwortung: Ein Modell kann zehn Architekturoptionen in Sekunden bewerten, doch finanzielle, rechtliche und sicherheitsrelevante Konsequenzen trägt immer ein verantwortlicher Mensch.\n\n2. Problemdefinition und Kontext: KI beschleunigt Antworten, aber die Entscheidung, welches Problem überhaupt gelöst werden sollte, verlangt Geschäftskontext, Nutzerverständnis und Urteilskraft jenseits einer einzelnen Zielmetrik.\n\n3. Human-in-the-Loop als Architekturprinzip: Reife Automatisierung delegiert wiederholbare, prüfbare Aufgaben an Agenten und schützt unumkehrbare Aktionen – Releases, Zahlungen, Datenlöschungen oder Sicherheitsänderungen – durch explizite menschliche Freigaben.",
+      "es": "Los algoritmos destacan al estimar probabilidades, detectar patrones y optimizar funciones objetivo bien definidas. Sin embargo, las decisiones críticas de ingeniería y producto ocurren en escenarios ambiguos con datos incompletos, prioridades en conflicto y consecuencias irreversibles.\n\n1. Cálculo frente a Responsabilidad: Un modelo puede ordenar diez opciones arquitectónicas en segundos, pero el impacto financiero, legal, humano y de seguridad siempre recae en personas responsables.\n\n2. Definición del Problema y Contexto: La IA acelera respuestas, pero decidir qué problema merece realmente resolverse exige contexto de negocio, empatía con usuarios reales y criterio imposible de reducir a una sola métrica.\n\n3. Arquitectura Human-in-the-Loop: Los sistemas maduros delegan tareas repetibles y verificables en agentes, mientras protegen acciones irreversibles —despliegues, pagos, borrado de datos o cambios de seguridad— con puertas explícitas de aprobación humana."
     },
     "tags": {
       "fa": [
-        "اراده انسانی",
-        "سیستمهای شناختی",
-        "کنترل جمعی",
-        "انرژی روونی"
+        "قضاوت انسانی",
+        "عاملیت مهندسی",
+        "Human-in-the-Loop",
+        "مسئولیت‌پذیری",
+        "طراحی سیستم"
       ],
       "en": [
-        "human will",
-        "cognitive systems",
-        "collective control",
-        "psychic energy"
+        "Human Judgment",
+        "Engineering Agency",
+        "Human-in-the-Loop",
+        "Accountability",
+        "AI Governance"
       ],
       "de": [
-        "menschlicher Wille",
-        "kognitive Systeme",
-        "kollektive Kontrolle",
-        "psychische Energie"
+        "Urteilsvermögen",
+        "Engineering-Agency",
+        "Human-in-the-Loop",
+        "Verantwortlichkeit",
+        "KI-Governance"
       ],
       "es": [
-        "voluntad humana",
-        "sistemas cognitivos",
-        "control colectivo",
-        "energía psíquica"
+        "Juicio Humano",
+        "Agencia de Ingeniería",
+        "Human-in-the-Loop",
+        "Responsabilidad",
+        "Gobernanza IA"
       ]
     },
     "photos": {
@@ -483,7 +491,7 @@ window.MONOGRAPHS_DATA = [
   {
     "id": 4290,
     "date": "25.11.2026 20:38:14 UTC+03:30",
-    "word_count": 639,
+    "word_count": 262,
     "views": 185,
     "shares": 26,
     "category": {
@@ -493,49 +501,49 @@ window.MONOGRAPHS_DATA = [
       "es": "Hardware, Borde y Gráficos"
     },
     "title": {
-      "fa": "کالبدشکافی امنیت و تست نفوذ در لایه‌های فیزیکی و سخت‌افزاری (IR، RF، باس‌های UART/JTAG و Fault Injection)",
-      "en": "Physical & Hardware-Layer Security Analysis: IR, RF, Board Buses (UART/SPI/JTAG) & Fault Injection",
-      "de": "Sicherheitsanalyse auf Hardware- und Physikebene: IR, RF, Platinen-Busse (UART/SPI/JTAG) & Fault Injection",
-      "es": "Análisis de Seguridad en Capa Física y Hardware: IR, RF, Buses (UART/SPI/JTAG) e Inyección de Fallos"
+      "fa": "معماری دفاعی امنیت در لایه سخت‌افزار و سیستم‌های تعبیه‌شده (IR، RF، باس‌های UART/JTAG و Fault Injection)",
+      "en": "Defensive Embedded & Hardware-Layer Security Architecture: IR, RF, Board Buses (UART/SPI/JTAG) & Fault Resilience",
+      "de": "Defensive Embedded- und Hardware-Sicherheitsarchitektur: IR, RF, Board-Busse (UART/SPI/JTAG) & Fehlersicherheit",
+      "es": "Arquitectura Defensiva de Seguridad Embebida y Hardware: IR, RF, Buses (UART/SPI/JTAG) y Resiliencia ante Fallos"
     },
     "full_text": {
-      "fa": "حمله‌ها و تست نفوذ در لایه‌های بسیار پایین مثل اشعه مادون قرمز (IR)، دیودها یا ریموت‌های رادیویی/مادون قرمز روی یک اصل سوارند: وقتی یک سیستم به جای ارتباط شبکه‌ای یا رمزنگاری‌شده، به سیگنال خام فیزیکی (پالس نوری، موج رادیویی، ولتاژ یا فرکانس) اعتماد کند، کسی که به محیط فیزیکی دسترسی داشته باشد می‌تواند آن سیگنال را ضبط، تحلیل، تغییر یا بازپخش کند.\nدر ادامه، دقیقاً می‌بینیم چطور این کار در عمل انجام می‌شود (هم در سطح مادون قرمز/ریموت و هم در سطح سخت‌افزارهای پایین‌تر).\n\n۱. حمله و تست نفوذ روی مادون قرمز (IR) و ریموت‌ها\nسیستم‌های IR (مثل ریموت تلویزیون، کولر، پروژکتور، یا برخی سنسورها و قفل‌های ساده) معمولاً با پالس‌های نوری در طول موج حدود ۹۴۰ نانومتر و با پروتکل‌هایی مثل NEC، RC5 یا Sony کار می‌کنند. صفر و یک‌ها اینجا «طول و فاصله پالس‌های روشن/خاموش شدن LED مادون قرمز» هستند.\nروش‌های رایج حمله:\n* ضبط و بازپخش (Replay Attack): سیگنال ریموت با یک گیرنده IR (مثل TSOP38238) یا ماژول روی میکروکنترلر/Flipper Zero دریافت می‌شود، الگوی زمانی پالس‌ها ذخیره می‌شود و بعد دقیقاً همان الگو با یک LED مادون قرمز ارسال می‌شود. اگر سیستم رمزنگاری یا Rolling Code نداشته باشد، همان فرمان دوباره اجرا می‌شود.\n* بروت‌فورس (Brute-Force) روی کدهای ثابت: در دستگاه‌های قدیمی یا ساده‌ای که کد ثابت دارند، مهاجم یک جدول از کدهای شناخته‌شده یا تمام ترکیب‌های ممکن یک پروتکل را پشت سر هم می‌فرستد تا کد درست پیدا شود.\n* تداخل و اشباع / خطای سیگنال (Jamming / Glitching via IR): فرستادن نور مادون قرمز هم‌فرکانس یا نویز شدید می‌تواند ارتباط گیرنده را مختل کند یا در طراحی‌های ضعیف باعث خطای پارسینگ شود.\n* مهندسی معکوس پروتکل: پالس‌ها را با Logic Analyzer یا اسیلوسکوپ می‌بینند، عرض پالس‌ها را به بایت تبدیل می‌کنند و معنی هر بیت (مثلاً دکمه پاور، ولوم، یا کد دستگاه) را درمی‌آورند.\n> نکته درباره ریموت ماشین: ریموت ماشین معمولاً از RF (امواج رادیویی، مثلاً 433MHz یا 315MHz) استفاده می‌کند نه IR (مگر در برخی سیستم‌های قدیمی‌تر یا سنسورهای خاص). خودروهای مدرن از Rolling Code یا کلیدهای رمزنگاری‌شده استفاده می‌کنند که با هر بار زدن دکمه، کد معتبر عوض می‌شود؛ به همین دلیل بازپخش ساده کد قبلی در مدل‌های استاندارد جدید کار نمی‌کند، مگر اینکه آسیب‌پذیری‌های خاص (مثل RollJam یا ضعف در پیاده‌سازی کریپتو) وجود داشته باشد.\n>\n\n۲. چطور «هر چیز خیلی سطح پایین» را تست نفوذ می‌کنند؟\nوقتی از لایه فیزیکی/سخت‌افزاری حرف می‌زنیم، دیودها و LEDها فقط یک نمونه‌اند؛ پشت صحنه معمولاً این تکنیک‌ها قرار دارند:\n* اسنیف کردن و تحلیل سیگنال (Signal Capture & Decoding):\n* استفاده از Logic Analyzer، اسیلوسکوپ یا SDR (Software-Defined Radio) برای دیدن شکل موج، ولتاژ، فرکانس و زمان‌بندی.\n* شناسایی باس‌ها و پین‌های خام روی برد مثل UART، SPI، I2C یا JTAG که گاهی روی برد باز می‌مانند و مستقیم به حافظه یا کنسول دیباگ راه می‌دهند.\n* تزریق سیگنال و فازیگ سخت‌افزاری (Signal Injection / Hardware Fuzzing):\n* فرستادن پالس‌های مصنوعی، ولتاژهای مرزی یا فریم‌های ناقص به ورودی سنسور/گیرنده برای دیدن اینکه سیستم کرش می‌کند، حالت امن را دور می‌زند یا پاسخ غیرمنتظره می‌دهد.\n* Fault Injection (مثل Voltage Glitching یا EM/Laser Fault Injection):\n* ایجاد یک افت ولتاژ بسیار کوتاه و دقیق روی تغذیه تراشه یا پالس الکترومغناطیسی/نوری در لحظه اجرای یک دستور حساس (مثلاً بررسی رمز یا امضا)، طوری که CPU دستور پرش یا بررسی شرط را جا بیندازد.\n* استخراج فریم‌ور (Firmware Extraction):\n* خواندن مستقیم تراشه حافظه (Flash / EEPROM) با گیره/پروگرامر یا از طریق پین‌های دیباگ و تحلیل باینری آن برای پیدا کردن کلیدها، باگ‌های منطقی یا کدهای مخفی.\n\n۳. چطور بفهمیم یک سیستم در برابر این حملات آسیب‌پذیر است یا نه؟\n* اگر بدون هیچ تغییری، سیگنال ضبط‌شده همان کار را دوباره انجام دهد: سیستم فاقد احراز هویت قوی/کد متغیر است و در برابر Replay آسیب‌پذیر است.\n\n* اگر پروتکل مستند یا قابل رمزگشایی با الگوی زمانی ثابت باشد: امکان شبیه‌سازی و ارسال فرمان‌های ساختگی وجود دارد.",
-      "en": "Attacks and penetration testing at very low layers such as infrared (IR), diodes, or radio/infrared remotes are built on one principle: when a system relies on raw physical signals (light pulses, radio waves, voltage, or frequency) instead of networked or encrypted communication, anyone with access to the physical environment can record, analyze, modify, or replay that signal.\nIn the following, we will see exactly how this is done in practice (both at the infrared/remote level and at lower hardware levels).\n\n1. Attack and Penetration Testing on Infrared (IR) and Remotes\nIR systems (such as TV remotes, air conditioners, projectors, or certain simple sensors and locks) usually operate with light pulses at a wavelength of about 940 nm and protocols like NEC, RC5, or Sony. Zeros and ones here are the \"length and interval of the infrared LED's on/off pulses.\"\nCommon attack methods:\n* Replay Attack: The remote signal is received by an IR receiver (like TSOP38238) or a module on a microcontroller/Flipper Zero, the timing pattern of the pulses is stored, and then the exact same pattern is transmitted using an infrared LED. If the system lacks encryption or a Rolling Code, the same command is executed again.\n* Brute-Force on fixed codes: In older or simple devices with fixed codes, the attacker sends a table of known codes or all possible combinations of a protocol sequentially until the correct code is found.\n* Jamming / Glitching via IR: Sending infrared light of the same frequency or intense noise can disrupt the receiver's communication or, in weak designs, cause parsing errors.\n* Protocol Reverse Engineering: Pulses are observed with a Logic Analyzer or oscilloscope, pulse widths are converted to bytes, and the meaning of each bit (e.g., power button, volume, or device code) is extracted.\n> Note on car remotes: Car remotes usually use RF (radio waves, e.g., 433MHz or 315MHz) rather than IR (except in some older systems or specific sensors). Modern vehicles use Rolling Codes or encrypted keys where the valid code changes with every button press; therefore, a simple replay of the previous code does not work in new standard models unless specific vulnerabilities (like RollJam or weaknesses in crypto implementation) exist.\n>\n\n2. How is \"anything very low-level\" penetration tested?\nWhen we talk about the physical/hardware layer, diodes and LEDs are just one example; behind the scenes, these techniques are usually involved:\n* Signal Capture & Decoding:\n* Using a Logic Analyzer, oscilloscope, or SDR (Software-Defined Radio) to see the waveform, voltage, frequency, and timing.\n* Identifying raw buses and pins on the board such as UART, SPI, I2C, or JTAG, which are sometimes left open on the board and provide direct access to memory or the debug console.\n* Signal Injection / Hardware Fuzzing:\n* Sending artificial pulses, boundary voltages, or incomplete frames to the sensor/receiver input to see if the system crashes, bypasses safe mode, or gives an unexpected response.\n* Fault Injection (such as Voltage Glitching or EM/Laser Fault Injection):\n* Creating a very short and precise voltage drop on the chip's power supply or an electromagnetic/light pulse at the moment a sensitive instruction is executed (e.g., checking a password or signature), such that the CPU skips the jump instruction or the condition check.\n* Firmware Extraction:\n* Directly reading the memory chip (Flash / EEPROM) with a clip/programmer or through debug pins and analyzing its binary to find keys, logic bugs, or hidden codes.\n\n3. How do we know if a system is vulnerable to these attacks?\n* If the recorded signal performs the same action again without any change: The system lacks strong authentication/variable codes and is vulnerable to Replay.\n\n* If the protocol is documented or decodable with a fixed timing pattern: Simulation and sending fabricated commands are possible.",
-      "de": "Angriffe und Penetrationstests auf sehr niedrigen Ebenen wie Infrarot (IR), Dioden oder Funk-/Infrarot-Fernbedienungen basieren auf einem Prinzip: Wenn ein System auf rohen physikalischen Signalen (Lichtpulse, Funkwellen, Spannung oder Frequenz) anstatt auf vernetzter oder verschlüsselter Kommunikation vertraut, kann jeder, der Zugang zur physischen Umgebung hat, dieses Signal aufzeichnen, analysieren, verändern oder erneut abspielen.\nIm Folgenden sehen wir genau, wie dies in der Praxis geschieht (sowohl auf der Infrarot-/Fernbedienungsebene als auch auf niedrigeren Hardware-Ebenen).\n\n1. Angriff und Penetrationstest auf Infrarot (IR) und Fernbedienungen\nIR-Systeme (wie TV-Fernbedienungen, Klimaanlagen, Projektoren oder bestimmte einfache Sensoren und Schlösser) arbeiten normalerweise mit Lichtpulsen bei einer Wellenlänge von etwa 940 nm und Protokollen wie NEC, RC5 oder Sony. Nullen und Einsen sind hier die „Länge und der Abstand der Ein-/Ausschaltpulse der Infrarot-LED“.\nGängige Angriffsmethoden:\n* Replay-Angriff (Replay Attack): Das Signal der Fernbedienung wird mit einem IR-Empfänger (wie TSOP38238) oder einem Modul auf einem Mikrocontroller/Flipper Zero empfangen, das Zeitmuster der Pulse wird gespeichert und anschließend wird genau dasselbe Muster mit einer Infrarot-LED gesendet. Wenn das System keine Verschlüsselung oder keinen Rolling Code besitzt, wird derselbe Befehl erneut ausgeführt.\n* Brute-Force auf feste Codes: Bei älteren oder einfachen Geräten mit festem Code sendet der Angreifer eine Tabelle bekannter Codes oder alle möglichen Kombinationen eines Protokolls nacheinander, bis der richtige Code gefunden wird.\n* Jamming / Glitching via IR: Das Senden von Infrarotlicht derselben Frequenz oder starkem Rauschen kann die Kommunikation des Empfängers stören oder bei schwachen Designs zu Parsing-Fehlern führen.\n* Protokoll-Reverse-Engineering: Pulse werden mit einem Logic Analyzer oder Oszilloskop beobachtet, Pulsbreiten werden in Bytes umgewandelt und die Bedeutung jedes Bits (z. B. Power-Taste, Lautstärke oder Gerätecode) wird ermittelt.\n> Hinweis zu Auto-Fernbedienungen: Auto-Fernbedienungen verwenden normalerweise RF (Funkwellen, z. B. 433 MHz oder 315 MHz) anstelle von IR (außer bei einigen älteren Systemen oder speziellen Sensoren). Moderne Fahrzeuge verwenden Rolling Codes oder verschlüsselte Schlüssel, bei denen sich der gültige Code bei jedem Tastendruck ändert; daher funktioniert ein einfaches Replay des vorherigen Codes bei neuen Standardmodellen nicht, es sei denn, es liegen spezifische Schwachstellen (wie RollJam oder Schwächen in der Krypto-Implementierung) vor.\n>\n\n2. Wie wird „alles sehr Niedrigschwellige“ penetrationsgetestet?\nWenn wir von der physischen/Hardware-Ebene sprechen, sind Dioden und LEDs nur ein Beispiel; hinter den Kulissen kommen meist diese Techniken zum Einsatz:\n* Signal-Sniffing und -Analyse (Signal Capture & Decoding):\n* Verwendung eines Logic Analyzers, Oszilloskops oder SDR (Software-Defined Radio), um Wellenform, Spannung, Frequenz und Timing zu sehen.\n* Identifizierung von rohen Bussen und Pins auf der Platine wie UART, SPI, I2C oder JTAG, die manchmal auf der Platine offen bleiben und direkten Zugriff auf den Speicher oder die Debug-Konsole ermöglichen.\n* Signalinjektion und Hardware-Fuzzing (Signal Injection / Hardware Fuzzing):\n* Senden von künstlichen Pulsen, Grenzspannungen oder unvollständigen Frames an den Sensor-/Empfängereingang, um zu sehen, ob das System abstürzt, den Sicherheitsmodus umgeht oder eine unerwartete Antwort gibt.\n* Fault Injection (wie Voltage Glitching oder EM/Laser Fault Injection):\n* Erzeugung eines sehr kurzen und präzisen Spannungsabfalls an der Chip-Versorgung oder eines elektromagnetischen/Lichtpulses im Moment der Ausführung eines sensiblen Befehls (z. B. Passwort- oder Signaturprüfung), sodass die CPU den Sprungbefehl oder die Bedingungsprüfung überspringt.\n* Firmware-Extraktion (Firmware Extraction):\n* Direktes Auslesen des Speicherchips (Flash / EEPROM) mit einer Klemme/Programmiergerät oder über Debug-Pins und Analyse der Binärdatei, um Schlüssel, Logikfehler oder versteckte Codes zu finden.\n\n3. Wie stellen wir fest, ob ein System gegen diese Angriffe anfällig ist?\n* Wenn das aufgezeichnete Signal ohne Änderungen dieselbe Aktion erneut ausführt: Dem System fehlt eine starke Authentifizierung/variable Codes und es ist anfällig für Replay.\n\n* Wenn das Protokoll dokumentiert oder mit einem festen Zeitmuster entschlüsselbar ist: Simulation und das Senden von gefälschten Befehlen sind möglich.",
-      "es": "Los ataques y las pruebas de penetración en capas muy bajas, como el infrarrojo (IR), los diodos o los controles remotos de radio/infrarrojo, se basan en un principio: cuando un sistema confía en una señal física bruta (pulso de luz, onda de radio, voltaje o frecuencia) en lugar de una comunicación en red o cifrada, cualquier persona con acceso al entorno físico puede grabar, analizar, modificar o retransmitir esa señal.\nA continuación, veremos exactamente cómo se hace esto en la práctica (tanto a nivel de infrarrojos/control remoto como a niveles de hardware más bajos).\n\n1. Ataque y pruebas de penetración en infrarrojos (IR) y controles remotos\nLos sistemas IR (como controles remotos de TV, aire acondicionado, proyectores o ciertos sensores y cerraduras simples) suelen funcionar con pulsos de luz en una longitud de onda de unos 940 nm y con protocolos como NEC, RC5 o Sony. Los ceros y unos aquí son la \"longitud y distancia de los pulsos de encendido/apagado del LED infrarrojo\".\nMétodos de ataque comunes:\n* Ataque de retransmisión (Replay Attack): La señal del control remoto se recibe con un receptor IR (como el TSOP38238) o un módulo en un microcontrolador/Flipper Zero, se almacena el patrón temporal de los pulsos y luego se envía exactamente el mismo patrón con un LED infrarrojo. Si el sistema no tiene cifrado o Rolling Code, el mismo comando se ejecuta de nuevo.\n* Fuerza bruta (Brute-Force) en códigos fijos: En dispositivos antiguos o simples que tienen un código fijo, el atacante envía una tabla de códigos conocidos o todas las combinaciones posibles de un protocolo una tras otra hasta encontrar el código correcto.\n* Interferencia y saturación / error de señal (Jamming / Glitching vía IR): El envío de luz infrarroja de la misma frecuencia o ruido intenso puede interrumpir la comunicación del receptor o, en diseños deficientes, causar errores de procesamiento (parsing).\n* Ingeniería inversa del protocolo: Se observan los pulsos con un analizador lógico (Logic Analyzer) u osciloscopio, se convierte el ancho de los pulsos a bytes y se extrae el significado de cada bit (por ejemplo, botón de encendido, volumen o código del dispositivo).\n> Nota sobre controles remotos de automóviles: Los controles remotos de automóviles suelen utilizar RF (ondas de radio, por ejemplo, 433MHz o 315MHz) en lugar de IR (excepto en algunos sistemas más antiguos o sensores específicos). Los vehículos modernos utilizan Rolling Code o llaves cifradas donde el código válido cambia con cada pulsación del botón; por lo tanto, la simple retransmisión del código anterior no funciona en los modelos estándar nuevos, a menos que existan vulnerabilidades específicas (como RollJam o debilidades en la implementación criptográfica).\n>\n\n2. ¿Cómo se realizan las pruebas de penetración en \"cualquier cosa de nivel muy bajo\"?\nCuando hablamos de la capa física/hardware, los diodos y los LED son solo un ejemplo; entre bastidores suelen encontrarse estas técnicas:\n* Captura y análisis de señales (Signal Capture & Decoding):\n* Uso de analizador lógico, osciloscopio o SDR (Software-Defined Radio) para ver la forma de onda, el voltaje, la frecuencia y la temporización.\n* Identificación de buses y pines brutos en la placa como UART, SPI, I2C o JTAG, que a veces se dejan abiertos en la placa y dan acceso directo a la memoria o a la consola de depuración.\n* Inyección de señales y fuzzing de hardware (Signal Injection / Hardware Fuzzing):\n* Envío de pulsos artificiales, voltajes límite o tramas incompletas a la entrada del sensor/receptor para ver si el sistema se bloquea, elude el modo seguro o da una respuesta inesperada.\n* Inyección de fallos (Fault Injection, como Voltage Glitching o EM/Laser Fault Injection):\n* Creación de una caída de voltaje muy corta y precisa en la alimentación del chip o un pulso electromagnético/lumínico en el momento de la ejecución de una instrucción sensible (por ejemplo, verificación de contraseña o firma), de modo que la CPU omita la instrucción de salto o la verificación de la condición.\n* Extracción de firmware (Firmware Extraction):\n* Lectura directa del chip de memoria (Flash / EEPROM) con una pinza/programador o a través de los pines de depuración y análisis de su binario para encontrar llaves, errores lógicos o códigos ocultos.\n\n3. ¿Cómo saber si un sistema es vulnerable a estos ataques o no?\n* Si sin ningún cambio, la señal grabada vuelve a realizar la misma acción: El sistema carece de autenticación sólida/código variable y es vulnerable a Replay.\n\n* Si el protocolo está documentado o es descifrable con un patrón de tiempo fijo: Existe la posibilidad de simular y enviar comandos falsificados."
+      "fa": "در طراحی محصولات IoT و سخت‌افزارهای تعبیه‌شده، اعتماد به سیگنال‌های خام فیزیکی (پالس مادون‌قرمز، موج رادیویی یا ولتاژ) بدون احراز هویت رمزنگاری‌شده یکی از متداول‌ترین آسیب‌پذیری‌های معماری است. این یادداشت مدل‌های تهدید فیزیکی را صرفاً از زاویه دفاعی، طراحی امن و مقاوم‌سازی محصول بررسی می‌کند.\n\n۱. لایه سیگنال‌های بی‌سیم و نوری (IR و RF):\n• پروتکل‌های ساده‌ای مانند NEC، RC5 و فرستنده‌های 433/315 MHz که صرفاً یک کد ثابت ارسال می‌کنند در برابر ضبط و بازپخش (Replay) آسیب‌پذیر هستند.\n• کنترل دفاعی: استفاده از کدهای غلتان رمزنگاری‌شده (Cryptographic Rolling Codes)، nonce یک‌بارمصرف، محدودسازی بازه زمانی اعتبار و کلیدهای منحصربه‌فرد به ازای هر دستگاه.\n\n۲. رابط‌های عیب‌یابی برد (UART، SPI، I2C و JTAG/SWD):\n• باقی‌گذاشتن پین‌های دیباگ فعال در نسخه تولیدی، امکان خواندن بدون مجوز حافظه فلش و استخراج کلیدهای سخت‌افزاری یا فیرم‌ور را فراهم می‌کند.\n• کنترل دفاعی: غیرفعال‌سازی فیوزهای JTAG/SWD پیش از عرضه، رمزنگاری فیرم‌ور در زمان سکون، ذخیره کلیدها در عنصر امن (Secure Element / TPM) و حذف لاگ‌های حساس از UART.\n\n۳. تاب‌آوری در برابر تزریق خطا (Fault Injection & Voltage Glitching):\n• نوسانات عمدی ولتاژ یا پالس الکترومغناطیسی می‌توانند اجرای یک دستور شرطی حساس (مثل بررسی امضا) را دچار خطا کنند.\n• کنترل دفاعی: پایشگر ولتاژ و کلاک (Brown-Out / Glitch Detectors)، بررسی مضاعف شروط امنیتی در نرم‌افزار، Secure Boot زنجیره‌ای با امضای دیجیتال و محافظت فیزیکی (Tamper Detection).\n\nجمع‌بندی معماری: هر سیستم تعبیه‌شده که برای احراز هویت به ایستا بودن یک سیگنال یا اعتماد به عدم دسترسی فیزیکی متکی باشد، ناکافی طراحی شده است؛ امنیت واقعی نیازمند دفاع در عمق در سطح سیلیکون، فیرم‌ور و پروتکل است.",
+      "en": "In IoT and embedded product engineering, trusting raw physical signals (infrared pulses, radio waves, or power rails) without cryptographic authentication is a recurring architectural flaw. This monograph frames physical-layer threat modeling strictly from a defensive engineering and hardening perspective.\n\n1. Optical & Radio Interfaces (IR / RF):\n• Legacy links such as NEC, RC5, and fixed-code 433/315 MHz transmitters broadcast static frames that fail basic replay-resistance requirements.\n• Defensive Controls: Cryptographic rolling codes, single-use nonces, tight timestamp/counter windows, and unique per-device symmetric or asymmetric keys provisioned during manufacturing.\n\n2. Board Debug Buses & Storage (UART, SPI, I2C, JTAG/SWD):\n• Leaving production debug ports unlocked exposes raw firmware binaries, hardcoded secrets, and boot flows to unauthorized extraction.\n• Defensive Controls: Blowing JTAG/SWD disable fuses before release, encrypting flash contents at rest, isolating private keys inside Secure Elements or TPMs, and stripping privileged shells from production UART headers.\n\n3. Fault-Injection Resilience (Voltage & EM Glitching):\n• Carefully timed voltage dips or electromagnetic transients can perturb instruction execution during sensitive verification checks such as signature validation.\n• Defensive Controls: Hardware brown-out and clock-glitch detectors, redundant security-branch checks, constant-time comparisons, chained cryptographic Secure Boot, and tamper-evident enclosures where physical risk is high.\n\nArchitectural Takeaway: Any embedded system relying on static pulses or obscurity of physical access fails modern assurance standards. Durable security requires defense in depth across silicon, firmware, and protocol layers.",
+      "de": "In der Entwicklung von IoT- und Embedded-Produkten ist das Vertrauen auf rohe physikalische Signale (Infrarot, Funk oder Versorgungsspannung) ohne kryptografische Authentifizierung eine häufige Architekturschwäche. Diese Analyse betrachtet Bedrohungsmodelle der physikalischen Schicht konsequent aus Sicht der defensiven Systemhärtung.\n\n1. Optische und Funk-Schnittstellen (IR / RF):\n• Klassische Protokolle wie NEC, RC5 und Festcode-Sender auf 433/315 MHz senden statische Signale ohne Schutz gegen Wiederholungsangriffe (Replay).\n• Defensive Maßnahmen: Kryptografische Rolling Codes, Einmal-Nonces, enge Zähler- oder Zeitfenster sowie eindeutige gerätespezifische Schlüssel aus der Fertigung.\n\n2. Debug-Schnittstellen und Speicherbusse (UART, SPI, I2C, JTAG/SWD):\n• Offene Debug-Ports in Seriengeräten gefährden die Vertraulichkeit von Firmware-Binaries, Schlüsseln und Boot-Prozessen.\n• Defensive Maßnahmen: Deaktivierung von JTAG/SWD per Hardware-Fuse vor Auslieferung, Flash-Verschlüsselung, Schlüsselkapselung in Secure Elements oder TPMs und Entfernen privilegierter UART-Konsolen.\n\n3. Widerstandsfähigkeit gegen Fault Injection (Voltage- / EM-Glitching):\n• Gezielte Spannungs- oder EM-Störungen können empfindliche Prüfpfade wie Signaturvalidierungen beeinträchtigen.\n• Defensive Maßnahmen: Hardware-Detektoren für Spannungs- und Taktschwankungen, redundante Sicherheitsprüfungen, kryptografisch verkettetes Secure Boot sowie Manipulationsschutz im Gehäuse.\n\nArchitektur-Fazit: Verlässliche Embedded-Sicherheit entsteht nicht durch Verheimlichung, sondern durch Defense in Depth über Silizium, Firmware und Kommunikationsprotokoll.",
+      "es": "En el diseño de productos IoT y sistemas embebidos, confiar en señales físicas sin autenticar (pulsos infrarrojos, ondas de radio o líneas de energía) es un fallo arquitectónico frecuente. Este documento aborda el modelado de amenazas físicas estrictamente desde una perspectiva defensiva y de endurecimiento de producto.\n\n1. Interfaces Ópticas y de Radio (IR / RF):\n• Enlaces heredados como NEC, RC5 y transmisores fijos de 433/315 MHz emiten tramas estáticas vulnerables a repetición (replay).\n• Controles defensivos: códigos rotativos criptográficos (rolling codes), nonces de un solo uso, ventanas estrictas de contador o tiempo y claves únicas aprovisionadas por dispositivo.\n\n2. Buses de Depuración y Memoria (UART, SPI, I2C, JTAG/SWD):\n• Dejar puertos de depuración habilitados en producción expone firmware, credenciales y rutas de arranque a extracción no autorizada.\n• Controles defensivos: fusibles de bloqueo JTAG/SWD previos al envío, cifrado de memoria flash, aislamiento de claves en Secure Elements o TPM y eliminación de consolas privilegiadas en UART.\n\n3. Resiliencia ante Inyección de Fallos (Voltage / EM Glitching):\n• Caídas controladas de voltaje o pulsos electromagnéticos pueden alterar instrucciones durante verificaciones críticas como la validación de firmas.\n• Controles defensivos: detectores hardware de brown-out y glitch de reloj, comprobaciones redundantes, Secure Boot encadenado con firma digital y carcasas con detección de manipulación.\n\nConclusión arquitectónica: ningún dispositivo embebido debe depender de la oscuridad física; la seguridad real exige defensa en profundidad entre silicio, firmware y protocolo."
     },
     "tags": {
       "fa": [
-        "امنیت_سخت_افزار",
-        "تست_نفوذ",
-        "IR_RF",
-        "UART_JTAG",
-        "Fault_Injection",
+        "امنیت سخت‌افزار",
+        "معماری دفاعی",
+        "سیستم‌های تعبیه‌شده",
+        "UART و JTAG",
+        "Secure Boot",
         "Firmware"
       ],
       "en": [
         "Hardware Security",
-        "Pentesting",
-        "IR & RF",
+        "Defensive Architecture",
+        "Embedded Systems",
         "UART & JTAG",
-        "Fault Injection",
-        "Firmware Analysis"
+        "Secure Boot",
+        "Firmware Integrity"
       ],
       "de": [
         "Hardware-Sicherheit",
-        "Pentesting",
-        "IR & RF",
+        "Defensive Architektur",
+        "Embedded-Systeme",
         "UART & JTAG",
-        "Fault Injection",
-        "Firmware-Analyse"
+        "Secure Boot",
+        "Firmware-Integrität"
       ],
       "es": [
         "Seguridad Hardware",
-        "Pentesting",
-        "IR y RF",
+        "Arquitectura Defensiva",
+        "Sistemas Embebidos",
         "UART y JTAG",
-        "Inyección de Fallos",
-        "Análisis Firmware"
+        "Secure Boot",
+        "Integridad Firmware"
       ]
     },
     "photos": {
@@ -727,7 +735,7 @@ window.MONOGRAPHS_DATA = [
   {
     "id": 4145,
     "date": "11.11.2026 21:40:27 UTC+03:30",
-    "word_count": 673,
+    "word_count": 434,
     "views": 640,
     "shares": 28,
     "category": {
@@ -737,41 +745,45 @@ window.MONOGRAPHS_DATA = [
       "es": "Hardware, IA en el Borde y Gráficos"
     },
     "title": {
-      "fa": "راهنمای جامع انتخاب سخت‌افزار برای اجرای محلی مدل‌های هوش مصنوعی با بودجه یک میلیارد تومانی",
-      "en": "Local AI Hardware Architectural Trade-Off Analysis: Allocating a 1 Billion Toman Budget for High-Parameter LLM Workloads",
-      "de": "Hardware-Architektur-Analyse für lokale KI-Systeme: Leistungsvergleich von Windows-Laptops, MacBooks und Workstations im Budgetrahmen von einer Milliarde Toman",
-      "es": "Evaluación arquitectónica de hardware local por mil millones de Tomanes para inferencia masiva de IA y modelos de lenguaje de gran escala (LLM)"
+      "fa": "تحلیل مصالحه سخت‌افزار هوش مصنوعی محلی (رده بودجه ~$3,450 USD / نرخ مرجع آذر ۱۴۰۵) برای مدل‌های 14B تا 72B",
+      "en": "Local AI Hardware Architectural Trade-Off Analysis (~$3,450 USD Workstation Tier) for 14B–72B LLM Workloads",
+      "de": "Hardware-Trade-off-Analyse für lokale KI (~3.450 USD Workstation-Klasse) für 14B–72B-Modelle",
+      "es": "Análisis de Compromisos de Hardware para IA Local (Gama ~$3.450 USD) para Modelos 14B–72B"
     },
     "full_text": {
-      "fa": "برای بودجه ۱ میلیارد تومانی و هدف اجرای مدل‌های سنگین هوش مصنوعی (۳۲ تا ۷۰ میلیارد پارامتر) بدون محدودیت حافظه، انتخاب بین یک لپ‌تاپ ویندوزی با گرافیک RTX 5080، مک‌بوک پرو با حافظه یکپارچه یا بستن یک کیس دسکتاپ تخصصی، سه خروجی کاملاً متفاوت به شما می‌دهد. در دنیای هوش مصنوعی محلی، مهم‌ترین فاکتور حجم حافظه گرافیکی (VRAM) و پهنای باند حافظه است.\n\n۱. بهترین لپ‌تاپ ویندوزی (حداکثر توان گیمینگ، ویندوز و CUDA)\nدر سقف ۱ میلیارد تومان، به جای کارت RTX 5070 Ti (با ۱۲ گیگابایت حافظه)، باید سراغ لپ‌تاپ‌های مجهز به RTX 5080 (با ۱۶ گیگابایت حافظه GDDR7) و ۶۴ گیگابایت رم بروید:\nگزینه اول: MSI Vector 16 HX AI (Core Ultra 9 275HX / RTX 5080 16GB / 64GB DDR5 / 2TB SSD) با قیمت حدود ۹۸۵ میلیون تومان.\nگزینه دوم: ASUS ROG Strix G18 2025 (Core Ultra 9 275HX / RTX 5080 16GB / 32GB-64GB DDR5) در بازه ۱ تا ۱.۱ میلیارد تومان.\nتوانایی در هوش مصنوعی: با ۱۶ گیگابایت VRAM، مدل‌های 14B و 22B (مثل Qwen 2.5 Coder 14B و Mistral Small) کاملاً روی حافظه گرافیک با سرعت فوق‌العاده بالا اجرا می‌شوند. مدل‌های 32B با کوانت 3.5-bit داخل VRAM جا می‌شوند و در کوانت 4-bit نیز با ترکیب ۶۴ گیگابایت رم سیستم، بدون کرش کردن جواب می‌دهند.\n\n(نکته: لپ‌تاپ‌های دارای گرافیک RTX 5090 با ۲۴ گیگابایت VRAM مثل MSI Vector 17 HX یا Lenovo Legion Pro 7 از حدود ۱.۲ تا ۱.۵ میلیارد تومان شروع می‌شوند).\n\n۲. بهترین لپ‌تاپ مخصوص اجرای مدل‌های غول‌پیکر LLM (بدون گیمینگ ویندوزی)\nاگر اولویت اصلی لود کردن مدل‌های بسیار بزرگ (32B و 70B) روی لپ‌تاپ است و به اکوسیستم بازی‌های ویندوز یا یونیتی وابسته نیستید:\nمدل: MacBook Pro 16 (تراشه M4 Max یا M5 Max با ۳۶ یا ۴۸ گیگابایت Unified Memory) در بازه ۹۸۰ میلیون تا ۱.۲ میلیارد تومان.\n\nتوانایی در هوش مصنوعی: به دلیل یکپارچه بودن حافظه در معماری اپل، تا ۷۵٪ کل رم مستقیماً در اختیار GPU قرار می‌گیرد. یعنی برخلاف لپ‌تاپ ویندوزی که سقف ۱۶ گیگابایت VRAM دارد، اینجا می‌توانید مدل‌های سنگین 32B (با دقت بالا Q6/Q8) و حتی 70B (در کوانت Q4) را کاملاً داخل حافظه پرسرعت لود کنید. نقطه‌ضعف آن سرعت تولید تصویر پایین‌تر نسبت به کارت‌های انویدیا (در ComfyUI) و عدم اجرای بازی‌های سنگین ویندوز است.\n\n۳. غول بی‌رقیب در بودجه ۱ میلیارد: کیس دسکتاپ ورک‌استیشن (۴۸ گیگابایت VRAM!)\nاگر قابلیت حمل لپ‌تاپ برایتان اجباری نیست، خرید کیس دسکتاپ با ۱ میلیارد تومان قدرتی به شما می‌دهد که حتی لپ‌تاپ‌های ۲.۵ میلیاردی هم به گرد پایش نمی‌رسند:\nمشخصات پیشنهادی:\nکارت گرافیک: دو عدد کارت RTX 3090 24GB (استوک تمیز با قیمت هر عدد حدود ۳۲۰ تا ۳۴۰ میلیون تومان؛ مجموعاً ۴۸ گیگابایت VRAM با هزینه حدود ۶۶۰ میلیون تومان) یا یک عدد RTX 5080 16GB دسکتاپ (حدود ۶۱۵ میلیون تومان).\nپردازنده و مادربرد: AMD Ryzen 9 9950X به همراه مادربرد سری X870 (با قابلیت پشتیبانی از دو اسلات گرافیک PCIe) — حدود ۱۵۰ میلیون تومان.\nرم و حافظه: ۹۶ یا ۱۲۸ گیگابایت DDR5 + حافظه 2TB SSD Gen5 + پاور ۱۶۰۰ وات ATX 3.1 — حدود ۱۸۰ میلیون تومان.\nتوانایی در هوش مصنوعی: با داشتن ۴۸ گیگابایت VRAM مجزا (در حالت دو کارت 3090)، شما عملاً یک سرور محلی دارید. می‌توانید قوی‌ترین مدل‌های کدنویسی و استدلالی متن‌باز دنیا مثل Llama 3.3 70B، Qwen 2.5 72B و DeepSeek-R1-Distill-70B را به صورت ۱۰۰٪ روی حافظه گرافیک (بدون نیاز به رم سیستم) با سرعت بالا و پنجره زمینه (Context Window) طولانی اجرا کنید، و همزمان سنگین‌ترین محیط‌های Docker، شبیه‌سازها و موتورهای بازی‌سازی را بدون کوچک‌ترین افت سرعتی باز نگه دارید.\n\nکدام را انتخاب کنید؟\nاگر حمل‌ونقل، بازی‌سازی، اجرای همه بازی‌ها و هوش مصنوعی سریع را یکجا می‌خواهید: لپ‌تاپ MSI Vector 16 HX AI (RTX 5080 16GB / 64GB RAM) بهترین خرید تا ۱ میلیارد تومان است. (و اگر می‌توانید بودجه را تا ۱.۲ میلیارد بالا ببرید، نسخه RTX 5090 24GB همین مدل ارزش خرید فوق‌العاده‌ای دارد).\n\nاگر سنگین‌ترین مدل‌های هوش مصنوعی (70B) و اتوماسیون بی‌مرز را در اولویت دارید و سیستم ثابت در محل کار/منزل می‌ماند: کیس دسکتاپ با دو کارت ۲۴ گیگابایتی با اختلاف، قوی‌ترین انتخاب ممکن است.",
-      "en": "For a 1-billion-Toman budget and the objective of executing heavy AI models (ranging from 32 billion to 70 billion parameters) without memory bottlenecks, choosing between a Windows laptop featuring an RTX 5080 GPU, a MacBook Pro with unified memory, or building a specialized desktop workstation yields three completely distinct operational outcomes. In the realm of local artificial intelligence, the most critical factors are Video RAM (VRAM) capacity and memory bandwidth.\n\n1. The Best Windows Laptop (Maximum Gaming Performance, Windows, and CUDA)\nAt a ceiling of 1 billion Tomans, instead of an RTX 5070 Ti card (with 12GB of memory), you should pivot toward laptops equipped with the RTX 5080 (featuring 16GB of GDDR7 memory) and 64GB of RAM:\nFirst Option:\nMSI Vector 16 HX AI (Core Ultra 9 275HX / RTX 5080 16GB / 64GB DDR5 / 2TB SSD)\nPriced at approximately 985 million Tomans.\nSecond Option:\nASUS ROG Strix G18 2025 (Core Ultra 9 275HX / RTX 5080 16GB / 32GB-64GB DDR5)\nWithin the 1 to 1.1 billion Toman range.\nAI Capability:\nWith 16GB of VRAM, 14B and 22B models (such as Qwen 2.5 Coder 14B and Mistral Small) execute entirely within the graphics memory at ultra-high speeds. Models sized at 32B fit within the VRAM using 3.5-bit quantization, and under 4-bit quantization, they respond without crashing when utilizing the system's 64GB RAM pool.\n(Note: Laptops featuring the RTX 5090 GPU with 24GB of VRAM, such as the MSI Vector 17 HX or Lenovo Legion Pro 7, start from approximately 1.2 to 1.5 billion Tomans).\n\n2. The Best Laptop for Running Gigantic LLM Models (Excluding Windows Gaming)\nIf your primary priority is loading massive models (32B and 70B) onto a laptop and you are not dependent on the Windows gaming ecosystem or Unity:\nModel:\nMacBook Pro 16 (M4 Max or M5 Max chip with 36GB or 48GB of Unified Memory)\nPriced within the 980 million to 1.2 billion Toman range.\nAI Capability:\nDue to the unified memory architecture in Apple's design, up to 75% of the total RAM is directly accessible by the GPU. This means that unlike a Windows laptop which is capped at 16GB of VRAM, here you can load heavy 32B models (at high Q6/Q8 precision) and even 70B models (at Q4 quantization) entirely into high-speed memory. Its disadvantages are lower image generation speeds compared to NVIDIA cards (within ComfyUI) and the inability to run heavy Windows games.\n\n3. The Unrivaled Giant within the 1-Billion Budget: The Workstation Desktop Rig (48GB of VRAM!)\nIf laptop portability is not a mandatory requirement for you, purchasing a desktop chassis with a 1-billion-Toman budget grants you performance that even 2.5-billion-Toman laptops cannot come close to matching:\nProposed Specifications:\nGraphics Cards:\nTwo RTX 3090 24GB cards (clean stock units priced at roughly 320 to 340 million Tomans each; totaling 48GB of VRAM at an estimated cost of 660 million Tomans)\nor a single desktop RTX 5080 16GB card (approximately 615 million Tomans).\nProcessor and Motherboard:\nAMD Ryzen 9 9950X paired with an X870 series motherboard (featuring support for dual PCIe graphics slots) — approximately 150 million Tomans.\nRAM and Storage:\n96 or 128GB of DDR5 + 2TB Gen5 NVMe SSD + 1600W ATX 3.1 power supply — approximately 180 million Tomans.\nAI Capability:\nBy possessing 48GB of dedicated VRAM (in the dual 3090 configuration), you effectively own a local server. You can execute the world's most powerful open-source coding and reasoning models such as Llama 3.3 70B, Qwen 2.5 72B, and DeepSeek-R1-Distill-70B 100% within the graphics memory (without needing system RAM) at high speeds with a long context window, while simultaneously keeping the heaviest Docker environments, simulators, and game engines running without the slightest drop in performance.\n\nWhich one should you choose?\nIf you desire portability, game development, running all games, and rapid AI performance combined: The MSI Vector 16 HX AI laptop (RTX 5080 16GB / 64GB RAM) is the best purchase up to 1 billion Tomans. (And if you can stretch your budget to 1.2 billion, the RTX 5090 24GB version of this exact model offers exceptional purchasing value).\nIf you prioritize the heaviest AI models (70B) alongside boundless automation and your system remains stationary at your office or home:\nA desktop rig featuring dual 24GB graphics cards is, by a wide margin, the most powerful choice available.",
-      "de": "Für ein Budget von einer Milliarde Toman und das Ziel, schwere KI-Modelle (mit 32 bis 70 Milliarden Parametern) ohne Speicherbeschränkungen auszuführen, liefert die Wahl zwischen einem Windows-Laptop mit einer RTX 5080, einem MacBook Pro mit Unified Memory oder dem Zusammenbau eines spezialisierten Desktop-PCs drei völlig unterschiedliche Ergebnisse. In der Welt der lokalen künstlichen Intelligenz sind der wichtigste Faktor das Volumen des Grafikspeichers (VRAM) sowie die Speicherbandbreite.\n\n1. Der beste Windows-Laptop (Maximale Gaming-Leistung, Windows und CUDA)\nIm Rahmen des Budgets von einer Milliarde Toman sollten Sie statt einer RTX 5070 Ti (mit 12 GB Speicher) zu Laptops greifen, die mit einer RTX 5080 (mit 16 GB GDDR7-Speicher) und 64 GB RAM ausgestattet sind:\nErste Option:\nMSI Vector 16 HX AI (Core Ultra 9 275HX / RTX 5080 16GB / 64GB DDR5 / 2TB SSD)\nZu einem Preis von ca. 985 Millionen Toman.\nZweite Option:\nASUS ROG Strix G18 2025 (Core Ultra 9 275HX / RTX 5080 16GB / 32GB-64GB DDR5)\nIm Preisbereich von 1 bis 1,1 Milliarden Toman.\nKI-Leistungsfähigkeit:\nMit 16 GB VRAM laufen Modelle der Größen 14B und 22B (wie Qwen 2.5 Coder 14B und Mistral Small) vollständig und mit extrem hoher Geschwindigkeit im Grafikspeicher. Modelle mit 32B passen bei einer 3.5-Bit-Quantisierung in den VRAM und antworten bei einer 4-Bit-Quantisierung in Kombination mit 64 GB System-RAM ohne Abstürze.\n(Hinweis: Laptops mit RTX 5090 GPUs und 24 GB VRAM wie das MSI Vector 17 HX oder das Lenovo Legion Pro 7 beginnen bei etwa 1,2 bis 1,5 Milliarden Toman.)\n\n2. Der beste Laptop für die Ausführung gigantischer LLM-Modelle (ohne Windows-Gaming)\nWenn die Hauptpriorität darin besteht, sehr große Modelle (32B und 70B) auf einem Laptop zu laden, und Sie nicht an das Windows-Gaming-Ökosystem oder Unity gebunden sind:\nModell:\nMacBook Pro 16 (M4 Max oder M5 Max Chip mit 36 oder 48 GB Unified Memory)\nIm Preisbereich von 980 Millionen bis 1,2 Milliarden Toman.\nKI-Leistungsfähigkeit:\nAufgrund des einheitlichen Speichers (Unified Memory) in der Apple-Architektur stehen bis zu 75 % des gesamten Arbeitsspeichers direkt der GPU zur Verfügung. Das bedeutet, dass Sie hier im Gegensatz zu einem Windows-Laptop mit einem VRAM-Limit von 16 GB schwere 32B-Modelle (mit hoher Genauigkeit wie Q6/Q8) und sogar 70B-Modelle (mit Q4-Quantisierung) vollständig in den Hochgeschwindigkeitsspeicher laden können. Der Nachteil liegt in einer im Vergleich zu Nvidia-Grafikkarten (in ComfyUI) geringeren Bildgenerierungsgeschwindigkeit und der Unfähigkeit, anspruchsvolle Windows-Spiele auszuführen.\n\n3. Der unschlagbare Gigant im 1-Milliarden-Budget: Workstation-Desktop-PC (48 GB VRAM!)\nWenn die Portabilität eines Laptops für Sie nicht zwingend erforderlich ist, bietet Ihnen der Kauf eines Desktop-PCs für eine Milliarde Toman eine Leistung, gegen die selbst Laptops im Wert von 2,5 Milliarden Toman verblassen:\nEmpfohlene Spezifikationen:\nGrafikkarte:\nZwei RTX 3090 24GB Karten (geprüfte Gebrauchtware für jeweils ca. 320 bis 340 Millionen Toman; insgesamt 48 GB VRAM zu Kosten von ca. 660 Millionen Toman)\noder eine einzelne Desktop-RTX-5080-16GB (ca. 615 Millionen Toman).\nProzessor und Mainboard:\nAMD Ryzen 9 9950X zusammen mit einem Mainboard der X870-Serie (mit Unterstützung für zwei PCIe-Grafikkarten-Slots) — ca. 150 Millionen Toman.\nRAM und Speicher:\n96 oder 128 GB DDR5 + 2 TB Gen5 SSD + 1600W ATX 3.1 Netzteil — ca. 180 Millionen Toman.\nKI-Leistungsfähigkeit:\nMit 48 GB dediziertem VRAM (im Zwei-Karten-Setup mit der RTX 3090) verfügen Sie praktisch über einen lokalen Server. Sie können die weltweit leistungsstärksten Open-Source-Code- und Reasoning-Modelle wie Llama 3.3 70B, Qwen 2.5 72B und DeepSeek-R1-Distill-70B zu 100 % im Grafikspeicher (ohne Bedarf an System-RAM) mit hoher Geschwindigkeit und einem langen Kontextfenster (Context Window) ausführen und gleichzeitig schwerste Docker-Umgebungen, Simulatoren und Spiel-Engines ohne den geringsten Geschwindigkeitsverlust betreiben.\n\nWelche Option sollten Sie wählen?\nWenn Sie Mobilität, Spieleentwicklung, die Ausführung aller Spiele und schnelle KI in einem Paket wünschen: Der Laptop MSI Vector 16 HX AI (RTX 5080 16GB / 64GB RAM) ist der beste Kauf bis zu einer Milliarde Toman. (Und wenn Sie das Budget auf 1,2 Milliarden erhöhen können, bietet die RTX 5090 24GB Version desselben Modells einen außergewöhnlichen Anschaffungswert).\nWenn schwerste KI-Modelle (70B) und grenzenlose Automatisierung Ihre Priorität sind und das System stationär am Arbeitsplatz oder zu Hause verbleibt:\nDer Desktop-PC mit zwei 24-GB-Grafikkarten ist mit Abstand die leistungsstärkste Wahl, die es gibt.",
-      "es": "Para un presupuesto de 1 mil millones de Tomanes y el objetivo de ejecutar modelos pesados de inteligencia artificial (de 32 mil millones a 70 mil millones de parámetros) sin cuellos de botella de memoria, la elección entre una laptop Windows con gráficos RTX 5080, una MacBook Pro con memoria unificada, o el armado de un gabinete de escritorio especializado, ofrece tres resultados completamente diferentes. En el mundo de la inteligencia artificial local, el factor más crítico es el volumen de memoria gráfica (VRAM) y el ancho de banda de memoria.\n\n1. La mejor laptop Windows (máxima potencia de juego, Windows y CUDA)\nDentro del límite de 1 mil millones de Tomanes, en lugar de una tarjeta RTX 5070 Ti (con 12 GB de memoria), debe optar por laptops equipadas con la RTX 5080 (con 16 GB de memoria GDDR7) y 64 GB de RAM:\nPrimera opción:\nMSI Vector 16 HX AI (Core Ultra 9 275HX / RTX 5080 16GB / 64GB DDR5 / 2TB SSD)\nCon un precio aproximado de 985 millones de Tomanes.\nSegunda opción:\nASUS ROG Strix G18 2025 (Core Ultra 9 275HX / RTX 5080 16GB / 32GB-64GB DDR5)\nEn el rango de 1 mil millones a 1.1 mil millones de Tomanes.\nCapacidad en Inteligencia Artificial:\nCon 16 GB de VRAM, los modelos de 14B y 22B (como Qwen 2.5 Coder 14B y Mistral Small) se ejecutan por completo en la memoria gráfica a una velocidad ultra alta. Los modelos de 32B caben dentro de la VRAM con una cuantización de 3.5 bits y, en una cuantización de 4 bits junto con los 64 GB de RAM del sistema, responden sin sufrir bloqueos por falta de memoria (crashes).\n(Nota: Las laptops con gráficos RTX 5090 y 24 GB de VRAM, como la MSI Vector 17 HX o la Lenovo Legion Pro 7, comienzan desde aproximadamente 1.2 mil millones hasta 1.5 mil millones de Tomanes).\n\n2. La mejor laptop para ejecutar LLMs gigantescos (sin juegos en Windows)\nSi su prioridad principal es cargar modelos extremadamente grandes (32B y 70B) en una laptop y no depende del ecosistema de juegos de Windows o Unity:\nModelo:\nMacBook Pro 16 (chip M4 Max o M5 Max con 36 o 48 GB de Memoria Unificada)\nEn el rango de 980 millones a 1.2 mil millones de Tomanes.\nCapacidad en Inteligencia Artificial:\nDebido a la unificación de la memoria en la arquitectura de Apple, hasta el 75% de la RAM total se asigna directamente a la GPU. Esto significa que, a diferencia de una laptop Windows que tiene un límite de VRAM de 16 GB, aquí puede cargar modelos pesados de 32B (con alta precisión Q6/Q8) e incluso 70B (en cuantización Q4) completamente dentro de la memoria de alta velocidad. Su desventaja es una velocidad de generación de imágenes inferior en comparación con las tarjetas de Nvidia (en ComfyUI) y la incapacidad de ejecutar juegos pesados de Windows.\n\n3. El titán indiscutible con un presupuesto de 1 mil millones: Gabinete de escritorio Workstation (¡48 GB de VRAM!)\nSi la portabilidad de una laptop no es un requisito obligatorio para usted, comprar un gabinete de escritorio con 1 mil millones de Tomanes le otorgará una potencia que ni las laptops de 2.5 mil millones de Tomanes pueden igualar:\nEspecificaciones sugeridas:\nTarjeta gráfica:\nDos tarjetas RTX 3090 de 24 GB (unidades usadas en excelente estado con un precio aproximado de 320 a 340 millones de Tomanes cada una; un total de 48 GB de VRAM con un costo aproximado de 660 millones de Tomanes)\no una sola tarjeta de escritorio RTX 5080 de 16 GB (aproximadamente 615 millones de Tomanes).\nProcesador y tarjeta madre:\nAMD Ryzen 9 9950X junto con una tarjeta madre de la serie X870 (con soporte para dos ranuras gráficas PCIe), con un costo aproximado de 150 millones de Tomanes.\nMemoria RAM y almacenamiento:\n96 o 128 GB de DDR5 + almacenamiento 2TB SSD Gen5 + fuente de poder ATX 3.1 de 1600W, con un costo aproximado de 180 millones de Tomanes.\nCapacidad en Inteligencia Artificial:\nAl poseer 48 GB de VRAM dedicada (en la configuración de doble tarjeta 3090), usted cuenta efectivamente con un servidor local. Puede ejecutar los modelos de código abierto de codificación y razonamiento más potentes del mundo, como Llama 3.3 70B, Qwen 2.5 72B y DeepSeek-R1-Distill-70B, al 100% en la memoria gráfica (sin necesidad de recurrir a la RAM del sistema) a alta velocidad y con una ventana de contexto larga, manteniendo al mismo tiempo entornos de Docker pesados, simuladores y motores de videojuegos abiertos sin la más mínima pérdida de rendimiento.\n\n¿Cuál debería elegir?\nSi desea portabilidad, desarrollo de videojuegos, ejecución de todo tipo de juegos y una IA rápida en un solo dispositivo: la laptop MSI Vector 16 HX AI (RTX 5080 16GB / 64GB RAM) es la mejor compra por hasta 1 mil millones de Tomanes. (Y si puede elevar su presupuesto a 1.2 mil millones, la versión RTX 5090 24GB de este mismo modelo ofrece un valor de compra extraordinario).\nSi los modelos de IA más pesados (70B) y la automatización sin límites son su prioridad y el sistema permanecerá fijo en su oficina u hogar:\nEl gabinete de escritorio con dos tarjetas de 24 GB es, por un amplio margen, la opción más potente disponible."
+      "fa": "در یک بودجه مرجع حدود ۳٬۴۵۰ دلار (تقریباً معادل ۱ میلیارد تومان با نرخ بازار آزاد آذر ۱۴۰۵ ≈ ۲۹۰٬۰۰۰ تومان به ازای هر دلار) برای اجرای مدل‌های سنگین هوش مصنوعی (۳۲ تا ۷۰ میلیارد پارامتر)، انتخاب بین لپ‌تاپ ویندوزی با RTX 5080، مک‌بوک پرو با حافظه یکپارچه یا کیس دسکتاپ تخصصی سه نتیجه کاملاً متفاوت می‌دهد. در AI محلی، تعیین‌کننده‌ترین پارامترها ظرفیت VRAM و پهنای باند حافظه هستند.\n\n۱. بهترین لپ‌تاپ ویندوزی (حداکثر تعادل گیمینگ، ویندوز و CUDA):\nدر این سقف بودجه، به‌جای RTX 5070 Ti (با ۱۲GB حافظه)، گزینه‌های RTX 5080 (با ۱۶GB GDDR7) و ۶۴GB رم اولویت دارند:\n• MSI Vector 16 HX AI (Core Ultra 9 275HX / RTX 5080 16GB / 64GB DDR5 / 2TB SSD) — حدود $3,400 USD.\n• ASUS ROG Strix G18 2025 (Core Ultra 9 275HX / RTX 5080 16GB / 32–64GB DDR5) — حدود $3,450 تا $3,800 USD.\nتوان هوش مصنوعی: مدل‌های 14B و 22B (مثل Qwen 2.5 Coder 14B و Mistral Small) کامل روی VRAM اجرا می‌شوند. مدل‌های 32B با کوانتیزیشن Q3.5 در VRAM جا می‌شوند و در Q4 با کمک ۶۴GB رم سیستم بدون کرش پاسخ می‌دهند.\n(مدل‌های RTX 5090 با ۲۴GB VRAM معمولاً در بازه ~$4,150 تا $5,170 USD شروع می‌شوند.)\n\n۲. بهترین لپ‌تاپ برای مدل‌های بسیار بزرگ (غیرگیمینگ ویندوز):\n• MacBook Pro 16 (M4 Max / M5 Max با ۳۶GB تا ۴۸GB Unified Memory) — حدود $3,380 تا $4,150 USD.\nمزیت کلیدی: به‌لطف معماری حافظه یکپارچه اپل، تا ۷۵٪ کل حافظه مستقیماً در دسترس GPU است؛ بنابراین مدل‌های 32B (در دقت Q6/Q8) و حتی 70B (در Q4) کامل روی حافظه پرسرعت بارگذاری می‌شوند. محدودیت اصلی، سرعت کمتر تولید تصویر در ComfyUI نسبت به CUDA و اجرای محدود بازی‌های ویندوزی است.\n\n۳. قدرتمندترین گزینه رومیزی (۴۸GB VRAM اختصاصی):\nاگر قابل حمل بودن اولویت نباشد، کیس دسکتاپ در همان رده بودجه عملکردی فراتر از لپ‌تاپ‌های گران‌تر می‌دهد:\n• دو کارت RTX 3090 24GB (استوک سالم، مجموعاً ۴۸GB VRAM) ≈ $2,280 USD (یا تک‌کارت RTX 5080 16GB ≈ $2,120 USD).\n• پردازنده AMD Ryzen 9 9950X + مادربرد X870 دو اسلات PCIe ≈ $520 USD.\n• ۹۶ یا ۱۲۸GB DDR5 + SSD Gen5 2TB + پاور 1600W ATX 3.1 ≈ $620 USD.\nتوان هوش مصنوعی: با ۴۸GB VRAM واقعی، مدل‌های Llama 3.3 70B، Qwen 2.5 72B و DeepSeek-R1-Distill-70B صددرصد روی VRAM با کانتکست طولانی اجرا می‌شوند، در حالی که محیط‌های سنگین Docker و موتورهای شبیه‌سازی هم‌زمان فعال‌اند.\n\nجمع‌بندی انتخاب: اگر حمل‌ونقل، Unity، گیمینگ و CUDA اولویت است ← لپ‌تاپ RTX 5080 16GB / 64GB RAM. اگر حداکثر توان مدل‌های 70B و سیستم ثابت مدنظر است ← ورک‌استیشن دسکتاپ Dual RTX 3090 (48GB VRAM).",
+      "en": "At a December 2026 reference hardware budget of ~$3,450 USD (comparable workstation tier across international secondary and retail markets), choosing between an RTX 5080 Windows laptop, a Unified Memory MacBook Pro, or a custom desktop workstation yields three fundamentally different operating envelopes. For local AI workloads, VRAM capacity and memory bandwidth dominate every other specification.\n\n1. Best Windows Laptop (Mobility, Unity/3D & CUDA Balance):\nAt this tier, stepping past 12GB RTX 5070 Ti laptops toward 16GB GDDR7 RTX 5080 systems with 64GB RAM avoids early VRAM bottlenecks:\n• MSI Vector 16 HX AI (Core Ultra 9 275HX / RTX 5080 16GB / 64GB DDR5 / 2TB SSD) — ~$3,400 USD.\n• ASUS ROG Strix G18 2025 (Core Ultra 9 275HX / RTX 5080 16GB / 32–64GB DDR5) — ~$3,450–$3,800 USD.\nAI Capacity: 14B–22B models (e.g., Qwen 2.5 Coder 14B, Mistral Small) fit fully inside VRAM. 32B models fit at Q3.5 precision inside VRAM or run reliably at Q4 with partial offload to 64GB system RAM. (24GB RTX 5090 laptops typically begin around ~$4,150–$5,170 USD.)\n\n2. Best Laptop for Large Local LLMs (Unified Memory):\n• MacBook Pro 16 (M4 Max / M5 Max, 36GB–48GB Unified Memory) — ~$3,380–$4,150 USD.\nBecause Apple's unified memory exposes up to ~75% of RAM directly to GPU cores, 32B models run comfortably at Q6/Q8 precision and 70B Q4 models fit inside fast memory without PCIe bottlenecks. Trade-offs include slower diffusion image generation versus NVIDIA CUDA and limited Windows-native gaming/3D toolchains.\n\n3. Highest Throughput Stationary Option (48GB Dedicated VRAM Desktop):\nWhen portability is not required, a custom workstation outperforms laptops costing more than double (~$8,600 USD):\n• Dual RTX 3090 24GB GPUs (verified refurbished, 48GB combined VRAM) — ~$2,280 USD (alternative: single desktop RTX 5080 16GB at ~$2,120 USD).\n• AMD Ryzen 9 9950X + Dual-PCIe X870 motherboard — ~$520 USD.\n• 96–128GB DDR5 + 2TB Gen5 NVMe SSD + 1600W ATX 3.1 PSU — ~$620 USD.\nAI Capacity: With 48GB dedicated VRAM, Llama 3.3 70B, Qwen 2.5 72B, and DeepSeek-R1-Distill-70B run 100% resident in GPU memory with generous context windows alongside heavy Docker stacks and simulation tools.\n\nDecision Rule: Choose the RTX 5080 16GB / 64GB Windows laptop if portability, CUDA, and 3D engines matter most; choose the Dual RTX 3090 48GB workstation if stationary 70B inference and continuous automation lead your workload.",
+      "de": "Bei einem Referenzbudget von rund 3.450 USD (Stand Dezember 2026) führt die Wahl zwischen einem RTX-5080-Windows-Laptop, einem MacBook Pro mit Unified Memory und einer Dual-GPU-Workstation zu drei grundlegend unterschiedlichen Einsatzprofilen. Entscheidend für lokale KI-Workloads sind VRAM-Kapazität und Speicherbandbreite.\n\n1. Bester Windows-Laptop (Mobilität, 3D/Unity & CUDA):\nIn dieser Budgetklasse lohnt der Sprung von 12 GB (RTX 5070 Ti) auf 16 GB GDDR7 (RTX 5080) mit 64 GB RAM:\n• MSI Vector 16 HX AI (Core Ultra 9 275HX / RTX 5080 16GB / 64GB DDR5 / 2TB SSD) — ca. 3.400 USD.\n• ASUS ROG Strix G18 2025 (Core Ultra 9 275HX / RTX 5080 16GB / 32–64GB DDR5) — ca. 3.450–3.800 USD.\nKI-Kapazität: 14B–22B-Modelle laufen vollständig im VRAM; 32B-Modelle passen mit Q3.5 ins VRAM oder laufen stabil mit Q4-Auslagerung in 64 GB RAM. (RTX-5090-Laptops mit 24 GB starten meist ab ca. 4.150–5.170 USD.)\n\n2. Bester Laptop für große lokale LLMs (Unified Memory):\n• MacBook Pro 16 (M4 Max / M5 Max, 36–48 GB Unified Memory) — ca. 3.380–4.150 USD.\nDurch bis zu ~75 % direkt adressierbaren GPU-Speicher laufen 32B-Modelle in Q6/Q8 und sogar 70B-Q4-Modelle im schnellen gemeinsamen Speicher. Nachteile sind geringere Bildgenerierungsgeschwindigkeit gegenüber NVIDIA CUDA und eingeschränkte Windows-Toolchains.\n\n3. Stärkste stationäre Lösung (48 GB dediziertes VRAM):\nOhne Mobilitätszwang übertrifft eine Workstation sogar deutlich teurere Laptops (8.600-USD-Klasse):\n• Zwei RTX 3090 24GB (geprüft gebraucht, 48 GB VRAM gesamt) — ca. 2.280 USD (Alternative: RTX 5080 16GB Desktop ca. 2.120 USD).\n• AMD Ryzen 9 9950X + X870-Mainboard (Dual-PCIe) — ca. 520 USD.\n• 96–128 GB DDR5 + 2 TB Gen5 NVMe + 1600 W ATX-3.1-Netzteil — ca. 620 USD.\nKI-Kapazität: Llama 3.3 70B, Qwen 2.5 72B und DeepSeek-R1-Distill-70B laufen vollständig im VRAM neben Docker-Stacks und Simulationen.\n\nEntscheidungsregel: RTX-5080-Laptop für Mobilität, CUDA und 3D; Dual-RTX-3090-Workstation für stationäre 70B-Inferenz und Dauerautomatisierung.",
+      "es": "Con un presupuesto de referencia de unos 3.450 USD (diciembre de 2026), elegir entre un portátil Windows con RTX 5080, un MacBook Pro con memoria unificada o una estación de trabajo de escritorio genera tres perfiles operativos muy distintos. En IA local, la capacidad de VRAM y el ancho de banda de memoria definen el límite real.\n\n1. Mejor Portátil Windows (Movilidad, 3D/Unity y CUDA):\nEn este rango conviene pasar de 12 GB (RTX 5070 Ti) a 16 GB GDDR7 (RTX 5080) con 64 GB de RAM:\n• MSI Vector 16 HX AI (Core Ultra 9 275HX / RTX 5080 16GB / 64GB DDR5 / 2TB SSD) — aprox. 3.400 USD.\n• ASUS ROG Strix G18 2025 (Core Ultra 9 275HX / RTX 5080 16GB / 32–64GB DDR5) — aprox. 3.450–3.800 USD.\nCapacidad IA: los modelos 14B–22B caben por completo en VRAM; los 32B entran en Q3.5 o se ejecutan sin fallos en Q4 apoyados en 64 GB de RAM. (Los portátiles RTX 5090 de 24 GB suelen iniciar entre 4.150 y 5.170 USD.)\n\n2. Mejor Portátil para LLMs Grandes (Memoria Unificada):\n• MacBook Pro 16 (M4 Max / M5 Max, 36–48 GB de memoria unificada) — aprox. 3.380–4.150 USD.\nAl exponer hasta ~75 % de la RAM directamente a la GPU, ejecuta modelos 32B en Q6/Q8 e incluso 70B en Q4 en memoria rápida. Sus compromisos son menor velocidad en generación de imagen frente a CUDA y menor soporte para motores Windows.\n\n3. Máxima Potencia Fija (48 GB de VRAM Dedicada):\nSin requisito de portabilidad, un escritorio supera a portátiles de más del doble de precio (gama 8.600 USD):\n• Dos RTX 3090 de 24 GB (reacondicionadas verificadas, 48 GB totales) — aprox. 2.280 USD (alternativa: RTX 5080 16GB de escritorio ~2.120 USD).\n• AMD Ryzen 9 9950X + placa X870 Dual-PCIe — aprox. 520 USD.\n• 96–128 GB DDR5 + NVMe Gen5 de 2 TB + fuente 1600 W ATX 3.1 — aprox. 620 USD.\nCapacidad IA: ejecuta Llama 3.3 70B, Qwen 2.5 72B y DeepSeek-R1-Distill-70B totalmente en VRAM junto a Docker y simuladores.\n\nRegla de decisión: portátil RTX 5080 si prima movilidad, CUDA y 3D; workstation Dual RTX 3090 si prima inferencia local 70B y automatización intensiva."
     },
     "tags": {
       "fa": [
-        "هوش_مصنوعی",
-        "سخت‌افزار",
-        "پردازش_محلی",
-        "یادگیری_ماشین"
+        "سخت‌افزار AI محلی",
+        "بهینه‌سازی VRAM",
+        "ورک‌استیشن",
+        "LLM محلی",
+        "معماری سیستم"
       ],
       "en": [
         "Local AI Hardware",
         "VRAM Optimization",
-        "Enterprise Workstation Architecture",
-        "Large Language Models"
+        "Workstation Architecture",
+        "Local LLMs",
+        "System Trade-Offs"
       ],
       "de": [
-        "RTX 5080",
-        "Apple Unified Memory",
+        "Lokale KI-Hardware",
         "VRAM-Optimierung",
-        "Lokale LLM-Inferenz"
+        "Workstation-Architektur",
+        "Lokale LLMs",
+        "Systemanalyse"
       ],
       "es": [
-        "RTX 5080",
-        "Apple Silicon M4 Max",
-        "VRAM de 48GB",
-        "Inferencia de LLM local"
+        "Hardware IA Local",
+        "Optimización VRAM",
+        "Arquitectura Workstation",
+        "LLMs Locales",
+        "Compromisos de Sistema"
       ]
     },
     "photos": {
@@ -898,7 +910,7 @@ window.MONOGRAPHS_DATA = [
   {
     "id": 4059,
     "date": "04.11.2026 21:19:43 UTC+03:30",
-    "word_count": 48,
+    "word_count": 213,
     "views": 450,
     "shares": 12,
     "category": {
@@ -908,41 +920,45 @@ window.MONOGRAPHS_DATA = [
       "es": "Estrategia Profesional y Alta Agencia"
     },
     "title": {
-      "fa": "توماس ادیسون و مدل مهندسی تجربی-سیستمی؛ معماران تحقیق و توسعه در برابر کارگران خطی",
-      "en": "Thomas Edison and the Experimental-Systemic Engineering Model; R&D Architects Versus Linear Workers",
-      "de": "Thomas Edison und das Experimentell-Systemische Ingenieurmodell; F&E-Architekten versus Lineare Arbeiter",
-      "es": "Thomas Edison y el Modelo de Ingeniería Experimental-Sistémica; Arquitectos de I+D versus Trabajadores Lineales"
+      "fa": "مدل آزمایشگاه تحقیق و توسعه صنعتی (الگوی ادیسون): تکرار تجربی و یکپارچه‌سازی سیستم",
+      "en": "The Industrial R&D Lab Model (Edison Pattern): Empirical Iteration & Systems Integration",
+      "de": "Das industrielle F&E-Labormodell (Edison-Muster): Empirische Iteration & Systemintegration",
+      "es": "El Modelo de Laboratorio I+D Industrial (Patrón Edison): Iteración Empírica e Integración"
     },
     "full_text": {
-      "fa": "از نظر «حفظیات محاسباتی و تئوریک»، توماس ادیسون نه تنها بهترین مهندس دنیا نبود، بلکه در رتبه‌بندی‌های فنی حتی در میان نوابغ اول مهندسی کلاسیک حفظی و خطی هم قرار نمی‌گیرد؛\n\nعنوان واقعی ادیسون بزرگ‌ترین «مخترع-کارآفرین» و پدر «سیستم‌های تحقیق و توسعه صنعتی (R&D)» در تاریخ مدرن است.",
-      "en": "In terms of 'computational and theoretical rote knowledge,' Thomas Edison was not only not the best engineer in the world, but in technical rankings, he doesn't even place among the foremost geniuses of classical rote and linear engineering; Edison's true title is the greatest 'inventor-entrepreneur' and the father of 'industrial research and development (R&D) systems' in modern history.",
-      "de": "Hinsichtlich 'rechnerischen und theoretischen Auswendigwissens' war Thomas Edison nicht nur nicht der beste Ingenieur der Welt, sondern rangiert in technischen Bewertungen nicht einmal unter den führenden Genies des klassischen, auf Auswendiglernen basierenden und linearen Ingenieurwesens; Edisons eigentlicher Titel ist der größte 'Erfinder-Unternehmer' und der Vater der 'industriellen Forschungs- und Entwicklungssysteme (F&E)' in der modernen Geschichte.",
-      "es": "En cuanto a 'conocimientos computacionales y teóricos memorizados', Thomas Edison no solo no fue el mejor ingeniero del mundo, sino que en las clasificaciones técnicas ni siquiera se sitúa entre los primeros genios de la ingeniería clásica memorística y lineal; El verdadero título de Edison es el de mayor 'inventor-emprendedor' y padre de los 'sistemas de investigación y desarrollo industrial (I+D)' en la historia moderna."
+      "fa": "اگرچه توماس ادیسون اغلب به عنوان یک مخترع منفرد در خاطره‌ها مانده است، اما بزرگ‌ترین دستاورد واقعی او طراحی «ساختار سیستماتیک تحقیق و توسعه صنعتی» (آزمایشگاه منلو پارک) بود. این الگو در چهار محور با مهندسی نرم‌افزار مدرن و چرخه‌های آزمایشی هوش مصنوعی شباهت مستقیم دارد:\n\n۱. فراتر از تئوری صرف (Beyond Rote Theory): ادیسون پیش از تکیه بر معادلات انتزاعی، شواهد تجربی و کارکرد واقعی در شرایط دنیای واقعی را ملاک قرار می‌داد. در نرم‌افزار نیز این نگاه معادل اندازه‌گیری واقعی روی محیط اجرا و تست سرتاسری (E2E) به جای حدس‌زدن روی کاغذ است.\n\n۲. جستجوی تکرارشونده و ساختاریافته (Iterative Search): کشف فیلامان مناسب نه حاصل یک الهام لحظه‌ای، بلکه نتیجه هزاران آزمایش ثبت‌شده و حذف سیستماتیک گزینه‌های ناکارآمد بود—همان فلسفه‌ای که امروز در تست‌های رگرسیون، بنچمارک‌های خودکار و Mutation Testing به کار می‌رود.\n\n۳. صنعتی‌سازی نوآوری (Industrializing Innovation): گردآوری متخصصان مکانیک، شیمی، ماشین‌کاری و برق در یک کارگاه مشترک، اختراع را از رویدادی تصادفی به یک خط تولید قابل تکرار تبدیل کرد.\n\n۴. پیوند مهندسی با نیاز واقعی بازار (Viable Systems): اهمیت سیستم برق‌رسانی نه فقط در خود لامپ، بلکه در کل زنجیره تولید، انتقال، کنتور و نگهداری اقتصادی آن بود. مهندسی پایدار زمانی معنا دارد که جزء فنی در یک محصول واقعی، ایمن و قابل استفاده برای انسان‌ها یکپارچه شود.",
+      "en": "Although Thomas Edison is often remembered as a lone inventor, his most enduring engineering contribution was systematizing industrial R&D through the Menlo Park laboratory. Four pillars of that model map directly onto modern software engineering and AI verification harnesses:\n\n1. Beyond Rote Theory: Edison placed empirical measurement and real-world behavior above abstract speculation. In software architecture, that translates into runtime profiling, reproducible benchmarks, and end-to-end verification instead of untested assumptions.\n\n2. Structured Iterative Search: Identifying viable materials came not from a single flash of inspiration, but from thousands of logged experiments that systematically eliminated failure modes—mirroring today's regression suites, ablation studies, and mutation testing.\n\n3. Industrializing Innovation: Bringing machinists, chemists, draftsmen, and electrical engineers into one coordinated workspace turned discovery from a sporadic accident into a repeatable production workflow.\n\n4. End-to-End Viable Systems: The electric light succeeded commercially only because it arrived alongside generation, distribution, sockets, safety switches, and metering. Strong engineering succeeds when isolated components integrate into a reliable, usable, and economically sound system.",
+      "de": "Obwohl Thomas Edison oft als Einzelerfinder erinnert wird, lag sein größter nachhaltiger Beitrag in der Systematisierung industrieller Forschung und Entwicklung im Labor von Menlo Park. Vier Säulen dieses Modells spiegeln sich direkt im modernen Software-Engineering und in KI-Verifikationsharnesses wider:\n\n1. Jenseits reiner Theorie: Edison gewichtete empirische Belege und reale Funktionsfähigkeit höher als abstrakte Spekulation. In der Softwarearchitektur entspricht dies Profiling, reproduzierbaren Benchmarks und End-to-End-Tests statt Annahmen.\n\n2. Strukturierte iterative Suche: Tragfähige Materialien entstanden nicht durch einen Zufallsblitz, sondern durch tausende dokumentierte Versuche zur systematischen Fehlereingrenzung – vergleichbar mit heutigen Regressionstests, Ablationsstudien und Mutation Testing.\n\n3. Industrialisierung von Innovation: Die Zusammenarbeit von Mechanikern, Chemikern, Zeichnern und Elektroingenieuren machte Innovation von einem Glücksfall zu einem wiederholbaren Prozess.\n\n4. Ganzheitliche praxistaugliche Systeme: Die Glühlampe funktionierte wirtschaftlich erst zusammen mit Stromerzeugung, Verteilung, Sicherungen und Zählern. Starke Technik entsteht erst, wenn Einzelkomponenten zu einem verlässlichen Gesamtsystem verschmelzen.",
+      "es": "Aunque Thomas Edison suele recordarse como inventor solitario, su legado más duradero en ingeniería fue sistematizar la I+D industrial en el laboratorio de Menlo Park. Cuatro pilares de ese modelo se conectan directamente con la ingeniería de software moderna y los arneses de verificación de IA:\n\n1. Más allá de la Teoría Pura: Edison priorizó la evidencia empírica y el resultado real frente a la especulación abstracta. En software equivale a perfilado en ejecución, benchmarks reproducibles y pruebas extremo a extremo.\n\n2. Búsqueda Iterativa Estructurada: hallar materiales viables no nació de un destello aislado, sino de miles de ensayos documentados que descartaron fallos sistemáticamente, igual que las suites de regresión y el mutation testing actuales.\n\n3. Industrialización de la Innovación: reunir mecánicos, químicos, dibujantes e ingenieros eléctricos en un mismo espacio convirtió el descubrimiento en un proceso repetible.\n\n4. Sistemas Viables de Extremo a Extremo: la bombilla solo triunfó al llegar acompañada de generación, distribución, interruptores, seguridad y medición. La ingeniería sólida triunfa cuando los componentes forman un sistema confiable y útil."
     },
     "tags": {
       "fa": [
-        "آینده_شغلی_و_بازار_کار_مدرن",
-        "سیستم_سازی",
-        "معماری_نرم_افزار",
-        "مهندسی_مدرن"
+        "تحقیق و توسعه",
+        "تکرار تجربی",
+        "معماری سیستم",
+        "هارنس تست",
+        "یکپارچه‌سازی"
       ],
       "en": [
-        "Modern Career Future and Job Market",
-        "System Building",
-        "Software Architecture",
-        "Modern Engineering"
+        "R&D Systems",
+        "Empirical Iteration",
+        "Prototyping Loops",
+        "Systems Integration",
+        "Product Engineering"
       ],
       "de": [
-        "Zukunft der Karriere und moderner Arbeitsmarkt",
-        "Systematisierung",
-        "Softwarearchitektur",
-        "Moderne Ingenieurwissenschaft"
+        "F&E-Systeme",
+        "Empirische Iteration",
+        "Prototyping-Zyklen",
+        "Systemintegration",
+        "Produktentwicklung"
       ],
       "es": [
-        "Futuro Profesional y Mercado Laboral Moderno",
-        "Sistematización",
-        "Arquitectura de Software",
-        "Ingeniería Moderna"
+        "Sistemas I+D",
+        "Iteración Empírica",
+        "Ciclos de Prototipado",
+        "Integración de Sistemas",
+        "Ingeniería de Producto"
       ]
     },
     "photos": {
@@ -1845,7 +1861,7 @@ window.MONOGRAPHS_DATA = [
   {
     "id": 3799,
     "date": "",
-    "word_count": 58,
+    "word_count": 180,
     "views": "13",
     "shares": 12,
     "category": {
@@ -1855,41 +1871,45 @@ window.MONOGRAPHS_DATA = [
       "es": "Ingeniería de Software, Código y Herramientas"
     },
     "title": {
-      "fa": "تحول ابزارهای مدرن کدنویسی و محیط‌های توسعه هوشمند",
-      "en": "The Evolution of Modern Coding Tools and Intelligent Development Environments",
-      "de": "Die Evolution moderner Codierungswerkzeuge und intelligenten Entwicklungsumgebungen",
-      "es": "La evolución de las herramientas de codificación modernas y entornos de desarrollo inteligente"
+      "fa": "تحول ابزارهای مدرن کدنویسی و محیط‌های توسعه عامل‌محور (Agentic IDEs)",
+      "en": "The Evolution of Modern Coding Tools & Agentic Development Environments",
+      "de": "Die Evolution moderner Programmierwerkzeuge und agentischer IDEs",
+      "es": "La Evolución de las Herramientas Modernas de Código y los IDEs Agénticos"
     },
     "full_text": {
-      "fa": "🚘 بالاخره بعد از ۹ سال انتظار و شایعه... ماشین پرنده رودستر نسل جدید تسلا و اسپیس‌ ایکس رونمایی شد 🧠🚗🪽\n\nاین خودرو یه سیستم مکش فن‌مانند در قسمت زیرینش داره که می‌تونه نیرویی تا ۲ برابر شتاب گرانش ایجاد کنه.\n\n😲 توی این ویدیو، ماشین با کمک پیشرانه‌های گاز سرد، کاملاً وارونه می‌شه و دوباره فرود میاد!",
-      "en": "🚘\nFinally, after 9 years of waiting and rumors...\nThe flying car\nThe next-gen Tesla and SpaceX Roadster has been unveiled\n🧠\n🚗\n🪽\nThis car has a fan-like suction system on its underside that can generate force up to 2 times the acceleration of gravity.\n😲\nIn this video, using cold gas thrusters, the car completely flips upside down and lands again!",
-      "de": "🚘\nEndlich, nach 9 Jahren Warten und Gerüchten...\nDas fliegende Auto\nDer Tesla und SpaceX Roadster der nächsten Generation wurde enthüllt\n🧠\n🚗\n🪽\nDieses Auto verfügt über ein lüfterähnliches Ansaugsystem an der Unterseite, das eine Kraft von bis zum 2-fachen der Erdbeschleunigung erzeugen kann.\n😲\nIn diesem Video überschlägt sich das Auto mithilfe von Kaltgaskraftwerken vollständig und landet wieder!",
-      "es": "🚘\nFinalmente, después de 9 años de espera y rumores...\nEl coche volador\nEl Roadster de nueva generación de Tesla y SpaceX ha sido presentado\n🧠\n🚗\n🪽\nEste coche tiene un sistema de succión tipo ventilador en su parte inferior que puede generar una fuerza de hasta 2 veces la aceleración de la gravedad.\n😲\nEn este video, utilizando propulsores de gas frío, ¡el coche se voltea completamente y vuelve a aterrizar!"
+      "fa": "تکامل محیط‌های برنامه‌نویسی طی چهار دهه اخیر تنها یک تغییر ظاهری نبوده؛ بلکه هر نسل تلاش کرده است کارهای مکانیکی را از دوش مهندس بردارد تا تمرکز بر طراحی سیستم و درستی منطق افزایش یابد.\n\n۱. ویرایشگرهای متنی و کامپایل دستی: ابزارهای اولیه صرفاً نوشتن کاراکتر و اجرای جداگانه کامپایلر را ممکن می‌کردند؛ خطاها دیر کشف می‌شدند و پیمایش پروژه‌های بزرگ وابسته به حافظه توسعه‌دهنده بود.\n\n۲. IDEهای ساختاریافته و پروتکل LSP: استاندارد شدن Language Server Protocol امکان تکمیل هوشمند، جستجوی ارجاعات، ریفکتور امن و عیب‌یابی تعاملی را میان ویرایشگرها و زبان‌های مختلف یکپارچه کرد.\n\n۳. دستیارهای کدنویسی و تکمیل درون‌خطی: مدل‌های زبانی نخستین با پیشنهاد کدهای تکراری سرعت نگارش را بالا بردند، اما محدودیت پنجره زمینه باعث تولید کدهایی می‌شد که بدون درک معماری کل مخزن نوشته شده بودند.\n\n۴. محیط‌های توسعه عامل‌محور (Agentic IDEs) و هارنس راستی‌آزمایی: نسل فعلی می‌تواند فایل‌ها را بخواند، تغییرات چندفایلی اعمال کند، تست و کامپایلر را اجرا کند و از خطاها یاد بگیرد. شرط ایمن بودن این جهش، گره زدن ایجنت به تست‌های قطعی، گیت‌های CI، بازبینی انسانی و مرزهای امنیتی روشن است.",
+      "en": "Over four decades, development environments have evolved far beyond visual polish. Each generation has systematically offloaded mechanical effort so engineers can spend more attention on architecture, correctness, and product trade-offs.\n\n1. Plain Text Editors & Manual Builds: Early workflows separated writing, building, and debugging into disconnected steps; defects surfaced late and navigating large codebases depended heavily on memorization.\n\n2. Structured IDEs & the Language Server Protocol (LSP): LSP decoupled semantic intelligence from specific editors, standardizing static diagnostics, safe refactoring, jump-to-definition, and interactive debugging across languages.\n\n3. Inline Autocomplete Assistants: First-wave LLM coding assistants accelerated boilerplate writing, yet narrow context windows frequently produced plausible snippets misaligned with surrounding architecture and conventions.\n\n4. Agentic IDEs & Verification Harnesses: Modern environments inspect repositories, coordinate multi-file edits, invoke compilers and test suites, and iterate on structured failures. Making this power reliable requires binding agents to deterministic CI gates, mutation-checked tests, explicit permission boundaries, and accountable human review.",
+      "de": "In den letzten vier Jahrzehnten haben sich Entwicklungsumgebungen weit über optische Verbesserungen hinaus verändert. Jede Generation hat mechanische Routinearbeiten reduziert, damit sich Entwickler stärker auf Architektur, Korrektheit und Systemqualität konzentrieren können.\n\n1. Einfache Editoren und manuelle Builds: Frühe Arbeitsabläufe trennten Schreiben, Kompilieren und Debuggen; Fehler wurden spät entdeckt und Navigation hing stark vom Gedächtnis ab.\n\n2. Strukturierte IDEs und Language Server Protocol (LSP): LSP entkoppelte semantische Code-Intelligenz von einzelnen Editoren und standardisierte Diagnosen, sicheres Refactoring und Debugging sprachübergreifend.\n\n3. Inline-Autovervollständigung: Erste LLM-Assistenten beschleunigten Boilerplate-Code, erzeugten wegen enger Kontextfenster jedoch oft syntaktisch plausible, aber architektonisch unpassende Vorschläge.\n\n4. Agentische IDEs und Verifikations-Harnesses: Heutige Umgebungen analysieren Repositories, koordinieren Änderungen über mehrere Dateien, führen Compiler und Tests aus und korrigieren echte Fehler. Zuverlässig wird dies erst durch deterministische CI-Gates, belastbare Tests, klare Sicherheitsgrenzen und menschliches Review.",
+      "es": "Durante cuatro décadas, los entornos de desarrollo han evolucionado mucho más allá de lo visual. Cada generación ha absorbido trabajo mecánico para que el ingeniero dedique mayor atención a la arquitectura, la corrección y los compromisos del producto.\n\n1. Editores Planos y Compilación Manual: Los primeros flujos separaban edición, compilación y depuración; los errores aparecían tarde y recorrer bases grandes dependía de la memoria.\n\n2. IDEs Estructurados y Protocolo LSP: El Language Server Protocol desacopló la inteligencia semántica del editor, estandarizando diagnósticos, refactorización segura y depuración interactiva en múltiples lenguajes.\n\n3. Autocompletado con LLMs: La primera ola aceleró código repetitivo, pero ventanas de contexto reducidas producían fragmentos plausibles desconectados de la arquitectura real del repositorio.\n\n4. IDEs Agénticos y Arneses de Verificación: Los entornos modernos leen repositorios, coordinan cambios en múltiples archivos, ejecutan compiladores y pruebas e iteran sobre fallos reales. Su fiabilidad exige vincularlos a puertas CI deterministas, pruebas sólidas, permisos claros y revisión humana."
     },
     "tags": {
       "fa": [
-        "سیستم",
-        "تسلا",
-        "نرم‌افزار، کدنویسی و ابزارها",
-        "وب"
+        "ابزارهای کدنویسی",
+        "Agentic IDEs",
+        "LSP",
+        "توسعه نرم‌افزار",
+        "اتوماسیون CI"
       ],
       "en": [
-        "system",
-        "tesla",
-        "software, coding and tools",
-        "web"
+        "Coding Tools",
+        "Agentic IDEs",
+        "LSP & Tooling",
+        "Software Engineering",
+        "Verification Harnesses"
       ],
       "de": [
-        "System",
-        "Tesla",
-        "Software, Codierung und Werkzeuge",
-        "Web"
+        "Entwicklungstools",
+        "Agentische IDEs",
+        "LSP & Tooling",
+        "Software-Engineering",
+        "Verifikation"
       ],
       "es": [
-        "sistema",
-        "tesla",
-        "software, codificación y herramientas",
-        "web"
+        "Herramientas de Código",
+        "IDEs Agénticos",
+        "LSP y Tooling",
+        "Ingeniería de Software",
+        "Verificación"
       ]
     },
     "photos": {
@@ -2084,7 +2104,7 @@ window.MONOGRAPHS_DATA = [
   {
     "id": 3692,
     "date": "2026-09-24T09:43:50+00:00",
-    "word_count": 570,
+    "word_count": 219,
     "views": "39",
     "shares": 12,
     "category": {
@@ -2094,45 +2114,45 @@ window.MONOGRAPHS_DATA = [
       "es": "Arquitectura de Sistemas e Infraestructura"
     },
     "title": {
-      "fa": "سلاح خاموش دنیای هک فیزیکی: «USB Killer»؛ چوبه دار سیلیکونی که در ۰.۱ ثانیه سیست",
-      "en": "The Silent Weapon of the Physical Hacking World: The 'USB Killer'; The Silicon Gallows That Melts a System in 0.1 Seconds",
-      "de": "Die stille Waffe der Welt des physischen Hackens: Der 'USB Killer'; Der Silizium-Galgen, der ein System in 0,1 Sekunden zum Schmelzen bringt",
-      "es": "El arma silenciosa del mundo del hacking físico: El 'USB Killer'; La horca de silicio que funde un sistema en 0.1 segundos"
+      "fa": "حفاظت از پورت‌های USB و مدل‌سازی دفاعی تهدید نوسان ولتاژ سخت‌افزاری",
+      "en": "Hardware Port Protection & Defensive Threat Modeling: USB Electrical Surge Risks",
+      "de": "Hardware-Portschutz und defensives Bedrohungsmodell: USB-Überspannungsrisiken",
+      "es": "Protección de Puertos Hardware y Modelado Defensivo: Riesgos de Sobretensión USB"
     },
     "full_text": {
-      "fa": "⚡️ سلاح خاموش دنیای هک فیزیکی: «USB Killer»؛ چوبه دار سیلیکونی که در ۰.۱ ثانیه سیستم را ذوب می‌کند\n\nتصور کنید پشت میز کارتان نشسته‌اید. روی زمین یا لبه میز، یک فلش مموری فلزی شیک و نو پیدا می‌کنید. کنجکاو می‌شوید: «داخل این چیست؟ عکس؟ پروژه‌های شرکت؟ ارز دیجیتال؟»\nکنجکاوی بر شما غلبه می‌کند. فلش را به پورت USB لپ‌تاپ ۳,۰۰۰ دلاری خود وصل می‌کنید.\nمنتظر می‌مانید صدای آشنای ویندوز (دی‌درین!) بیاید یا آنتی‌ویروس هشداری بدهد... اما هیچ صدایی نمی‌آید. هیچ اروری روی صفحه ظاهر نمی‌شود. تنها در کسری از ثانیه: صفحه لپ‌تاپ درجا سیاه می‌شود، یک صدای «تیک» الکتریکی بسیار ریز از زیر کیبورد به گوش می‌رسد، و تمام!\nدکمه پاور را می‌زنید... هیچ واکنشی نیست. شارژر را وصل می‌کنید... حتی چراغ شارژ هم روشن نمی‌شود. بوی نامحسوس سوختگی بلند می‌شود. لپ‌تاپ قدرتمند شما دقیقاً در ۰.۱ ثانیه به یک تکه آلومینیوم و پلاستیک بی‌مصرف و کاملاً مرده تبدیل شده است!\nبه دنیای وحشتناک «USB Killer» خوش آمدید؛ سلاحی که برای آلوده کردن نیامده، آمده تا نابود کند!\n🔥 این یک بدافزار نیست؛ یک نارنجک الکتریکی جیبی است!\nبزرگ‌ترین اشتباه مردم این است که فکر می‌کنند تمام حملات هکری از جنس «نرم‌افزار، ویروس و باج‌افزار» هستند. آنها فکر می‌کنند قوی‌ترین هکرها کدهای پیچیده پایتون یا اسمبلی می‌نویسند.\nاما یو‌اس‌بی کیلر (USB Killer) اصلاً کاری با سیستم‌عامل، ویندوز، لینوکس یا آنتی‌ویروس ندارد!\nاو پسورد شما را نمی‌خواهد؛\nبه دنبال سرقت عکس‌ها یا حساب‌های بانکی شما نیست؛\nاو کلاً حتی ۱ بایت کد هم اجرا نمی‌کند!\nاین ابزار، ترور فیزیکی سخت‌افزار است. یک چوبه دار الکتریکی مینیاتوری در پوستین گوسفند!\n🩸 کالبدشکافی قتل‌عام سیلیکون: مدار درون این فلش چگونه سیستم را سلاخی می‌کند؟\nوقتی پوسته پلاستیکی یک USB Killer را با تیغ جراحی باز کنید، هیچ چیپ حافظه‌ای نمی‌بینید. باطن این وسیله یک مدار تبدیل توان انتحاری است:\n[پورت USB لپ‌تاپ: تغذیه ۵ ولت]\n│\n▼\n[مدار اینورتر فوق‌سریع DC-to-DC] ──▶️ تلمبه زدن برق و تبدیل ۵ ولت به منفی ۲۲۰ ولت!\n│\n▼\n[بانک خازن‌های سرامیکی مینیاتوری] ──▶️ متراکم کردن بار وحشتناک الکتریکی\n│\n▼\n[سوئیچ ماسفت (Power MOSFET)] ──▶️ شلیک مستقیم ۲۲۰ ولت به خطوط دیتای مادربرد\nسناریوی جنایت در چند میلی‌ثانیه:\nسیستم، جلاد خودش را شارژ می‌کند!\nپورت USB لپ‌تاپ شما با کمال حسن نیت، ۵ ولت برق مستقیم بیرون می‌دهد تا فلش روشن شود. مدار خبیث یو‌اس‌بی کیلر این برق را می‌مکد و مثل یک تلمبه فوق‌قوی، ولتاژ آن را به منفی ۲۲۰ تا ۲۴۰ ولت فشرده تبدیل می‌کند و داخل خازن‌های خود نگه می‌دارد.\nشلیک مرگبار به باریک‌ترین رگ‌های مادربرد:\nسیم‌های دیتای یو‌اس‌بی (D+ و D−) در لپ‌تاپ، برای عبور صفر و یک‌های دیجیتال با ولتاژ حداکثر ۳.۳ ولت طراحی شده‌اند. ترانزیستور ماسفت داخل فلش ناگهان باز می‌شود و شوک منفی ۲۲۰ ولتی را مثل صاعقه به این سیم‌های نحیف شلیک می‌کند!\nانفجار ترانزیستورهای نانومتری پردازنده (Dielectric Breakdown):\nاین خطوط دیتا در لپ‌تاپ‌های مدرن، مستقیماً به چیپست اصلی مادربرد (PCH) و خودِ پردازنده مرکزی (CPU) متصل هستند. عایق گیت ترانزیستورهای چند نانومتری پردازنده اینتل یا AMD شما، ضخامتی کمتر از چند اتم دارند و در برابر بیش از ۶ ولت منفجر می‌شوند. وقتی ۲۲۰ ولت مستقیم وارد هسته CPU می‌شود، لایه‌های سیلیکون درجا سوراخ، ذوب و دچار اتصال کوتاه ابدی می‌شوند.\nرگبار مسلسل‌وار (Pulsing):\nوحشتناک‌تر اینجاست: یو‌اس‌بی کیلر به یک شلیک راضی نمی‌شود! این مدار در هر ثانیه بین ۸ تا ۱۲ بار این شوک ۲۲۰ ولتی را شارژ و تخلیه می‌کند تا مطمئن شود حتی یک ترانزیستور سالم هم روی مادربرد زنده باقی نمانده است!",
-      "en": "⚡️\nThe Silent Weapon of the Physical Hacking World: The 'USB Killer'; The Silicon Gallows That Melts a System in 0.1 Seconds\nImagine sitting at your desk. On the floor or at the edge of the desk, you find a sleek, brand-new metal flash drive. You become curious:\n\"What's inside this? Photos? Company projects? Cryptocurrency?\"\nCuriosity overcomes you. You plug the flash drive into the USB port of your $3,000 laptop.\nYou wait for the familiar Windows sound (da-ding!) or for the antivirus to issue a warning... but no sound comes. No error appears on the screen. In just a fraction of a second:\nThe laptop screen instantly goes black, a tiny electrical \"tick\" sound is heard from beneath the keyboard, and that's it!\nYou press the power button... no response. You plug in the charger... even the charge LED doesn't light up. A faint burning smell rises. Your powerful laptop has been transformed, in exactly\n0.1 seconds,\ninto a piece of completely dead, useless aluminum and plastic!\nWelcome to the terrifying world of the\n\"USB Killer\";\na weapon not designed to infect,\nbut designed to destroy!\n🔥\nThis is not malware; it's a pocket electrical grenade!\nPeople's biggest mistake is thinking that all hacking attacks are of the \"software, virus, and ransomware\" variety. They think the strongest hackers write complex\nPython\nor Assembly code.\nHowever,\nthe USB Killer\nhas nothing to do with the operating system, Windows, Linux, or antivirus!\nIt doesn't want your password;\nIt is not looking to steal your photos or bank accounts;\nIt doesn't even execute\n1 byte of code!\nThis tool is\nphysical hardware assassination\n— a miniature electrical gallows in sheep's clothing!\n🩸\nAnatomy of the Silicon Massacre: How the Circuit Inside This Flash Drive Slaughters the System!\nWhen you open the plastic shell of a USB Killer with a scalpel, you see no memory chips. The essence of this device is a suicide power conversion circuit:\n[Laptop USB Port: 5V Power Supply]\n│\n▼\n[Ultra-fast DC-to-DC Inverter Circuit] ──\n▶️\nPumping electricity and converting 5V to -220V!\n│\n▼\n[Miniature Ceramic Capacitor Bank] ──\n▶️\nCondensing a horrific electrical charge\n│\n▼\n[Power MOSFET Switch] ──\n▶️\nDirectly firing 220V into the motherboard data lines\nThe Crime Scenario in Milliseconds:\nThe system charges its own executioner!\nYour laptop's USB port, in all good faith, outputs 5 volts of direct current to power up the flash drive. The malicious circuit of the USB Killer sucks this power and, like an ultra-powerful pump, compresses and converts its voltage to\nminus 220 to 240 volts,\nstoring it inside its capacitors.\nDeadly firing into the motherboard's thinnest veins:\nThe USB data lines (D+ and D−) in laptops are designed to pass digital zeros and ones with a maximum voltage of\n3.3 volts.\nThe MOSFET transistor inside the flash suddenly opens and fires the -220V shock like lightning into these delicate wires!\nExplosion of nanometer processor transistors (Dielectric Breakdown):\nIn modern laptops, these data lines connect directly to the main motherboard chipset (PCH) and the central processing unit (CPU) itself. The gate insulation of the multi-nanometer transistors in your Intel or AMD processor has a thickness of less than a few atoms and explodes under more than 6 volts. When 220 volts of direct current enters the CPU core, the silicon layers are instantly\npunctured, melted, and subjected to permanent short-circuiting!\nMachine-gun burst (Pulsing):\nEven more terrifying is that the USB Killer is not satisfied with a single shot! This circuit charges and discharges this 220V shock\n8 to 12 times per second\nto ensure that not even a single healthy transistor remains alive on the motherboard!",
-      "de": "⚡️\nDie stille Waffe der Welt des physischen Hackens: Der 'USB Killer'; Der Silizium-Galgen, der ein System in 0,1 Sekunden zum Schmelzen bringt\nStellen Sie sich vor, Sie sitzen an Ihrem Schreibtisch. Auf dem Boden oder am Rand des Tisches finden Sie einen schicken, brandneuen Metall-USB-Stick. Sie werden neugierig:\n„Was ist da drin? Fotos? Firmenprojekte? Kryptowährung?“\nDie Neugier siegt. Sie stecken den USB-Stick in den USB-Port Ihres 3.000-Dollar-Laptops.\nSie warten auf den vertrauten Windows-Ton (Da-Ding!) oder darauf, dass das Antivirenprogramm eine Warnung ausgibt... aber es kommt kein Ton. Es erscheint kein Fehler auf dem Bildschirm. In nur einem Bruchteil einer Sekunde:\nDer Laptop-Bildschirm wird sofort schwarz, ein winziges elektrisches „Klick“-Geräusch ist unter der Tastatur zu hören, und das war's!\nSie drücken den Einschaltknopf... keine Reaktion. Sie schließen das Ladegerät an... selbst die Lade-LED leuchtet nicht auf. Ein schwacher Brandgeruch steigt auf. Ihr leistungsstarker Laptop wurde in exakt\n0,1 Sekunden\nin ein Stück völlig totes, nutzloses Aluminium und Plastik verwandelt!\nWillkommen in der schrecklichen Welt des\n„USB Killers“;\neiner Waffe, die nicht entwickelt wurde, um zu infizieren,\nsondern um zu zerstören!\n🔥\nDies ist keine Schadsoftware; es ist eine elektrische Taschengranate!\nDer größte Fehler der Leute ist zu glauben, dass alle Hackerangriffe aus „Software, Viren und Ransomware“ bestehen. Sie denken, die stärksten Hacker schreiben komplexen\nPython-\noder Assembler-Code.\nAllerdings\nhat der USB Killer\nüberhaupt nichts mit dem Betriebssystem, Windows, Linux oder Antivirensoftware zu tun!\nEr will Ihr Passwort nicht;\nEr versucht nicht, Ihre Fotos oder Bankkonten zu stehlen;\nEr führt nicht einmal\n1 Byte Code\naus!\nDieses Werkzeug ist\nphysischer Hardware-Mord\n– ein miniatures elektrisches Schafott im Wolfspelz!\n🩸\nAnatomie des Silizium-Massakers: Wie die Schaltung in diesem USB-Stick das System ausschlachtet!\nWenn Sie das Plastikgehäuse eines USB Killers mit einem Skalpell öffnen, sehen Sie keine Speicherchips. Das Innere dieses Geräts ist eine suizidale Leistungswandlerschaltung:\n[Laptop-USB-Port: 5V Stromversorgung]\n│\n▼\n[Ultraschneller DC-DC-Inverter-Schaltkreis] ──\n▶️\nStrom pumpen und 5V in -220V umwandeln!\n│\n▼\n[Miniatur-Keramikkondensatorbank] ──\n▶️\nVerdichtung einer gewaltigen elektrischen Ladung\n│\n▼\n[Power-MOSFET-Schalter] ──\n▶️\nDirektes Schießen von 220V in die Datenleitungen des Motherboards\nDas Kriminalszenario in Millisekunden:\nDas System lädt seinen eigenen Henker auf!\nDer USB-Port Ihres Laptops liefert in bester Absicht 5 Volt Gleichstrom, um den USB-Stick mit Strom zu versorgen. Die bösartige Schaltung des USB Killers saugt diesen Strom auf und komprimiert und wandelt dessen Spannung wie eine ultraleistungsstarke Pumpe in\nminus 220 bis 240 Volt\num und speichert sie in seinen Kondensatoren.\nTödlicher Schuss in die dünnsten Adern des Motherboards:\nDie USB-Datenleitungen (D+ und D−) in Laptops sind dafür ausgelegt, digitale Nullen und Einsen mit einer Maximalspannung von\n3,3 Volt\nzu übertragen. Der MOSFET-Transistor im Inneren des USB-Sticks öffnet sich plötzlich und feuert den -220V-Schock wie einen Blitz in diese empfindlichen Drähte!\nExplosion der Nanometer-Prozessortransistoren (Dielektrikum-Durchschlag):\nDiese Datenleitungen in modernen Laptops sind direkt mit dem Haupt-Motherboard-Chipsatz (PCH) und der Zentralverarbeitungseinheit (CPU) selbst verbunden. Die Gatisolierung der Multinanometer-Transistoren Ihres Intel- oder AMD-Prozessors ist dünner als ein paar Atome und explodiert bei mehr als 6 Volt. Wenn 220 Volt Gleichstrom in den CPU-Kern fließen, werden die Siliziumschichten sofort\ndurchlöchert, geschmolzen und erleiden einen permanenten Kurzschluss!\nMaschinengewehrsalbe (Pulsing):\nNoch schrecklicher ist: Der USB Killer gibt sich nicht mit einem einzigen Schuss zufrieden! Dieser Schaltkreis lädt diesen 220V-Schock auf und entlädt ihn\n8 bis 12 Mal pro Sekunde,\num sicherzustellen, dass nicht einmal ein einziger heiler Transistor auf dem Motherboard überlebt!",
-      "es": "⚡️\nEl arma silenciosa del mundo del hacking físico: El 'USB Killer'; La horca de silicio que funde un sistema en 0.1 segundos\nImagina que estás sentado en tu escritorio. En el suelo o en el borde del escritorio, encuentras una memoria USB metálica, elegante y nueva. Te da curiosidad:\n\"¿Qué hay dentro de esto? ¿Fotos? ¿Proyectos de la empresa? ¿Criptomonedas?\"\nLa curiosidad te vence. Conectas la memoria USB al puerto USB de tu ordenador portátil de 3,000 dólares.\nEsperas a que suene el familiar sonido de Windows (¡tan-tán!) o a que el antivirus emita una advertencia... pero no se oye ningún sonido. No aparece ningún error en la pantalla. En solo una fracción de segundo:\nLa pantalla del portátil se vuelve negra al instante, se escucha un pequeño sonido eléctrico de \"clic\" debajo del teclado, ¡y eso es todo!\nPresionas el botón de encendido... no hay respuesta. Conectas el cargador... ni siquiera se enciende el LED de carga. Se levanta un leve olor a quemado. ¡Tu potente portátil se ha transformado, exactamente en\n0.1 segundos,\nen un trozo de aluminio y plástico completamente muerto e inútil!\nBienvenido al aterrador mundo del\n\"USB Killer\";\n¡un arma que no viene a infectar,\nviene a destruir!\n🔥\nEsto no es malware; ¡es una granada eléctrica de bolsillo!\nEl mayor error de la gente es pensar que todos los ataques de piratería informática son del tipo \"software, virus y ransomware\". Piensan que los hackers más fuertes escriben código complejo de\nPython\no ensamblador.\nSin embargo,\n¡el USB Killer\nno tiene nada que ver con el sistema operativo, Windows, Linux o el antivirus!\nNo quiere tu contraseña;\nNo busca robar tus fotos o cuentas bancarias;\n¡Ni siquiera ejecuta\n1 byte de código!\nEsta herramienta es\nasesinato físico de hardware\n— ¡una horca eléctrica en miniatura con piel de cordero!\n🩸\nAnatomía de la masacre de silicio: ¡Cómo el circuito dentro de este USB masacra el sistema!\nCuando abres la carcasa de plástico de un USB Killer con un bisturí, no ves ningún chip de memoria. La esencia de este dispositivo es un circuito suicida de conversión de energía:\n[Puerto USB del portátil: fuente de alimentación de 5V]\n│\n▼\n[Circuito inversor DC-to-DC ultra rápido] ──\n▶️\n¡Bombeando electricidad y convirtiendo 5V a -220V!\n│\n▼\n[Banco de condensadores cerámicos en miniatura] ──\n▶️\nCondensando una carga eléctrica horrible\n│\n▼\n[Interruptor MOSFET de potencia] ──\n▶️\nDisparando 220V directamente a las líneas de datos de la placa base\nEl escenario del crimen en milisegundos:\n¡El sistema carga a su propio verdugo!\nEl puerto USB de tu portátil, con total buena fe, emite 5 voltios de corriente continua para encender la memoria USB. El circuito malicioso del USB Killer absorbe esta energía y, como una bomba ultrapoderosa, comprime y convierte su voltaje a\nmenos 220 a 240 voltios,\nguardándolo dentro de sus condensadores.\nDisparo mortal a las venas más delgadas de la placa base:\nLas líneas de datos USB (D+ y D−) en los portátiles están diseñadas para dejar pasar ceros y unos digitales con un voltaje máximo de\n3.3 voltios.\n¡El transistor MOSFET dentro de la memoria se abre de repente y dispara el choque de -220V como un rayo a estos delicados cables!\nExplosión de los transistores nanométricos del procesador (Ruptura dieléctrica):\nEstas líneas de datos en los portátiles modernos están conectadas directamente al chipset principal de la placa base (PCH) y a la propia unidad central de procesamiento (CPU). El aislamiento de compuerta de los transistores multi-nanométricos de tu procesador Intel o AMD tiene un grosor inferior a unos pocos átomos y explota con más de 6 voltios. Cuando entran 220 voltios directos en el núcleo de la CPU, las capas de silicio se\nperforan, se funden y sufren un cortocircuito eterno al instante!\nRáfaga de ametralladora (Pulsing):\nLo más aterrador es que ¡el USB Killer no se conforma con un solo disparo! Este circuito carga y descarga este choque de 220V\nentre 8 y 12 veces por segundo\npara asegurarse de que ni siquiera un solo transistor sano permanezca vivo en la placa base."
+      "fa": "در معماری امنیت سازمانی، اغلب تمرکز روی فایروال، آنتی‌ویروس و ایزوله‌سازی نرم‌افزاری است؛ اما پورت‌های در دسترس فیزیکی مانند USB یک سطح ریسک مستقل الکتریکی ایجاد می‌کنند که لایه‌های نرم‌افزاری قادر به مهار آن نیستند.\n\n۱. ماهیت فنی تهدید نوسان ولتاژ USB:\nتجهیزات مخرب افزایش‌دهنده ولتاژ (معروف به USB Surge / Killer Devices) بدون اجرای هیچ کدی روی سیستم‌عامل، انرژی خط ۵ ولت پورت را جمع‌آوری کرده و در قالب پالس ولتاژ بالا روی خطوط داده تخلیه می‌کنند. نتیجه می‌تواند آسیب دائمی به کنترلر USB یا مادربرد باشد و دسترسی به تجهیزات حساس را قطع کند.\n\n۲. چرا کنترل‌های نرم‌افزاری کافی نیستند:\nآنتی‌ویروس، سیاست‌های سیستم‌عامل یا مسدودسازی درایور تنها پس از بوت و خوانده‌شدن سیگنال منطقی عمل می‌کنند؛ اما یک شوک الکتریکی در کسری از میلی‌ثانیه و قبل از هرگونه پردازش نرم‌افزاری رخ می‌دهد.\n\n۳. کنترل‌های دفاعی پیشنهادی برای مهندسان و سازمان‌ها:\n• حفاظت سطح مدار (Hardware Layer): استفاده از دیودهای TVS با پاسخ سریع، فیوزهای بازنشانی‌پذیر (Polyfuse)، مدارهای حفاظت ESD/OVP و ایزولاسیون گالوانیک روی کنترلرهای صنعتی و کیوسک‌ها.\n• سیاست‌های فیزیکی و عملیاتی (Physical Controls): پورت‌بلاکرهای فیزیکی روی سیستم‌های عمومی و سرورها، مسدودسازی پورت‌های غیرضروری در رک‌های دیتاسنتر و آموزش تیم برای عدم اتصال تجهیزات ناشناس.\n• تفکیک برق و داده (Operational Hygiene): استفاده از آداپتورهای شارژ معتبر یا مبدل‌های USB Data Blocker در سفر و محیط‌های مشترک.",
+      "en": "Enterprise security programs rightly invest heavily in firewalls, EDR, and software isolation—yet physically accessible USB ports introduce a separate electrical risk surface that software controls alone cannot contain.\n\n1. Anatomy of USB Electrical Surge Threats:\nSo-called USB surge devices operate entirely below the operating system layer. Without executing a single line of code, they harvest charge from the 5V supply rail and discharge high-voltage pulses onto data lines, potentially causing permanent damage to USB controllers, host ports, or motherboards and resulting in hardware downtime.\n\n2. Why Software Defenses Cannot Mitigate Electrical Events:\nAntivirus software, OS permission models, and driver allowlists operate only after valid digital signaling begins. Electrical overvoltage transients occur in microseconds before firmware or operating-system logic can intervene.\n\n3. Practical Defensive Architecture & Controls:\n• Circuit-Level Protection (Hardware): Fast-clamping TVS diodes, resettable polyfuses, dedicated ESD/OVP protection ICs, and galvanic isolation on industrial controllers, kiosks, and exposed workstations.\n• Physical & Facility Controls: Mechanical USB port locks on shared terminals and server racks, strict visitor access policies for critical infrastructure rooms, and clear incident procedures prohibiting unknown peripherals.\n• Operational Hygiene: Using trusted power adapters or hardware USB charge-only adapters (data blockers) when charging in public or shared environments.",
+      "de": "Unternehmenssicherheit konzentriert sich zu Recht stark auf Firewalls, EDR und Software-Isolierung. Frei zugängliche USB-Ports erzeugen jedoch eine eigenständige elektrische Risikofläche, die reine Softwaremaßnahmen nicht abfangen können.\n\n1. Technische Einordnung von USB-Überspannungsrisiken:\nSogenannte USB-Surge-Geräte wirken vollständig unterhalb der Betriebssystemebene. Ohne Programmcode auszuführen, speichern sie Energie aus der 5-Volt-Versorgung und entladen kurzzeitige Spannungsimpulse auf die Datenleitungen – mit dem Risiko dauerhafter Schäden an Controllern oder Mainboards und entsprechenden Ausfallzeiten.\n\n2. Grenzen softwarebasierter Abwehr:\nVirenschutz, Berechtigungskonzepte und Treiber-Richtlinien greifen erst bei regulärer digitaler Kommunikation. Elektrische Überspannungsspitzen wirken jedoch in Mikrosekunden, bevor Firmware oder Betriebssystem eingreifen können.\n\n3. Empfohlene defensive Schutzmaßnahmen:\n• Schaltungsebene (Hardware): Schnelle TVS-Dioden, rückstellende Sicherungen (Polyfuse), ESD-/OVP-Schutzbausteine sowie galvanische Trennung bei Kiosken, Industrieanlagen und exponierten Arbeitsplätzen.\n• Physische Kontrollen: Mechanische USB-Port-Locks an öffentlichen Terminals und Serverschränken, strikte Zutrittsregeln für Technikräume sowie Richtlinien gegen unbekannte Peripheriegeräte.\n• Betriebliche Hygiene: Vertrauenswürdige Netzteile und USB-Data-Blocker in öffentlichen oder geteilten Umgebungen.",
+      "es": "La seguridad corporativa invierte con razón en firewalls, EDR y aislamiento de software; sin embargo, los puertos USB accesibles físicamente introducen una superficie de riesgo eléctrico independiente que el software por sí solo no puede contener.\n\n1. Naturaleza Técnica de las Sobretensiones USB:\nLos dispositivos de descarga USB actúan completamente por debajo del sistema operativo. Sin ejecutar código, acumulan carga desde la línea de 5V y liberan pulsos de alto voltaje hacia las líneas de datos, pudiendo dañar controladores USB o placas base y provocar interrupciones operativas.\n\n2. Por qué los Controles de Software no Bastan:\nAntivirus, permisos del sistema operativo y listas blancas de controladores intervienen únicamente tras iniciar comunicación digital válida. Los transitorios eléctricos ocurren en microsegundos, antes de que el firmware pueda reaccionar.\n\n3. Arquitectura Defensiva Recomendada:\n• Protección de Circuito (Hardware): diodos TVS de respuesta rápida, fusibles rearmables (polyfuse), circuitos ESD/OVP y aislamiento galvánico en terminales públicos, entornos industriales y equipos expuestos.\n• Controles Físicos: bloqueadores mecánicos de puertos USB en quioscos y racks de servidores, acceso restringido a salas críticas y políticas claras frente a periféricos desconocidos.\n• Higiene Operativa: uso de cargadores de confianza y adaptadores solo de energía (data blockers) al cargar dispositivos en espacios compartidos."
     },
     "tags": {
       "fa": [
-        "سیستم",
-        "معماری سیستم و زیرساخت",
-        "سخت‌افزار",
-        "کد",
-        "نرم‌افزار"
+        "امنیت فیزیکی",
+        "حفاظت USB",
+        "طراحی سخت‌افزار",
+        "دفاع در عمق",
+        "مدل‌سازی تهدید"
       ],
       "en": [
-        "system",
-        "system architecture and infrastructure",
-        "hardware",
-        "code",
-        "software"
+        "Physical Security",
+        "USB Protection",
+        "Hardware Defense",
+        "Defense in Depth",
+        "Endpoint Hardening"
       ],
       "de": [
-        "System",
-        "Systemarchitektur und Infrastruktur",
-        "Hardware",
-        "Code",
-        "Software"
+        "Physische Sicherheit",
+        "USB-Schutz",
+        "Hardware-Abwehr",
+        "Defense in Depth",
+        "Endgerätesicherheit"
       ],
       "es": [
-        "sistema",
-        "arquitectura de sistemas e infraestructura",
-        "hardware",
-        "código",
-        "software"
+        "Seguridad Física",
+        "Protección USB",
+        "Defensa Hardware",
+        "Defensa en Profundidad",
+        "Protección de Endpoints"
       ]
     },
     "photos": {
@@ -2442,7 +2462,7 @@ window.MONOGRAPHS_DATA = [
   {
     "id": 3668,
     "date": "2026-09-20T16:14:18+00:00",
-    "word_count": 53,
+    "word_count": 210,
     "views": "38",
     "shares": 12,
     "category": {
@@ -2452,41 +2472,45 @@ window.MONOGRAPHS_DATA = [
       "es": "Inteligencia Artificial y Modelos de Lenguaje"
     },
     "title": {
-      "fa": "خط تولید نرم‌افزار و کارخانه خودمختار کدنویسی هوش مصنوعی",
-      "en": "Software Product Line and Autonomous AI Coding Factory",
-      "de": "Software-Produktlinie und autonome KI-Programmierfabrik",
-      "es": "Línea de Productos de Software y Fábrica de Programación Autónoma de IA"
+      "fa": "معماری لایه‌ای کارخانه نرم‌افزار خودکار و زیرساخت سرویس‌های هوش مصنوعی",
+      "en": "Layered Autonomous Software Factory & Distributed AI Service Infrastructure",
+      "de": "Geschichtete Architektur einer autonomen Software-Fabrik und KI-Infrastruktur",
+      "es": "Arquitectura en Capas de Fábrica de Software Autónoma e Infraestructura IA"
     },
     "full_text": {
-      "fa": "زیرساخت هوش مصنوعی ایی تکنولوژی که ساختم خودم تا این درصد ها با صفر ثانیه وقت گرفتن کل این درصدش اتوماتیک از کل پروژه ساخته میشه و بقیه اش معمولا زیاد طول نمیکشه تموم بشه 100% اون پروژه\n\nپروژه میتونه هرچیزی باشه\nکل زیرساختش اتومات میشه\n\nحتی میتونم درصدش رو خیلی ببرم بالاتر",
-      "en": "The artificial intelligence infrastructure, the technology that I built myself, up to these percentages takes zero seconds to execute; the entirety of this percentage is automatically generated from the entire project, and the rest usually does not take long to finish 100% of that project.\n\nThe project can be anything.\nIts entire infrastructure becomes automated.\n\nI can even push that percentage much higher.",
-      "de": "Die Infrastruktur für künstliche Intelligenz, die Technologie, die ich selbst gebaut habe, benötigt bis zu diesen Prozentsätzen null Sekunden Zeit; dieser gesamte Prozentsatz wird automatisch aus dem gesamten Projekt erstellt, und der Rest dauert normalerweise nicht lange, um 100 % dieses Projekts abzuschließen.\n\nDas Projekt kann alles sein.\nDie gesamte Infrastruktur wird automatisiert.\n\nIch kann diesen Prozentsatz sogar noch viel weiter nach oben treiben.",
-      "es": "La infraestructura de inteligencia artificial, la tecnología que construí yo mismo, hasta estos porcentajes toma cero segundos de tiempo; la totalidad de este porcentaje se crea automáticamente a partir de todo el proyecto, y el resto por lo general no toma mucho tiempo en terminar el 100% de ese proyecto.\n\nEl proyecto puede ser cualquier cosa.\nToda su infraestructura se automatiza.\n\nIncluso puedo elevar ese porcentaje mucho más."
+      "fa": "برای کاهش کارهای تکراری در راه‌اندازی پروژه‌های نرم‌افزاری، اتوماسیون واقعی بر پایه «صفر ثانیه معجزه» بنا نمی‌شود؛ بلکه از ترکیب قالب‌های استاندارد، مرزهای امنیتی قطعی، صف‌های ناهمزمان و چرخه‌های تست و پایش شکل می‌گیرد. جدول معماری این مونوگراف پنج لایه اصلی این زیرساخت را نمایش می‌دهد:\n\n۱. درگاه ورودی و امنیت (Ingress & Security Gateway): استفاده از YARP به همراه محدودسازی نرخ (Token-Bucket Rate Limiter) و احراز هویت رمزنگاری‌شده Fail-Closed (مثل JWT/BFF) تا ترافیک قبل از ورود به سرویس‌های داخلی شکل‌دهی و کنترل شود.\n\n۲. هسته میکروسرویس‌ها (.NET 10 Clean Architecture): جداسازی منطق دامنه با MediatR و اعتبارسنجی ورودی‌ها با FluentValidation برای ایزوله‌سازی خطا و نگهداری‌پذیری مستقل هر ماژول.\n\n۳. صف پیام و کش پرسرعت (RabbitMQ + Redis): انتقال رویدادهای ناهمزمان از طریق Topic Exchanges برای کاهش وابستگی زمانی سرویس‌ها و کاهش تاخیر خواندن‌های پرتکرار با کش Redis.\n\n۴. لایه داده رابطه‌ای و برداری (SQL Server + Qdrant): نگهداری تراکنش‌های ACID و داده‌های ساختاریافته در SQL Server در کنار بازیابی معنایی سریع (RAG) در پایگاه داده برداری Qdrant.\n\n۵. پایش فعال و بازیابی (Watchdog & Health Checks): بررسی دوره‌ای سلامت واقعی سرویس‌ها و راه‌اندازی مجدد کنترل‌شده کانتینرهای معیوب بدون پنهان کردن خطا در لاگ‌ها. زمان نهایی تحویل هر پروژه همچنان به بازبینی انسانی، تست واقعی و پیچیدگی دامنه وابسته است.",
+      "en": "Reducing repetitive setup work across software projects never comes from magic zero-second generation. It comes from combining repeatable service templates, strict security boundaries, asynchronous messaging, and continuous health verification. The accompanying diagram maps this reference infrastructure across five layers:\n\n1. Ingress & Security Gateway: YARP reverse proxy paired with token-bucket rate limiting and fail-closed authentication (e.g., JWT/BFF), shaping and isolating traffic before it reaches internal services.\n\n2. Microservices Core (.NET 10 Clean Architecture): Domain isolation using structured handlers (MediatR) and boundary input validation (FluentValidation) so business rules stay decoupled and testable.\n\n3. Messaging & Fast Cache (RabbitMQ + Redis): Topic-exchange event distribution for asynchronous workflows paired with low-latency Redis caching for hot read paths.\n\n4. Relational & Vector Persistence (SQL Server + Qdrant): ACID-compliant transactional state in SQL Server complemented by semantic retrieval (HNSW RAG) inside Qdrant.\n\n5. Health Watchdog & Recovery: Active readiness probes and bounded restart loops detect failing containers early without masking root causes in silent logs. End-to-end delivery still relies on explicit domain design, automated verification, and accountable human review.",
+      "de": "Weniger Routineaufwand beim Projektstart entsteht nicht durch unrealistische Null-Sekunden-Versprechen, sondern durch wiederholbare Vorlagen, klare Sicherheitsgrenzen, asynchrone Warteschlangen und laufende Gesundheitsprüfungen. Das Diagramm gliedert diese Referenzinfrastruktur in fünf Schichten:\n\n1. Ingress- & Sicherheits-Gateway: YARP-Reverse-Proxy mit Token-Bucket-Rate-Limiting und Fail-Closed-Authentifizierung (z. B. JWT/BFF) zum Schutz interner Dienste.\n\n2. Mikroservice-Kern (.NET 10 Clean Architecture): Saubere Domänentrennung mit MediatR und strikter Eingabevalidierung (FluentValidation) für testbare Geschäftslogik.\n\n3. Messaging & Cache (RabbitMQ + Redis): Asynchrone Entkopplung über Topic-Exchanges kombiniert mit schnellem Redis-Caching für häufige Lesezugriffe.\n\n4. Relationale & Vektor-Datenbank (SQL Server + Qdrant): ACID-konforme Transaktionen in SQL Server ergänzt durch semantische RAG-Suche in Qdrant.\n\n5. Health-Watchdog & Wiederherstellung: Aktive Prüfungen und kontrollierte Neustarts erkennen Störungen frühzeitig, ohne Ursachen zu verschleiern. Fachdesign, Tests und menschliches Review bleiben fester Bestandteil jeder Auslieferung.",
+      "es": "Reducir el trabajo repetitivo al iniciar nuevos proyectos no surge de promesas mágicas de cero segundos, sino de plantillas reproducibles, fronteras de seguridad estrictas, mensajería asíncrona y verificación continua. El diagrama organiza esta infraestructura de referencia en cinco capas:\n\n1. Pasarela de Entrada y Seguridad: proxy inverso YARP junto a limitación de tasa token-bucket y autenticación fail-closed (JWT/BFF) para aislar los servicios internos.\n\n2. Núcleo de Microservicios (.NET 10 Clean Architecture): aislamiento de dominio mediante MediatR y validación en frontera con FluentValidation para lógica desacoplada y verificable.\n\n3. Mensajería y Caché Rápida (RabbitMQ + Redis): intercambio asíncrono por topic exchanges complementado con caché Redis de baja latencia para lecturas frecuentes.\n\n4. Persistencia Relacional y Vectorial (SQL Server + Qdrant): transacciones ACID en SQL Server junto a recuperación semántica RAG sobre Qdrant.\n\n5. Supervisión y Recuperación: comprobaciones activas de salud y reinicios controlados detectan fallos temprano sin ocultar la causa raíz. La entrega final sigue apoyándose en diseño explícito, pruebas automatizadas y revisión humana."
     },
     "tags": {
       "fa": [
-        "هوش مصنوعی",
-        "هوش مصنوعی و مدل‌های زبانی",
-        "تکنولوژی",
-        "زیرساخت"
+        "معماری میکروسرویس",
+        "YARP Gateway",
+        "Qdrant RAG",
+        "RabbitMQ",
+        "خودترمیمی"
       ],
       "en": [
-        "Artificial Intelligence",
-        "Artificial Intelligence and Language Models",
-        "Technology",
-        "Infrastructure"
+        "Microservices",
+        "YARP Gateway",
+        "Qdrant RAG",
+        "RabbitMQ",
+        "Self-Healing"
       ],
       "de": [
-        "Künstliche Intelligenz",
-        "Künstliche Intelligenz und Sprachmodelle",
-        "Technologie",
-        "Infrastruktur"
+        "Mikroservices",
+        "YARP Gateway",
+        "Qdrant RAG",
+        "RabbitMQ",
+        "Self-Healing"
       ],
       "es": [
-        "Inteligencia Artificial",
-        "Inteligencia Artificial y Modelos de Lenguaje",
-        "Tecnología",
-        "Infraestructura"
+        "Microservicios",
+        "YARP Gateway",
+        "Qdrant RAG",
+        "RabbitMQ",
+        "Autorreparación"
       ]
     },
     "photos": {
@@ -2621,7 +2645,7 @@ window.MONOGRAPHS_DATA = [
   {
     "id": 3617,
     "date": "2026-09-16T16:41:01+00:00",
-    "word_count": 49,
+    "word_count": 194,
     "views": "19",
     "shares": 12,
     "category": {
@@ -2631,40 +2655,45 @@ window.MONOGRAPHS_DATA = [
       "es": "Filosofía de la Inteligencia y Ciencia"
     },
     "title": {
-      "fa": "ریشه‌شناسی ذهن مهندسی؛ تفاوت ساختاری معمار سیستم با برنامه‌نویس خطی",
-      "en": "Etymology of the Engineering Mind; The Structural Difference Between a Systems Architect and a Linear Programmer",
-      "de": "Etymologie des Ingenieurdenkens; Der strukturelle Unterschied zwischen einem Systemarchitekten und einem linearen Programmierer",
-      "es": "Etimología de la Mente de Ingeniería; La Diferencia Estructural Entre un Arquitecto de Sistemas y un Programador Lineal"
+      "fa": "طبقه‌بندی ذهن مهندسی: تفاوت ساختاری معمار سیستم با برنامه‌نویس تک‌بُعدی",
+      "en": "Engineering Mind Taxonomy: Systems Architect vs. Single-Focus Developer",
+      "de": "Taxonomie des Engineering-Denkens: Systemarchitekt vs. Einzelfokus-Entwickler",
+      "es": "Taxonomía de la Mente Ingeniera: Arquitecto de Sistemas vs. Desarrollador de Enfoque Único"
     },
     "full_text": {
-      "fa": "💠\nبرای اینکه بدانید ساختار ذهن تون بیشتر به کدوم علم ها میخوره میتونید تمرکز کنید روی هرکدوم اینجا مخصوصا تمرکز روی ذهن های (غیرخطی) هست\n❗️\nباید آن‌ها را به شاخه‌های مادری‌شان در هندسه، جبر، آمار/احتمال، حسابان و منطق پیوند زد. تفاوت اصلی در این است که مغز…",
-      "en": "💠\nTo find out which sciences your mind's structure is best suited for, you can focus on each of them here, with a special focus on (non-linear) minds.\n❗️\nThey must be linked to their parent branches in geometry, algebra, statistics/probability, calculus, and logic. The main difference is that the brain...",
-      "de": "💠\nUm herauszufinden, für welche Wissenschaften die Struktur Ihres Verstandes am besten geeignet ist, können Sie sich hier auf jede einzelne konzentrieren, wobei der Schwerpunkt insbesondere auf (nicht-linearen) Denkweisen liegt.\n❗️\nSie müssen mit ihren Ursprungsdisziplinen in Geometrie, Algebra, Statistik/Wahrscheinlichkeitsrechnung, Analysis und Logik verknüpft werden. Der Hauptunterschied besteht darin, dass das Gehirn...",
-      "es": "💠\nPara descubrir a qué ciencias se adapta mejor la estructura de su mente, puede centrarse en cada una de ellas aquí, con especial atención en las mentes (no lineales).\n❗️\nDeben vincularse a sus ramas principales en geometría, álgebra, estadística/probabilidad, cálculo y lógica. La principal diferencia es que el cerebro..."
+      "fa": "در پروژه‌های نرم‌افزاری واقعی، تفاوت بین پیاده‌سازی یک ویژگی منفرد و معماری یک سیستم پایدار را می‌توان در چهار بُعد عملی و قابل مشاهده ارزیابی کرد:\n\n۱. رویکرد به کد و طراحی:\nنگاه خطی معمولاً به دنبال حفظ سینتکس فریم‌ورک یا کپی سریع توابع بدون توجه به چرخه حیات حافظه است. در مقابل، رویکرد سیستمی از مرزهای دامنه (Domain-Driven Design)، تخصیص کنترل‌شده حافظه (مثل Zero-Allocation در حلقه‌های حساس) و نگهداری‌پذیری چندساله آغاز می‌کند.\n\n۲. مدیریت خطا و شکست:\nپنهان کردن خطا با بلوک‌های `catch` خالی و بازگشت مقادیر ظاهراً موفق، منشأ اصلی باگ‌های خاموش است. معماری دفاعی بر اصل Fail-Closed استوار است: خطای واضح، تله‌متری ساختاریافته، ثبت علت ریشه‌ای و دروازه‌های اعتبارسنجی قطعی.\n\n۳. درک رانتایم و سخت‌افزار:\nبه‌جای برخورد با محیط اجرا به شکل یک جعبه سیاه، مهندسی سیستم به سلسله‌مراتب کش CPU، چیدمان داده در حافظه، رفتار Garbage Collector، پهنای باند و هزینه‌های همزمانی توجه مستقیم دارد.\n\n۴. نحوه تعامل با هوش مصنوعی:\nنه ترس از ابزارهای AI و نه کپی‌پیست بی‌بررسی خروجی آن‌ها پاسخ حرفه‌ای نیست. معمار سیستم از AI به‌عنوان شتاب‌دهنده سریع تولید استفاده می‌کند، اما خروجی را از فیلتر تست‌های خودکار، کامپایل سخت‌گیرانه و بازبینی شواهد زنده عبور می‌دهد.",
+      "en": "In production software engineering, the practical gap between implementing an isolated task and architecting a durable system shows up clearly across four observable dimensions:\n\n1. Code & Design Approach:\nA narrow, single-focus workflow emphasizes framework syntax memorization and fast snippet pasting without tracking memory or lifecycle costs. A systems-oriented approach starts from domain boundaries (DDD), explicit allocation discipline in hot paths, and long-term maintainability.\n\n2. Error & Failure Handling:\nSwallowing exceptions inside empty catch blocks or returning optimistic defaults creates silent production corruption. Defensive architecture enforces fail-closed behavior: explicit errors, structured telemetry, root-cause logging, and deterministic validation gates.\n\n3. Runtime & Hardware Sympathy:\nRather than treating runtimes as opaque black boxes, systems engineering accounts for CPU cache hierarchies, memory layouts, garbage-collection pauses, vectorization (SIMD), and I/O contention.\n\n4. Working Model with AI Tools:\nNeither resisting AI tooling nor pasting unverified generated code scales safely. A disciplined engineer uses AI for rapid exploration and implementation speed while gating every artifact through strict compilation, automated tests, and real runtime verification.",
+      "de": "In produktiven Softwareprojekten zeigt sich der praktische Unterschied zwischen isolierter Aufgabenbearbeitung und robuster Systemarchitektur in vier klar beobachtbaren Dimensionen:\n\n1. Code- und Designansatz:\nEin enger Einzelfokus setzt auf Syntax-Auswendiglernen und schnelles Einfügen einzelner Funktionen ohne Speicherbewusstsein. Systemarchitektur beginnt bei Domänengrenzen (DDD), bewusster Speicherverwaltung in kritischen Pfaden und langfristiger Wartbarkeit.\n\n2. Fehler- und Ausfallbehandlung:\nVerschluckte Exceptions in leeren Catch-Blöcken erzeugen stille Datenfehler. Defensive Architektur arbeitet nach dem Fail-Closed-Prinzip: eindeutige Fehler, strukturierte Telemetrie, Ursachenprotokollierung und deterministische Prüfgates.\n\n3. Verständnis für Runtime und Hardware:\nStatt die Laufzeitumgebung als Blackbox zu behandeln, berücksichtigt System-Engineering CPU-Caches, Datenlayouts, Garbage-Collection-Pausen, SIMD-Vektorisierung und I/O-Engpässe.\n\n4. Zusammenarbeit mit KI-Werkzeugen:\nWeder Ablehnung noch ungeprüftes Kopieren von KI-Code ist tragfähig. Disziplinierte Entwickler nutzen KI als Beschleuniger und sichern jedes Ergebnis durch strenge Kompilierung, automatisierte Tests und reale Laufzeitprüfung ab.",
+      "es": "En proyectos de software reales, la diferencia práctica entre resolver tareas aisladas y diseñar sistemas duraderos se observa con claridad en cuatro dimensiones:\n\n1. Enfoque de Código y Diseño:\nUn enfoque estrecho prioriza memorizar sintaxis y pegar fragmentos sin controlar su ciclo de memoria. La arquitectura de sistemas parte de límites de dominio (DDD), control de asignaciones en rutas críticas y mantenibilidad sostenida.\n\n2. Gestión de Errores y Fallos:\nOcultar excepciones en bloques catch vacíos o devolver éxitos falsos genera corrupción silenciosa. La arquitectura defensiva aplica fail-closed: errores explícitos, telemetría estructurada y puertas de validación deterministas.\n\n3. Conciencia del Runtime y del Hardware:\nEn lugar de tratar el entorno de ejecución como caja negra, la ingeniería de sistemas considera jerarquías de caché CPU, disposición de datos, pausas de GC, vectorización SIMD y contención de E/S.\n\n4. Interacción con Herramientas de IA:\nNi rechazar la IA ni copiar fragmentos sin revisar resulta seguro. Un ingeniero disciplinado usa la IA como acelerador y somete cada salida a compilación estricta, pruebas automatizadas y verificación real en ejecución."
     },
     "tags": {
       "fa": [
-        "فلسفه هوش، نبوغ و علوم",
-        "کد",
-        "منطق"
+        "معماری سیستم",
+        "مدیریت خطا",
+        "عملکرد رانتایم",
+        "تاییدپذیری",
+        "مهندسی نرم‌افزار"
       ],
       "en": [
-        "Intelligence Philosophy",
-        "Genius and Sciences",
-        "Code",
-        "Logic"
+        "Systems Architecture",
+        "Failure Handling",
+        "Runtime Sympathy",
+        "Verification Gates",
+        "Engineering Taxonomy"
       ],
       "de": [
-        "Intelligenzphilosophie",
-        "Genie und Wissenschaften",
-        "Code",
-        "Logik"
+        "Systemarchitektur",
+        "Fehlerbehandlung",
+        "Runtime-Verständnis",
+        "Verifikation",
+        "Engineering-Taxonomie"
       ],
       "es": [
-        "Filosofía de la Inteligencia",
-        "Genio y Ciencias",
-        "Código",
-        "Lógica"
+        "Arquitectura de Sistemas",
+        "Gestión de Fallos",
+        "Comprensión del Runtime",
+        "Verificación",
+        "Taxonomía de Ingeniería"
       ]
     },
     "photos": {
@@ -3087,7 +3116,7 @@ window.MONOGRAPHS_DATA = [
   {
     "id": 3556,
     "date": "2026-09-13T20:19:58+00:00",
-    "word_count": 143,
+    "word_count": 236,
     "views": "22",
     "shares": 12,
     "category": {
@@ -3097,45 +3126,45 @@ window.MONOGRAPHS_DATA = [
       "es": "Hardware, IA en el Borde y Gráficos"
     },
     "title": {
-      "fa": "پایپ‌لاین بلادرنگ چندحالته هوش مصنوعی با تاخیر زیر ۷۵۰ میلی‌ثانیه",
-      "en": "Real-Time Multi-Modal AI Pipeline with Sub-750ms Latency",
-      "de": "Echtzeit-multimodale KI-Pipeline mit einer Latenz von unter 750 ms",
-      "es": "Tubería de IA multimodal en tiempo real con latencia inferior a 750 ms"
+      "fa": "پایپ‌لاین بلادرنگ چندحالته هوش مصنوعی با بودجه تاخیر زیر ۷۵۰ میلی‌ثانیه",
+      "en": "Real-Time Multimodal AI Pipeline: Deterministic Sub-750ms Latency Budgeting",
+      "de": "Multimodale Echtzeit-KI-Pipeline: Deterministisches Latenzbudget unter 750 ms",
+      "es": "Pipeline Multimodal de IA en Tiempo Real: Presupuesto Determinista <750 ms"
     },
     "full_text": {
-      "fa": "تایپ کد (تمامی کار ها با کد است از تمام رشته ها) و کارهای دیجیتالی توی همه رشته های دنیا هست (علوم انسانی و مهندسی و پزشکی و هنر و غیره) بخش اول نرم افزار هست\n\nبخش دوم کارهای فیزیکی استاندارد و اولیه هست که بخش اول سخت افزار هست\n\nبخش سوم کار های فیزیکی در پیچیده ترین سطح جهان\n(جراحی و جوشکاری و انواع حرکات رباتیک و همه چی)\n\nتمامی این ها گرفته میشه\n\nفیلسوف و معمار و مهندس سیستم های جهان هستی\nتا وقتی که جنین انسان و خون و رگ و انواع ویتامین و بدن انسان هست\nخواهد بود.\n\nو هوش انسان بیشتر خواهد شد\n\nکارهایی رو که هوش مصنوعی قوی ترین شکل لایه هارو انجام میداده و داده است نیازمند هوش کمتری بوده است که انجام داده است.\n\nو کارها و مهندسی و فلسفه انسانی نیازمند هوش بیشتری است",
-      "en": "Typing code (all work is done with code across all disciplines) and digital tasks exist in all fields of the world (humanities, engineering, medicine, art, etc.); the first part is software.\n\nThe second part consists of standard and primary physical tasks, which is the first part of hardware.\n\nThe third part involves physical tasks at the most complex level in the world (surgery, welding, all types of robotic movements, and everything).\n\nAll of these are being taken over.\n\nThe philosopher, architect, and engineer of the systems of the universe will exist as long as the human fetus, blood, veins, various vitamins, and the human body exist.\n\nAnd human intelligence will increase.\n\nThe tasks that artificial intelligence has performed and continues to perform in the strongest form of layers required less intelligence to execute.\n\nAnd human tasks, engineering, and philosophy require more intelligence.",
-      "de": "Das Tippen von Code (alle Arbeiten erfolgen mit Code in allen Disziplinen) und digitale Aufgaben existieren in allen Fachbereichen der Welt (Geisteswissenschaften, Ingenieurwesen, Medizin, Kunst usw.); der erste Teil ist Software.\n\nDer zweite Teil besteht aus standardmäßigen und primären physischen Aufgaben, was der erste Teil der Hardware ist.\n\nDer dritte Teil umfasst physische Aufgaben auf der komplexesten Ebene der Welt (Chirurgie, Schweißen, alle Arten von Roboterbewegungen und alles andere).\n\nAll dies wird übernommen.\n\nDer Philosoph, Architekt und Ingenieur der Systeme des Universums wird existieren, solange der menschliche Fötus, das Blut, die Venen, verschiedene Vitamine und der menschliche Körper existieren.\n\nUnd die menschliche Intelligenz wird zunehmen.\n\nDie Aufgaben, die die künstliche Intelligenz in der stärksten Form von Schichten ausgeführt hat und weiterhin ausführt, erforderten weniger Intelligenz für ihre Umsetzung.\n\nUnd menschliche Aufgaben, Ingenieurwesen und Philosophie erfordern mehr Intelligenz.",
-      "es": "Escribir código (todo el trabajo se realiza con código en todas las disciplinas) y las tareas digitales existen en todos los campos del mundo (humanidades, ingeniería, medicina, arte, etc.); la primera parte es el software.\n\nLa segunda parte consiste en tareas físicas estándar y primarias, que es la primera parte del hardware.\n\nLa tercera parte involucra tareas físicas al nivel más complejo del mundo (cirugía, soldadura, todo tipo de movimientos robóticos y todo lo demás).\n\nTodo esto está siendo tomado.\n\nEl filósofo, arquitecto e ingeniero de los sistemas del universo existirá mientras existan el feto humano, la sangre, las venas, diversos tipos de vitaminas y el cuerpo humano.\n\nY la inteligencia humana aumentará.\n\nLas tareas que la inteligencia artificial ha realizado y realiza en la forma más fuerte de capas requirieron menos inteligencia para ser ejecutadas.\n\nY las tareas, la ingeniería y la filosofía humanas requieren más inteligencia."
+      "fa": "در سیستم‌های مکالمه‌ای و چندحالته بلادرنگ، تاخیر کل (End-to-End) بیش از یک عدد تبلیغاتی، یک «بودجه مهندسی» است که باید میان تمام مراحل از دریافت صوت تا پخش پاسخ تقسیم و پایش شود. جدول معماری این مونوگراف بودجه هدف طراحی زیر ۷۵۰ میلی‌ثانیه (حلقه کامل هدف کمتر از ۷۲۰ms) را در پنج گام تفکیک می‌کند:\n\n۱. دریافت صوت و تشخیص فعالیت گفتار (هدف زیر ۷۰ms): استریم خام PCM با نرخ نمونه‌برداری 16kHz همراه با تشخیص عصبی سکوت و شروع گفتار (مانند Silero VAD) تا تنها فریم‌های معنادار وارد صف پردازش شوند.\n\n۲. دریافت بلادرنگ تصویر (هدف زیر ۱۰۰ms): فشرده‌سازی سخت‌افزاری (NVENC) روی فریم‌های 1080p و نگهداری آن‌ها در بافر حلقوی (Circular Ring Buffer) با اندازه ثابت برای جلوگیری از جهش حافظه و تأخیر صف.\n\n۳. استنتاج چندحالته (هدف زیر ۳۸۰ms): اجرای استریم‌شده مدل با بهینه‌سازی‌هایی مثل TensorRT، کش KV و تولید پیش‌دستانه یا تراز صوتی تا اولین توکن کاربردی در سریع‌ترین زمان تولید شود.\n\n۴. سنتز و استریم صوت خروجی (هدف زیر ۱۲۰ms): ارسال چانک‌شده صوت از طریق WebSocket باینری همراه با بافر لرزش (Jitter Buffer) تا خروجی بدون بریدگی و با قابلیت قطع شدن فوری توسط کاربر (Barge-In) پخش شود.\n\nجمع‌بندی (حلقه کامل زیر ۷۲۰ms): رسیدن پایدار به این بازه به حذف گلوگاه‌های سریال، فشار معکوس (Backpressure) در صف‌ها و اندازه‌گیری مستمر p95/p99 وابسته است؛ این مقادیر بودجه هدف معماری هستند و در عمل بسته به سخت‌افزار و شبکه باید روی سیستم واقعی بنچمارک شوند.",
+      "en": "In real-time conversational and multimodal assistants, end-to-end latency is not a marketing headline—it is a strict engineering budget allocated and measured across every stage from capture to playback. The accompanying architecture matrix breaks down a target sub-750ms loop (total target budget <720ms) into five explicit stages:\n\n1. Audio Ingestion & VAD (target <70ms): Streaming raw 16kHz PCM audio through neural Voice Activity Detection (such as Silero VAD) so only meaningful speech frames consume downstream inference capacity.\n\n2. Real-Time Vision Ingestion (target <100ms): Hardware-accelerated encoding (NVENC) feeding fixed-size 1080p circular ring buffers to avoid unbounded queue growth, GC spikes, and stale visual frames.\n\n3. Multimodal Neural Inference (target <380ms): Optimized forward passes (e.g., TensorRT-accelerated execution, KV-cache reuse, and streaming audio-aligned decoding) focused on minimizing time-to-first-useful-token.\n\n4. Audio Synthesis & Streaming (target <120ms): Sub-chunked audio packets delivered over binary WebSockets into bounded jitter buffers, preserving smooth playback and instant user barge-in interruption.\n\n5. End-to-End Target Loop (<720ms): Sustaining sub-second feel requires overlapping stages concurrently, enforcing backpressure, and tracking live p95/p99 timings per hop. These figures represent target architectural budgets that must always be validated against real hardware and network RTT.",
+      "de": "Bei multimodalen Echtzeit-Assistenten ist die Ende-zu-Ende-Latenz kein Marketingwert, sondern ein striktes Engineering-Budget, das über alle Stufen von der Erfassung bis zur Wiedergabe verteilt und gemessen wird. Die zugehörige Matrix teilt einen Zielkreislauf unter 750 ms (Gesamtbudget <720 ms) in fünf Stufen auf:\n\n1. Audioerfassung & VAD (Ziel <70 ms): Rohes 16-kHz-PCM-Streaming durch neuronale Sprachaktivitätserkennung (z. B. Silero VAD), damit nur relevante Sprachframes weitergeleitet werden.\n\n2. Echtzeit-Bilderfassung (Ziel <100 ms): Hardwarebeschleunigtes NVENC-Encoding in zirkulären 1080p-Ringpuffern mit fester Größe, um unbegrenzte Warteschlangen und veraltete Frames zu verhindern.\n\n3. Multimodale Inferenz (Ziel <380 ms): Optimierte Ausführung (z. B. TensorRT, KV-Cache-Wiederverwendung und gestreamtes Decoding) mit Fokus auf minimale Time-to-First-Token.\n\n4. Audiosynthese & Streaming (Ziel <120 ms): Kleinteilig gestreamte Audiopakete über binäre WebSockets mit begrenztem Jitter-Puffer für unterbrechungsfreie Wiedergabe und sofortiges Barge-In.\n\n5. Gesamtbudget (<720 ms): Stabile Reaktionszeiten erfordern parallele Stufenüberlappung, Backpressure und laufende p95/p99-Messungen. Diese Werte sind Zielbudgets, die stets auf realer Hardware und realem Netzwerk gemessen werden müssen.",
+      "es": "En asistentes multimodales y conversacionales en tiempo real, la latencia extremo a extremo no es una promesa comercial, sino un presupuesto estricto repartido y medido en cada etapa desde la captura hasta la reproducción. La matriz adjunta desglosa un ciclo objetivo inferior a 750 ms (<720 ms totales) en cinco fases:\n\n1. Ingesta de Audio y VAD (objetivo <70 ms): transmisión PCM de 16 kHz con detección neuronal de actividad de voz (p. ej., Silero VAD) para procesar únicamente tramas con voz útil.\n\n2. Ingesta Visual en Tiempo Real (objetivo <100 ms): codificación acelerada por hardware (NVENC) hacia búferes circulares 1080p de tamaño fijo para evitar colas crecientes y fotogramas obsoletos.\n\n3. Inferencia Multimodal (objetivo <380 ms): ejecución optimizada (TensorRT, reutilización de caché KV y decodificación alineada por streaming) orientada a minimizar el tiempo hasta el primer token útil.\n\n4. Síntesis y Streaming de Audio (objetivo <120 ms): envío fragmentado por WebSockets binarios con búfer de jitter para mantener fluidez y permitir interrupción inmediata del usuario (barge-in).\n\n5. Ciclo Completo (<720 ms): sostener esta respuesta exige solapar etapas, aplicar contrapresión (backpressure) y vigilar p95/p99 en vivo. Son presupuestos objetivo que siempre deben validarse sobre hardware y red reales."
     },
     "tags": {
       "fa": [
-        "کد",
-        "نرم افزار",
-        "سخت افزار",
-        "مهندسی",
-        "سخت‌افزار، بازی‌سازی و گرافیک"
+        "هوش مصنوعی بلادرنگ",
+        "پایپ‌لاین صوتی",
+        "WebSockets",
+        "بودجه تاخیر",
+        "سیستم‌های چندحالته"
       ],
       "en": [
-        "code",
-        "software",
-        "hardware",
-        "engineering",
-        "gaming and graphics"
+        "Real-Time AI",
+        "Audio Pipelines",
+        "WebSockets",
+        "Latency Budget",
+        "Multimodal Systems"
       ],
       "de": [
-        "Code",
-        "Software",
-        "Hardware",
-        "Ingenieurwesen",
-        "Spieleentwicklung und Grafik"
+        "Echtzeit-KI",
+        "Audio-Pipelines",
+        "WebSockets",
+        "Latenzbudget",
+        "Multimodale Systeme"
       ],
       "es": [
-        "código",
-        "software",
-        "hardware",
-        "ingeniería",
-        "videojuegos y gráficos"
+        "IA en Tiempo Real",
+        "Pipelines de Audio",
+        "WebSockets",
+        "Presupuesto de Latencia",
+        "Sistemas Multimodales"
       ]
     },
     "photos": {
@@ -3453,7 +3482,7 @@ window.MONOGRAPHS_DATA = [
   {
     "id": 3421,
     "date": "2026-08-25T15:18:43+00:00",
-    "word_count": 116,
+    "word_count": 190,
     "views": "17",
     "shares": 12,
     "category": {
@@ -3463,44 +3492,45 @@ window.MONOGRAPHS_DATA = [
       "es": "Filosofía de la Inteligencia y Ciencia"
     },
     "title": {
-      "fa": "نخبه‌گرایی مهندسی و ارزش‌آفرینی در لبه مرزهای دانش فنی",
-      "en": "Engineering Meritocracy and Value Creation at the Edge of Technical Frontiers",
-      "de": "Technische Meritokratie und Wertschöpfung an den Rändern des technischen Wissens",
-      "es": "Meritocracia de ingeniería y creación de valor en el límite de las fronteras técnicas"
+      "fa": "مهندسی مبتنی بر اصول اولیه و راستی‌آزمایی مستقل در برابر نویز رسانه‌ای",
+      "en": "First-Principles Engineering & Independent Verification Over Media Noise",
+      "de": "First-Principles-Engineering und unabhängige Verifikation statt Medienrauschen",
+      "es": "Ingeniería desde Primeros Principios y Verificación Independiente frente al Ruido Mediático"
     },
     "full_text": {
-      "fa": "جامعه نخبه گرا هرگز و هیچ وقت\n\nگوش به حرف الگوریتم های رسانه ای و بلاگر ها و ساختار های سیستمی نابود کننده و سمی کننده قرار نمیگیرند\n\nتوده ها همیشه ضعیف بودند و ضعیف تر میشوند به امید روزی که نباشند\n\nبه امید روزی که یک سمت قضیه هدایت بر AI باشد و توده ها کم کم نابود شوند\n\nو جامعه نخبه گرا و دنبال معنا و مفهوم زندگی هستند با سلامت زندگی کنند و انسانیت و سلامت رو قوی تر از نسل های قبل تر کنند.\n\nحرف های سطحی دیگران دلیلی نیست بر واقعیت\n\nواقعیت یعنی آزمایش و علم و زیست شناسی انسان ها و فلسفه بزرگانی که جامعه نخبه گرا رو هدایت میکردند.",
-      "en": "An elitist society never, ever\n\nlistens to media algorithms, bloggers, and destructive, toxic systemic structures.\n\nThe masses have always been weak and are becoming weaker, in the hope of a day when they no longer exist.\n\nIn the hope of a day when one side of the equation is guided by AI and the masses are gradually destroyed.\n\nAnd the elitist society, those seeking the meaning and concept of life, live in health and make humanity and health stronger than previous generations.\n\nThe superficial words of others are no reason for reality.\n\nReality means experimentation, science, human biology, and the philosophy of the greats who guided the elitist society.",
-      "de": "Eine elitäre Gesellschaft hört niemals, zu keiner Zeit,\n\nauf Medienalgorithmen, Blogger und destruktive, toxische systemische Strukturen.\n\nDie Massen waren schon immer schwach und werden immer schwächer, in der Hoffnung auf einen Tag, an dem sie nicht mehr existieren.\n\nIn der Hoffnung auf einen Tag, an dem eine Seite der Angelegenheit von KI geleitet wird und die Massen allmählich vernichtet werden.\n\nUnd die elitäre Gesellschaft, jene, die nach dem Sinn und Konzept des Lebens suchen, in Gesundheit leben und Menschlichkeit sowie Gesundheit stärker machen als frühere Generationen.\n\nDie oberflächlichen Worte anderer sind kein Grund für die Realität.\n\nRealität bedeutet Experiment, Wissenschaft, Humanbiologie und die Philosophie der Großen, die die elitäre Gesellschaft leiteten.",
-      "es": "Una sociedad elitista nunca, bajo ninguna circunstancia,\n\npresta oídos a los algoritmos mediáticos, a los bloggers y a las estructuras sistémicas destructivas y tóxicas.\n\nLas masas siempre han sido débiles y se vuelven cada vez más débiles, con la esperanza de un día en que dejen de existir.\n\nCon la esperanza de un día en que un lado de la ecuación sea guiado por la IA y las masas sean destruidas gradualmente.\n\nY que la sociedad elitista, aquellos que buscan el significado y el concepto de la vida, vivan con salud y fortalezcan la humanidad y la salud más que las generaciones anteriores.\n\nLas palabras superficiales de los demás no son razón para la realidad.\n\nLa realidad significa experimentación, ciencia, biología humana y la filosofía de los grandes que guiaron a la sociedad elitista."
+      "fa": "در فضای فناوری امروز، حجم عظیمی از ادعاها، دموهای ویرایشی و روندهای کوتاه‌مدت رسانه‌ای ممکن است تصمیم‌های فنی تیم‌ها را منحرف کند. تفاوت بین یک سیستم پایدار و یک نمونه اولیه شکننده، در میزان پایبندی به روش علمی و راستی‌آزمایی تجربی نهفته است، نه دنبال‌کردن موج‌های شبکه‌های اجتماعی.\n\n۱. استقلال از هایپ و الگوریتم‌های رسانه‌ای: معیار انتخاب معماری، ابزار یا مدل هوش مصنوعی نباید تعداد بازدید یا تبلیغات آن باشد؛ بلکه باید بر اساس معیارهای قابل اندازه‌گیری مانند تأخیر، هزینه، دقت، امنیت و هزینه نگهداری سنجیده شود.\n\n۲. استفاده مسئولانه از هوش مصنوعی: سیستم‌های AI زمانی بیشترین ارزش را ایجاد می‌کنند که به عنوان اهرم افزایش بهره‌وری و کمک به تحلیل در کنار قضاوت انسانی قرار گیرند، نه جایگزین بی‌قیدوشرط تفکر و مسئولیت‌پذیری.\n\n۳. پایداری و کیفیت بلندمدت: مهندسی حرفه‌ای یعنی ساخت نرم‌افزاری که به سلامت تیم، امنیت کاربران و شفافیت تصمیم‌ها احترام می‌گذارد و به جای ایجاد وابستگی کاذب، دانش را قابل انتقال و قابل ممیزی می‌کند.\n\n۴. واقع‌گرایی تجربی: ادعای فنی بدون آزمایش، لاگ، بنچمارک و تست قابل تکرار صرفاً فرضیه است. حقیقت مهندسی تنها از مسیر آزمایش کنترل‌شده، مشاهده رفتار واقعی و اصلاح مداوم به دست می‌آید.",
+      "en": "In modern technology, a constant stream of hype cycles, edited demos, and engagement-driven media trends can easily pull engineering teams off course. What separates a resilient production system from a fragile prototype is disciplined adherence to the scientific method and empirical verification—not chasing viral sentiment.\n\n1. Independence from Hype Cycles: Architectural choices, frameworks, and AI models should never be selected based on social media reach alone. They belong behind measurable criteria: latency, operating cost, accuracy, security posture, and long-term maintainability.\n\n2. Responsible AI Augmentation: AI systems deliver their highest value when deployed as force multipliers for analysis, prototyping, and automation alongside accountable human judgment—never as an unchecked substitute for ownership and engineering rigor.\n\n3. Sustainable Engineering Culture: Strong engineering protects team well-being, user safety, and decision transparency. Instead of creating fragile hero-driven bottlenecks, it produces documented, auditable systems that teammates can confidently operate.\n\n4. Empirical Realism: A technical claim without reproducible tests, logs, benchmarks, and runtime evidence remains only a hypothesis. Engineering truth emerges strictly from controlled experimentation, honest observation, and continuous iteration.",
+      "de": "In der heutigen Technologiewelt können Hype-Zyklen, geschnittene Demos und auf Reichweite optimierte Medientrends Ingenieurteams leicht vom Wesentlichen ablenken. Was ein belastbares Produktionssystem von einem fragilen Prototyp unterscheidet, ist disziplinierte wissenschaftliche Methodik und empirische Verifikation statt viraler Stimmungen.\n\n1. Unabhängigkeit von Hype-Zyklen: Architektur-, Framework- und KI-Modellentscheidungen dürfen nicht allein nach sozialer Reichweite getroffen werden. Entscheidend sind messbare Kriterien: Latenz, Betriebskosten, Genauigkeit, Sicherheit und langfristige Wartbarkeit.\n\n2. Verantwortungsvolle KI-Unterstützung: KI-Systeme stiften den größten Nutzen als Hebel für Analyse, Prototyping und Automatisierung an der Seite verantwortlicher menschlicher Urteilskraft – niemals als ungeprüfter Ersatz für Verantwortung.\n\n3. Nachhaltige Engineering-Kultur: Professionelle Softwareentwicklung schützt Teamgesundheit, Nutzersicherheit und Entscheidungstransparenz. Statt fragile Einzelpersonen-Abhängigkeiten zu schaffen, liefert sie dokumentierte und prüfbare Systeme.\n\n4. Empirischer Realismus: Eine technische Behauptung ohne reproduzierbare Tests, Logs, Benchmarks und Laufzeitbelege bleibt eine bloße Hypothese. Technische Wahrheit entsteht ausschließlich durch kontrollierte Experimente und kontinuierliche Iteration.",
+      "es": "En la tecnología actual, un flujo constante de tendencias pasajeras, demostraciones editadas y ruido mediático puede desviar fácilmente las decisiones técnicas de un equipo. Lo que separa un sistema resiliente en producción de un prototipo frágil es el rigor del método científico y la verificación empírica, no seguir la popularidad viral.\n\n1. Independencia frente al Hype: La elección de arquitecturas, frameworks y modelos de IA nunca debe basarse solo en alcance mediático, sino en métricas comprobables: latencia, coste operativo, precisión, seguridad y mantenibilidad a largo plazo.\n\n2. IA como Amplificador Responsable: La inteligencia artificial aporta mayor valor cuando actúa como palanca de análisis, prototipado y automatización junto al criterio humano responsable, nunca como sustituto sin supervisión.\n\n3. Cultura de Ingeniería Sostenible: Una ingeniería sólida cuida la salud del equipo, la seguridad de los usuarios y la transparencia. En lugar de dependencias frágiles, construye sistemas documentados, auditables y mantenibles.\n\n4. Realismo Empírico: Una afirmación técnica sin pruebas reproducibles, registros, benchmarks y evidencia en ejecución sigue siendo solo una hipótesis. La certeza nace únicamente del experimento controlado y la iteración honesta."
     },
     "tags": {
       "fa": [
-        "الگوریتم",
-        "فلسفه هوش، نبوغ و علوم",
-        "سیستم",
-        "ai"
+        "اصول اولیه",
+        "راستی‌آزمایی",
+        "تفکر مهندسی",
+        "روش علمی",
+        "هوش مصنوعی"
       ],
       "en": [
-        "algorithm",
-        "philosophy of intelligence",
-        "genius and sciences",
-        "system",
-        "AI"
+        "First Principles",
+        "Verification",
+        "Engineering Discipline",
+        "Scientific Method",
+        "Applied AI"
       ],
       "de": [
-        "Algorithmus",
-        "Philosophie der Intelligenz",
-        "Genie und Wissenschaften",
-        "System",
-        "KI"
+        "First Principles",
+        "Verifikation",
+        "Engineering-Disziplin",
+        "Wissenschaftliche Methode",
+        "Angewandte KI"
       ],
       "es": [
-        "algoritmo",
-        "filosofía de la inteligencia",
-        "genio y ciencias",
-        "sistema",
-        "IA"
+        "Primeros Principios",
+        "Verificación",
+        "Disciplina de Ingeniería",
+        "Método Científico",
+        "IA Aplicada"
       ]
     },
     "photos": {
