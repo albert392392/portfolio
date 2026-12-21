@@ -1823,7 +1823,7 @@ const T = {
         "Military Service Exempt",
         "Open to Global & Remote Roles"
       ],
-      "cta2": "Explore All 18 Projects",
+      "cta2": "Explore All 22 Projects",
       "cta3": "Contact & Discuss"
     },
     "stats": [
@@ -3432,7 +3432,7 @@ const T = {
         "Vollständige Reisefreiheit & Standortflexibilität",
         "Offen für internationale & Remote-Rollen"
       ],
-      "cta2": "Alle 18 Projekte entdecken",
+      "cta2": "Alle 22 Projekte entdecken",
       "cta3": "Kontakt aufnehmen"
     },
     "stats": [
@@ -5040,7 +5040,7 @@ const T = {
         "Situación militar resuelta (Exento)",
         "Disponible para roles globales y remotos"
       ],
-      "cta2": "Explorar los 18 Proyectos",
+      "cta2": "Explorar los 22 Proyectos",
       "cta3": "Contactar y Conversar"
     },
     "stats": [

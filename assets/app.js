@@ -1,7 +1,8 @@
 (function(){
   var LS='pf_lang';
-  var lang = localStorage.getItem(LS) || 'fa';
-  if(!T[lang]) lang = 'fa';
+  var lang = 'en';
+  try { lang = localStorage.getItem(LS) || 'en'; } catch(e) {}
+  if(!T[lang]) lang = 'en';
   var $ = function(s,r){return (r||document).querySelector(s);};
   var el = function(t,c,h){var e=document.createElement(t); if(c)e.className=c; if(h!=null)e.innerHTML=h; return e;};
   var fmt = function(str){var a=arguments; return String(str).replace(/%(\d)/g,function(_,i){return a[+i];});};
@@ -747,20 +748,20 @@
   function getMonoField(field, l){
     if(!field) return '';
     if(typeof field === 'string') return field;
-    return field[l] || field['fa'] || field['en'] || '';
+    return field[l] || field['en'] || field['fa'] || '';
   }
 
   function getMonoTags(field, l){
     if(!field) return [];
     if(Array.isArray(field)) return field;
-    return field[l] || field['fa'] || field['en'] || [];
+    return field[l] || field['en'] || field['fa'] || [];
   }
 
   function getMonoPhoto(field, l){
     if(!field) return null;
     if(Array.isArray(field)) return field[0] || null;
     if(typeof field === 'object'){
-      return field[l] || field['fa'] || field['en'] || null;
+      return field[l] || field['en'] || field['fa'] || null;
     }
     return null;
   }
@@ -1182,7 +1183,7 @@
     render();
     if(changed) window.scrollTo({top:0,behavior:'auto'});
   }
-  function setLang(l){ if(!T[l])return; lang=l; localStorage.setItem(LS,l); render(); }
+  function setLang(l){ if(!T[l])return; lang=l; try{localStorage.setItem(LS,l);}catch(e){} render(); }
 
   function reveal(){
     var els=document.querySelectorAll('.card,.pcard,.shot,.stat,.kpi,.quote,.note,.svc div,.vcard,.gate-card');

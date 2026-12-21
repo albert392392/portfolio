@@ -34,6 +34,30 @@ class PortfolioIntegrityTests(unittest.TestCase):
         self.assertNotIn("Lead Systems Architect", text)
         self.assertNotIn("Principal", text.replace("Menú Principal", ""))
 
+    def test_default_language_is_english_without_persian_flash(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        app_js = (ROOT / "assets" / "app.js").read_text(encoding="utf-8")
+        self.assertIn('<html lang="en" dir="ltr">', html)
+        self.assertIn('<meta property="og:locale" content="en_US">', html)
+        self.assertIn('<meta property="og:locale:alternate" content="fa_IR">', html)
+        self.assertIn('<button data-l="en" class="on">EN</button>', html)
+        self.assertNotIn('<button data-l="fa" class="on">', html)
+        self.assertIn("22 Production Software Architectures", html)
+        title_m = re.search(r"<title>(.*?)</title>", html)
+        self.assertIsNotNone(title_m)
+        self.assertIsNone(re.search(r"[\u0600-\u06FF]", title_m.group(1)), "Title must be English-only by default")
+        brand_m = re.search(r'<a class="brand"[^>]*>(.*?)</a>', html)
+        self.assertIsNotNone(brand_m)
+        self.assertIsNone(re.search(r"[\u0600-\u06FF]", brand_m.group(1)), "Brand must be English-only by default")
+        self.assertNotIn("localStorage.getItem(LS) || 'fa'", app_js)
+        self.assertNotIn("if(!T[lang]) lang = 'fa'", app_js)
+        self.assertIn("localStorage.getItem(LS) || 'en'", app_js)
+        self.assertIn("if(!T[lang]) lang = 'en'", app_js)
+        self.assertIn("field[l] || field['en'] || field['fa']", app_js)
+        i18n_js = (ROOT / "assets" / "i18n.js").read_text(encoding="utf-8")
+        for stale in ("Explore All 18 Projects", "Alle 18 Projekte entdecken", "Explorar los 18 Proyectos"):
+            self.assertNotIn(stale, i18n_js)
+
     def test_index_html_has_referrer_policy_and_assets_exist(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("assets/i18n.js", html)
