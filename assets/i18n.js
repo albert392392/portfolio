@@ -212,7 +212,7 @@ const T = {
         "ارائه‌دهنده منتخب شتاب‌دهنده Negative Five / Xelerate VR",
         "ارائه منتخب زنده و گواهی تقدیر رسمی Negative Five · Xelerate VR",
         "کارت پایان خدمت (معافیت دائم)",
-        "آماده همکاری و استخدام بین‌المللی"
+        "آماده همکاری بین‌المللی"
       ],
       "cta2": "مشاهده همه پروژه‌ها (۲۲)",
       "cta3": "تماس و گفت‌وگو"
@@ -1821,7 +1821,7 @@ const T = {
         "Selected Exhibitor — Negative Five / Xelerate VR",
         "Global Talent & Elite Distinction Eligible",
         "Military Service Exempt",
-        "Open to Global & Remote Roles"
+        "Open to International Collaboration"
       ],
       "cta2": "Explore All 22 Projects",
       "cta3": "Contact & Discuss"
@@ -3430,7 +3430,7 @@ const T = {
         "Ausgewählter Aussteller — Negative Five / Xelerate VR",
         "Qualifiziert für Global-Talent-Visum",
         "Vollständige Reisefreiheit & Standortflexibilität",
-        "Offen für internationale & Remote-Rollen"
+        "Offen für internationale Zusammenarbeit"
       ],
       "cta2": "Alle 22 Projekte entdecken",
       "cta3": "Kontakt aufnehmen"
@@ -5038,7 +5038,7 @@ const T = {
         "Expositor Seleccionado — Negative Five / Xelerate VR",
         "Elegible para Visado Global Talent",
         "Situación militar resuelta (Exento)",
-        "Disponible para roles globales y remotos"
+        "Disponible para colaboración internacional"
       ],
       "cta2": "Explorar los 22 Proyectos",
       "cta3": "Contactar y Conversar"

@@ -28,8 +28,24 @@ class PortfolioIntegrityTests(unittest.TestCase):
             for js_rel in ("assets/i18n.js", "assets/app.js", "assets/monographs-data.js"):
                 res = subprocess.run(["node", "-c", str(ROOT / js_rel)], capture_output=True, text=True)
                 self.assertEqual(res.returncode, 0, f"{js_rel}: {res.stderr}")
-        for forbidden in ("National Winner", "1. Preis", "Primer puesto", "کسب مقام برتر"):
+        for forbidden in (
+            "National Winner",
+            "1. Preis",
+            "Primer puesto",
+            "کسب مقام برتر",
+            "آماده همکاری و استخدام بین‌المللی",
+            "Open to Global & Remote Roles",
+            "Offen für internationale & Remote-Rollen",
+            "Disponible para roles globales y remotos",
+        ):
             self.assertNotIn(forbidden, text)
+        for required_chip in (
+            "آماده همکاری بین‌المللی",
+            "Open to International Collaboration",
+            "Offen für internationale Zusammenarbeit",
+            "Disponible para colaboración internacional",
+        ):
+            self.assertIn(required_chip, text)
         self.assertNotIn("github.com/albert392392/GeminiLiveCoPilot", text)
         self.assertNotIn("Lead Systems Architect", text)
         self.assertNotIn("Principal", text.replace("Menú Principal", ""))
