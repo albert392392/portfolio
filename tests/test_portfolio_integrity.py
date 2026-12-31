@@ -71,8 +71,23 @@ class PortfolioIntegrityTests(unittest.TestCase):
         self.assertIn("if(!T[lang]) lang = 'en'", app_js)
         self.assertIn("field[l] || field['en'] || field['fa']", app_js)
         i18n_js = (ROOT / "assets" / "i18n.js").read_text(encoding="utf-8")
-        for stale in ("Explore All 18 Projects", "Alle 18 Projekte entdecken", "Explorar los 18 Proyectos"):
+        for stale in (
+            "Explore All 18 Projects",
+            "Alle 18 Projekte entdecken",
+            "Explorar los 18 Proyectos",
+            "178 RCAs",
+            "952 Universal + 248 CoPilot",
+            "GeminiLiveCoPilot v5.1.0",
+        ):
             self.assertNotIn(stale, i18n_js)
+        for current_metric in (
+            "198+ RCAs",
+            "GeminiLiveCoPilot v5.3.0",
+            "1,543",
+            "270/270",
+            "100/100",
+        ):
+            self.assertIn(current_metric, i18n_js)
 
     def test_index_html_has_referrer_policy_and_assets_exist(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
