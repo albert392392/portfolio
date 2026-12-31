@@ -106,6 +106,16 @@ class PortfolioIntegrityTests(unittest.TestCase):
         self.assertNotIn("#resume", index_html)
         self.assertIn("LINKS.youtube", app_js)
         self.assertIn("https://www.youtube.com/@iman_albert_6606moderngeek", i18n_js)
+        self.assertIn("pagePower", app_js)
+        for leaked_internal in (
+            "UNIVERSAL_API_KEY",
+            "host-bridge:8765",
+            "mission_checkpoint.json",
+            "hard_stop_active",
+            "New-UniversalProject",
+            "provider_registry.py",
+        ):
+            self.assertNotIn(leaked_internal, i18n_js, f"Internal blueprint/symbol leaked: {leaked_internal}")
         if shutil.which("node"):
             probe = (
                 "const fs=require('fs'),vm=require('vm');"
@@ -122,6 +132,11 @@ class PortfolioIntegrityTests(unittest.TestCase):
                 self.assertNotIn("resume", ldata, f"{lang}.resume should be removed")
                 self.assertNotIn("resume", ldata.get("nav", {}), f"{lang}.nav.resume should be removed")
                 self.assertNotIn("cta1", ldata.get("hero", {}), f"{lang}.hero.cta1 should be removed")
+                self.assertIn("power", ldata, f"{lang}.power missing")
+                self.assertIn("power", ldata.get("nav", {}), f"{lang}.nav.power missing")
+                self.assertEqual(len(ldata["power"]["scenarios"]), 5, f"{lang}.power must have 5 scenarios")
+                self.assertEqual(len(ldata["power"]["synergy"]), 4, f"{lang}.power must have 4 synergy rings")
+                self.assertEqual(len(ldata["power"]["security"]), 4, f"{lang}.power must have 4 security pillars")
 
     def test_galleries_and_monographs_have_no_duplicates_and_files_exist(self):
         if not shutil.which("node"):
@@ -159,7 +174,7 @@ class PortfolioIntegrityTests(unittest.TestCase):
 
         seen_mono_photos = {}
         seen_ids = set()
-        self.assertGreaterEqual(len(data["M"]), 74, "Expected at least 74 R&D monographs")
+        self.assertGreaterEqual(len(data["M"]), 81, "Expected at least 81 R&D monographs")
         for entry in data["M"]:
             mid = entry["id"]
             self.assertNotIn(mid, seen_ids, f"Duplicate monograph ID {mid}")

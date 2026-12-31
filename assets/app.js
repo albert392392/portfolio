@@ -57,7 +57,8 @@
     var meta = el('div','meta'); t.hero.chips.forEach(function(c){meta.appendChild(el('span','chip',c));});
     box.appendChild(meta);
     var cta = el('div','cta');
-    cta.innerHTML = '<a class="btn primary" href="#proj">'+t.hero.cta2+'</a>'+
+    cta.innerHTML = '<a class="btn primary" href="#power">'+t.nav.power+'</a>'+
+      '<a class="btn" href="#proj">'+t.hero.cta2+'</a>'+
       '<a class="btn" href="#monographs">'+t.nav.monographs+'</a>'+
       '<a class="btn" href="'+LINKS.telegram+'" target="_blank" rel="noopener">Telegram: @imanmansouri1 &#8599;</a>';
     box.appendChild(cta);
@@ -1094,9 +1095,116 @@
   function closeLB(){ $('#lb').classList.remove('on'); document.body.style.overflow=''; }
   function stepLB(d){ lbIdx=(lbIdx+d+lbIds.length)%lbIds.length; renderLB(); }
 
+  /* ---------- UNIFIED AI POWER (DUAL-AUDIENCE SYNERGY PAGE) ---------- */
+  var pwAudienceMode = 'both';
+  function pagePower(t){
+    var pw = t.power, p = el('div');
+    p.appendChild(el('h2','sec',pw.title+' <em>'+pw.sub+'</em>'));
+    p.appendChild(el('p','lead',pw.intro));
+
+    /* IP & Blueprint Confidentiality Shield */
+    var sh = el('div','pw-shield');
+    sh.innerHTML = '<div class="pw-shield-ico">🔒</div><div><div class="pw-shield-title">'+pw.shieldTitle+'</div><div class="pw-shield-desc">'+pw.shieldDesc+'</div></div>';
+    p.appendChild(sh);
+
+    /* KPIs */
+    var k = el('div','kpis');
+    pw.kpis.forEach(function(x){ k.appendChild(el('div','kpi','<b>'+num(x[0])+'</b><span>'+x[1]+'</span>')); });
+    p.appendChild(k);
+
+    /* 4-Ring Black-Box Synergy Map */
+    p.appendChild(el('h3','sub',pw.synergyTitle+' &mdash; <span style="font-size:13px;font-weight:400;color:var(--tx3)">'+pw.synergySub+'</span>'));
+    var sgrid = el('div','pw-synergy-grid');
+    pw.synergy.forEach(function(s){
+      var c = el('div','pw-syn-card');
+      c.innerHTML =
+        '<div class="pw-syn-top"><span class="pw-syn-title">'+s.title+'</span><span class="pw-syn-badge">'+s.badge+'</span></div>'+
+        '<div class="pw-syn-sub">'+s.systems+'</div>'+
+        '<div class="pw-syn-plain">'+s.plain+'</div>'+
+        '<div class="pw-syn-tech">'+s.tech+'</div>';
+      sgrid.appendChild(c);
+    });
+    p.appendChild(sgrid);
+
+    /* Interactive Dual-Audience Mode Switcher */
+    p.appendChild(el('h3','sub',pw.scenTitle+' &mdash; <span style="font-size:13px;font-weight:400;color:var(--tx3)">'+pw.scenSub+'</span>'));
+    var tbar = el('div','pw-toggle-bar');
+    tbar.appendChild(el('span','pw-toggle-lbl', pw.modeLabel));
+    var modes = [
+      { k: 'both', l: pw.modeBoth },
+      { k: 'plain', l: pw.modePlain },
+      { k: 'tech', l: pw.modeTech }
+    ];
+    var scenHost = el('div','pw-scenarios');
+
+    function renderScenarios(){
+      scenHost.innerHTML = '';
+      pw.scenarios.forEach(function(sc, idx){
+        var card = el('article','pw-scen');
+        var hdr = el('div','pw-scen-hdr');
+        hdr.appendChild(el('div','pw-scen-title','<span class="pw-scen-num">'+num(idx+1)+'</span><span>'+sc.title+'</span>'));
+        var sp = el('div','pw-scen-systems');
+        sc.systems.forEach(function(sysName){ sp.appendChild(el('span','pw-sys-pill',sysName)); });
+        hdr.appendChild(sp);
+        card.appendChild(hdr);
+
+        var cols = el('div','pw-dual-cols'+(pwAudienceMode==='both'?'':' single'));
+        if(pwAudienceMode === 'both' || pwAudienceMode === 'plain'){
+          var pPane = el('div','pw-pane pw-pane-plain');
+          pPane.innerHTML =
+            '<div class="pw-pane-hd">🌍 '+pw.plainBadge+'</div>'+
+            '<div>'+sc.plainExplain+'</div>'+
+            '<div class="pw-ex-box"><strong>'+pw.exampleLabel+':</strong> '+sc.plainExample+'</div>';
+          cols.appendChild(pPane);
+        }
+        if(pwAudienceMode === 'both' || pwAudienceMode === 'tech'){
+          var tPane = el('div','pw-pane pw-pane-tech');
+          tPane.innerHTML =
+            '<div class="pw-pane-hd">⚙ '+pw.techBadge+'</div>'+
+            '<div>'+sc.techExplain+'</div>'+
+            '<div class="pw-ex-box"><strong>'+pw.techExampleLabel+':</strong> '+sc.techExample+'</div>';
+          cols.appendChild(tPane);
+        }
+        card.appendChild(cols);
+        card.appendChild(el('div','pw-proof-strip','✓ '+sc.proof));
+        scenHost.appendChild(card);
+      });
+    }
+
+    modes.forEach(function(m){
+      var b = el('button','pw-mode-btn'+(m.k===pwAudienceMode?' on':''), m.l);
+      b.type = 'button';
+      b.setAttribute('data-pw-mode', m.k);
+      b.addEventListener('click', function(){
+        pwAudienceMode = m.k;
+        tbar.querySelectorAll('.pw-mode-btn').forEach(function(x){ x.classList.remove('on'); });
+        b.classList.add('on');
+        renderScenarios();
+      });
+      tbar.appendChild(b);
+    });
+    p.appendChild(tbar);
+    p.appendChild(scenHost);
+    renderScenarios();
+
+    /* Security & IP Confidentiality Pillars */
+    p.appendChild(el('h3','sub',pw.secTitle+' &mdash; <span style="font-size:13px;font-weight:400;color:var(--tx3)">'+pw.secSub+'</span>'));
+    var secGrid = el('div','pw-sec-grid');
+    pw.security.forEach(function(sec){
+      var sc = el('div','pw-sec-card');
+      sc.innerHTML = '<h4>🛡 '+sec.t+'</h4><p>'+sec.d+'</p>';
+      secGrid.appendChild(sc);
+    });
+    p.appendChild(secGrid);
+
+    p.appendChild(el('div','note',pw.closing));
+    return p;
+  }
+
   /* ---------- tabs & router ---------- */
   var PAGES = {
     home: pageHome,
+    power: pagePower,
     proj: pageProj,
     monographs: pageMonographs,
     sys: pageSys,
@@ -1108,6 +1216,7 @@
   };
   var ICONS = {
     home: '◆',
+    power: '✦',
     proj: '▤',
     monographs: '📚',
     sys: '⚙',

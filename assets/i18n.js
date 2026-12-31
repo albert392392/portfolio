@@ -196,13 +196,14 @@ const T = {
     "nav": {
       "home": "خانه",
       "proj": "پروژه‌ها (۲۲)",
-      "monographs": "تحقیقات، ذهن و R&D من (۷۴)",
+      "monographs": "تحقیقات، ذهن و R&D من (۸۱)",
       "sys": "کارخانه هوش مصنوعی و سیستم‌ها",
       "multimodal": "هوش چندحالته",
       "gate": "منشور مهندسی",
       "neon": "Neon Run",
       "honors": "افتخارات و اسناد",
-      "videos": "ویدیوها"
+      "videos": "ویدیوها",
+      "power": "قدرت یکپارچه سیستم‌ها"
     },
     "hero": {
       "name": "ایمان منصوری",
@@ -263,7 +264,7 @@ const T = {
         },
         {
           "t": "۴. موتورهای بازی، فیزیک دقیق و سرعت ۶۰ فریم",
-          "d": "طراحی بازی‌های سه‌بعدی و موبایل که حتی روی گوشی‌های اقتصادی روان و بدون افت فریم اجرا می‌شوند. فنی: حذف کامل تخصیص حافظه در لوپ اصلی (Zero-GC با Span<T>)، کامپایل Burst / IL2CPP ARM64، کش کردن شناسه شیدرها و ۲۲۲ گارد محافظ در برابر مقادیر خطای NaN/Infinity."
+          "d": "طراحی بازی‌های سه‌بعدی و موبایل که حتی روی گوشی‌های اقتصادی روان و بدون افت فریم اجرا می‌شوند. فنی: حذف کامل تخصیص حافظه در لوپ اصلی (Zero-GC با Span&lt;T&gt;)، کامپایل Burst / IL2CPP ARM64، کش کردن شناسه شیدرها و ۲۲۲ گارد محافظ در برابر مقادیر خطای NaN/Infinity."
         }
       ]
     },
@@ -1230,7 +1231,7 @@ const T = {
             },
             {
               "title": "SafetyCage ۰-گامه و تسلیم در برابر کاربر",
-              "desc": "توقف فوری ۰-گامه (hard_stop_active)، تأیید انسانی تک‌کلیک برای دستورات حساس و توقف خودکار به‌محض حرکت موس کاربر."
+              "desc": "توقف فوری ۰-گامه (0-step kill switch)، تأیید انسانی تک‌کلیک برای دستورات حساس و توقف خودکار به‌محض حرکت موس کاربر."
             },
             {
               "title": "سپر نامرئی WDA، کاکپیت مصاحبه و HMAC",
@@ -1767,16 +1768,16 @@ const T = {
     "footer": "ایمان منصوری — معمار سیستم‌های نرم‌افزاری و مهندس هوش مصنوعی چندحالته",
     "monographs": {
       "title": "یافته‌های تحقیق و توسعه (R&D)، معماری فکری و پژوهش‌های مستقل من",
-      "sub": "۷۴ رساله کامل (صفر تا صد) برآمده از تحقیقات شخصی، ذهن تحلیلی-سیستمی و آزمایش‌های مستقیم R&D ایمان منصوری در معماری سیستم، هوش مصنوعی، سایبرنتیک و شناخت",
+      "sub": "۸۱ رساله کامل (صفر تا صد) برآمده از تحقیقات شخصی، ذهن تحلیلی-سیستمی و آزمایش‌های مستقیم R&D ایمان منصوری در معماری سیستم، هوش مصنوعی، سایبرنتیک و شناخت",
       "chips": [
-        "۷۴ رساله کامل از تحقیقات و R&D شخصی من",
-        "۲۹۶ دیاگرام معماری اختصاصی ۴زبانه",
+        "۸۱ رساله کامل از تحقیقات و R&D شخصی من",
+        "۳۲۴ دیاگرام معماری اختصاصی ۴زبانه",
         "تفکر سیستمی، هوش مصنوعی، سایبرنتیک و معماری شناختی",
         "۱۰۰٪ زاییده ذهن و پژوهش مستقل (Independent R&D)"
       ],
-      "searchPlaceholder": "جستجوی بلادرنگ در ۷۴ رساله R&D، دیاگرام‌ها، معماری‌ها و برچسب‌ها...",
+      "searchPlaceholder": "جستجوی بلادرنگ در ۸۱ رساله R&D، دیاگرام‌ها، معماری‌ها و برچسب‌ها...",
       "clearSearch": "پاک کردن",
-      "filterAll": "همه (۷۴)",
+      "filterAll": "همه (۸۱)",
       "filterAI": "هوش مصنوعی و LLMها",
       "filterSys": "معماری سیستم و زیرساخت",
       "filterSci": "فلسفه هوش و نبوغ",
@@ -1794,14 +1795,171 @@ const T = {
       "clickToEnlarge": "برای مشاهده در لایت‌باکس بزرگ کلیک کنید",
       "tagsLabel": "برچسب‌های تخصصی",
       "noResults": "هیچ مونوگرافی مطابق با جستجوی شما یافت نشد.",
-      "allCount": "مجموعاً ۷۴ رساله R&D و پژوهش مستقل",
+      "allCount": "مجموعاً ۸۱ رساله R&D و پژوهش مستقل",
       "showingCount": "نمایش %1 از %2 رساله R&D",
-      "originBanner": "🧠 منشأ ۱۰۰٪ مستقل (Personal R&D): تمامی ۷۴ رساله و ۲۹۶ دیاگرام این صفحه مستقیماً حاصل تحقیقات شخصی، ذهن تحلیلی-غیرخطی و آزمایش‌های مستقیم تحقیق و توسعه (R&D) خودم است.",
+      "originBanner": "🧠 منشأ ۱۰۰٪ مستقل (Personal R&D): تمامی ۸۱ رساله و ۳۲۴ دیاگرام این صفحه مستقیماً حاصل تحقیقات شخصی، ذهن تحلیلی-غیرخطی و آزمایش‌های مستقیم تحقیق و توسعه (R&D) خودم است.",
       "viewFullInline": "📖 نمایش متن کامل صفر تا صد همه مطالب در صفحه",
       "viewCompactCards": "🗂 نمای کارت‌های فشرده",
       "expandInline": "نمایش متن کامل در همین کارت ▾",
       "collapseInline": "جمع کردن متن ▴",
-      "pageTitle": "یافته‌های R&D، تحقیقات و معماری فکری ایمان منصوری (۷۴ رساله کامل)"
+      "pageTitle": "یافته‌های R&D، تحقیقات و معماری فکری ایمان منصوری (۸۱ رساله کامل)"
+    },
+    "power": {
+      "title": "قدرت یکپارچه سیستم‌ها — اکوسیستم ترکیبی هوش مصنوعی و مهندسی",
+      "sub": "ترکیب سامانه سیستم‌سازی (UniversalSystem)، لایو کوپایلت (GeminiLiveCoPilot v5.3.0) و کل ۲۲ سیستم — شفاف برای همه، عمیق برای افراد فنی",
+      "intro": "بیشتر پورتفولیوها چند پروژه پراکنده نشان می‌دهند؛ اما قدرت اصلی من یک <b>اکوسیستم مهندسی یکپارچه</b> است: ستون فقرات سیستم‌سازی و کنترل کیفیت ضدتوهم (<b>UniversalSystem</b>)، کاکپیت زنده صوت و تصویر روی ویندوز (<b>GeminiLiveCoPilot v5.3.0</b> + <b>RapScribe-AI</b>)، سامانه‌های حسابداری ابری و انتشار اسناد، و موتورهای بلادرنگ ۶۰ فریم — همگی زیر یک قانون واحد: <b>هیچ ادعایی بدون اثبات زنده پذیرفته نمی‌شود</b>.",
+      "shieldTitle": "نمایش قدرت واقعی بدون افشای نقشه داخلی (حفاظت ۱۰۰٪ از مالکیت فکری و امنیت)",
+      "shieldDesc": "برای حفظ کامل امنیت و محرمانگی دانش فنی، این صفحه عمداً <b>قدرت عملیاتی، سناریوهای واقعی با مثال و نتایج سنجیده‌شده</b> را نمایش می‌دهد — بدون آنکه نقشه خصوصی سیستم‌سازی، پورت‌ها و سیم‌کشی داخلی، فایل‌های کلیدی، اسکریپت‌های اختصاصی یا اسرار معماری افشا شوند.",
+      "kpis": [
+        [
+          "۲۲ سیستم",
+          "اکوسیستم متصل از AI، سازمانی، وب و بلادرنگ"
+        ],
+        [
+          "۱٬۹۰۰+ تست",
+          "۱٬۵۴۳ Universal + ۲۷۰ CoPilot + ۸۷ RapScribe موفق"
+        ],
+        [
+          "۱۰۰/۱۰۰",
+          "پروب بحران ایزوله تأییدشده (کد خروج ۰)"
+        ],
+        [
+          "۱۰ تا ۱۲ AI",
+          "خزانه رمزنگاری مولتی-AI + فالبک GPU آفلاین"
+        ]
+      ],
+      "synergyTitle": "معماری ۴ حلقه قدرت یکپارچه (نمای جعبه‌سیاه و امن)",
+      "synergySub": "چطور این ۴ لایه قدرت یکدیگر را چند برابر می‌کنند — بدون لو رفتن نقشه داخلی",
+      "synergy": [
+        {
+          "title": "۱. مغز سیستم‌سازی و بازرس ضدتوهم",
+          "badge": "UniversalSystem",
+          "systems": "ارکستراسیون · تست جهشی QA · پروب بحران · مانیتورینگ",
+          "plain": "<b>برای همه:</b> مثل ترکیب یک کارخانه خودکار نرم‌افزار با یک بازرس فوق‌سخت‌گیر؛ قبل از اینکه هیچ محصول یا آپدیتی تحویل شود، زیر فشار واقعی، قطعی و تست‌های خودکار امتحان پس می‌دهد تا خطای پنهان باقی نماند.",
+          "tech": "<b>توان فنی:</b> ۲۱ سرویس Compose / ۲۲ کانتینر فعال، ۱٬۵۴۳ تست pytest در ۱۴۴ فایل، ۱۹۸+ درس ریشه‌ای RCA، ۱۰۰/۱۰۰ پروب بحران ایزوله، بازیابی بیداری Windows S0/Hibernate، بنچمارک k6 با ۱۵۸.۵ RPS (۰٪ خطا) و دفترکل HMAC-SHA256."
+        },
+        {
+          "title": "۲. چشم، گوش و دست زنده روی سیستم‌عامل",
+          "badge": "CoPilot v5.3.0 + RapScribe",
+          "systems": "بینایی 1440p · هاب مولتی-AI با DPAPI · ترجمه زیر ۲۵۰ms · LLM آفلاین",
+          "plain": "<b>برای همه:</b> یک همکار هوشمند و نامرئی روی ویندوز که صفحه را می‌بیند، جلسات انگلیسی و آلمانی را زیر یک‌چهارم ثانیه ترجمه می‌کند، کارهای تکراری را ایمن انجام می‌دهد و در زمان تحریم یا قطعی اینترنت خودکار روی مدل‌های جایگزین یا آفلاین سوئیچ می‌کند.",
+          "tech": "<b>توان فنی:</b> ۱۰ تا ۱۲ ارائه‌دهنده داخلی AI + API دلخواه درون خزانه رمزنگاری Windows DPAPI، Failover خودکار دوطبقه، توقف اضطراری ۰-گامه، مأموریت ۱۶۰ مرحله‌ای، Set-of-Mark + OCR فارسی، سپر نامرئی WDA، اجرای محلی Qwen2.5-VL-7B (۱.۴–۱.۹ ثانیه) و کش آفلاین ۰.۵۴ms."
+        },
+        {
+          "title": "۳. بازوهای کسب‌وکار، مالی و تولید اسناد",
+          "badge": "Mana · ZarDigit · Doc Factory · WP",
+          "systems": "حسابداری ۲۰ زبانه · اسناد مستندشده · آموزش ۸۰ آرنا · ۳ افزونه وردپرس",
+          "plain": "<b>برای همه:</b> همین انضباط سیستم‌سازی پشت ابزارهای واقعی درآمدزا قرار گرفته است: حسابداری ابری ۲۰ زبانه، تولید گزارش‌های PDF/Word/PowerPoint با استناد واقعی، پلتفرم آموزش تطبیقی و افزونه‌های هوشمند فروشگاه اینترنتی.",
+          "tech": "<b>توان فنی:</b> معماری تمیز .NET 10 + SQL Server با چندمستأجری دقیق، دفترکل دوبل تغییرناپذیر، ۱۱۸ صفحه Next.js 15، موتور اسناد ۵ مرحله‌ای قفل‌استناد (۴۶.۵ هزار خط کد)، پروکسی بدون VPN، قفل سطری SELECT FOR UPDATE و پل HMAC/SSRF ووکامرس."
+        },
+        {
+          "title": "۴. موتورهای بلادرنگ، الگوریتم و لایه سخت‌افزار",
+          "badge": "NeonRun · بازی‌های تجاری · MCP",
+          "systems": "C# Zero-GC · واقعیت مجازی OpenXR · BFS دویست‌هزار گره · پل زنده ادیتور",
+          "plain": "<b>برای همه:</b> بازی‌های سه‌بعدی، واقعیت مجازی و موتورهای معمایی که حتی روی گوشی‌های اقتصادی کاملاً روان و با سرعت ۶۰ فریم اجرا می‌شوند — نشانه تسلط عمیق تا لایه حافظه CPU و سخت‌افزار.",
+          "tech": "<b>توان فنی:</b> حلقه‌های بدون تخصیص حافظه Zero-GC (Span&lt;T&gt;)، بیش از ۲۰۰ گارد NaN/Infinity، معماری Unity DOTS/ECS، اعتبارسنج حل‌پذیری BFS با ۲۰۰٬۰۰۰ گره + مسیریابی *A و پل MCP با گیت کامپایل خودکار."
+        }
+      ],
+      "scenTitle": "۵ سناریوی واقعی از قدرت ترکیبی سیستم‌ها (مثال ساده + مثال فنی)",
+      "scenSub": "می‌توانید هر دو دیدگاه را کنار هم ببینید یا روی نمای «ساده برای همه» و «عمیق برای افراد فنی» سوییچ کنید",
+      "modeLabel": "حالت مطالعه:",
+      "modeBoth": "👥 نمایش هم‌زمان (برای همه + افراد فنی)",
+      "modePlain": "🌍 برای همه و مدیران (زبان ساده + مثال واقعی)",
+      "modeTech": "⚙ برای افراد فنی و معماران (عمق مهندسی + مثال)",
+      "plainBadge": "توضیح ساده برای همه و مدیران کسب‌وکار",
+      "techBadge": "تحلیل مهندسی برای افراد فنی و CTOها",
+      "exampleLabel": "مثال ملموس واقعی",
+      "techExampleLabel": "مثال جریان فنی (Black-Box Flow)",
+      "scenarios": [
+        {
+          "title": "از ایده خام تا نرم‌افزار تست‌شده زیر فشار — بدون گزارش دروغین «انجام شد»",
+          "systems": [
+            "UniversalSystem",
+            "گیت تست جهشی QA",
+            "ممیزی HMAC"
+          ],
+          "plainExplain": "بیشتر دموهای هوش مصنوعی ۵ دقیقه اول قشنگ‌اند اما به‌محض ورود کاربر واقعی از کار می‌افتند. هسته سیستم‌سازی من مثل یک کارخانه هواپیماسازی با بازرس سخت‌گیر عمل می‌کند: تا وقتی محصول در شرایط واقعی، فشار و قطعی امتحان پس ندهد، اجازه تحویل ندارد.",
+          "plainExample": "فرض کنید یک شرکت سرویس فاکتور و حسابرسی جدید می‌خواهد. به‌جای اعتماد به خروجی یک چت‌بات، سیستم اسکلت استاندارد را می‌سازد، صدها تست خودکار و سناریوی بحران اجرا می‌کند، مطمئن می‌شود هیچ اطلاعات محرمانه‌ای نشت نمی‌کند و فقط با مدرک زنده تأییدیه می‌دهد.",
+          "techExplain": "اعمال قرارداد Fail-Closed Verification با مرزبندی قطعی بین زیرساخت مهندسی و خروجی احتمالی AI. هر درس ریشه‌ای به تست خودکار و کنترل جهشی تبدیل می‌شود تا هیچ ایجنتی نتواند باگ را پشت نتیجه سبز کاذب پنهان کند.",
+          "techExample": "هدف ➔ قالب‌سازی استاندارد ➔ ۱٬۵۴۳ تست pytest + کنترل جهشی RED→GREEN ➔ ۱۰۰/۱۰۰ پروب بحران ایزوله ➔ تست بار زنده (k6 ۱۵۸.۵ RPS با ۰٪ خطا و ۴ورکر API ۶۷۱ RPS) ➔ ثبت غیرقابل دستکاری در دفترکل HMAC-SHA256.",
+          "proof": "تأییدشده در اجرا: ۱٬۵۴۳ تست pytest موفق · ۱۹۸+ درس RCA · ۱۰۰/۱۰۰ پروب بحران (کد خروج ۰) · ۰٪ خطا در تست بار."
+        },
+        {
+          "title": "جلسه بین‌المللی زنده: دستیار نامرئی + ترجمه زیر ۰.۲۵ ثانیه + گزارش مستند",
+          "systems": [
+            "GeminiLiveCoPilot v5.3.0",
+            "RapScribe-AI",
+            "Universal Doc Factory"
+          ],
+          "plainExplain": "تصور کنید وسط یک جلسه مهم انگلیسی یا آلمانی هستید. سه سیستم من هم‌زمان مثل یک تیم حرفه‌ای کنار شما کار می‌کنند: صحبت طرف مقابل زیر یک‌چهارم ثانیه زنده ترجمه می‌شود، دستیار نامرئی روی صفحه (که در اشتراک‌گذاری تصویر اصلاً دیده نمی‌شود) اطلاعات دقیق را جلوی شما می‌گذارد و بلافاصله بعد از جلسه گزارش کامل PDF و پاورپوینت آماده می‌شود.",
+          "plainExample": "در یک تماس کاری، RapScribe جمله فنی آلمانی را در لحظه زیرنویس و ترجمه می‌کند؛ CoPilot در Zoom/Meet کاملاً نامرئی می‌ماند و نکات کلیدی را نمایش می‌دهد؛ سپس Doc Factory خروجی هم‌زمان PDF، Word و PowerPoint با منابع واقعی تحویل می‌دهد.",
+          "techExplain": "تفکیک کامل ضبط صدای داخلی سیستم، استنتاج GPU، تحلیل تفاوت فریم‌های تصویر و موتور انتشار اسناد روی تردها و پل‌های مستقل غیرمسدودکننده — بدون افت فریم رابط کاربری، بدون اکو و بدون آمار خیالی.",
+          "techExample": "WASAPI Loopback ➔ CUDA FP16 Whisper (زیر ۲۵۰ms) ➔ پل تله‌متری UDP ➔ هود نامرئی WDA_EXCLUDEFROMCAPTURE PyQt6 (فیلتر OpenCV SSIM با >۷۵٪ صرفه‌جویی توکن) ➔ موتور ۵ مرحله‌ای قفل‌استناد HTML→PDF / DOCX / PPTX.",
+          "proof": "تأییدشده در اجرا: تأخیر زیر ۲۵۰ms روی CUDA · ۲۷۰/۲۷۰ تست CoPilot · ۸۷/۸۷ تست RapScribe + ۱۲ E2E · موتور اسناد ۴۶.۵K LOC."
+        },
+        {
+          "title": "بقای ۱۰۰٪ در تحریم، قطعی اینترنت و تمام شدن سهمیه (آنلاین + ۱۰۰٪ آفلاین)",
+          "systems": [
+            "هاب مولتی-AI لایو کوپایلت",
+            "LLM محلی RapScribe",
+            "خزانه NitroLango"
+          ],
+          "plainExplain": "ابزارهای معمولی AI به‌محض تحریم، محدودیت کلید یا قطع اینترنت بین‌الملل از کار می‌افتند. سیستم‌های من مثل یک «برق اضطراری هوشمند» طراحی شده‌اند: اگر یک سرویس‌دهنده خطا بدهد، در کسری از ثانیه سراغ کلید بعدی، سرویس‌دهنده داخلی بدون تحریم یا مدل هوش مصنوعی روی کارت گرافیک خود کامپیوتر (۱۰۰٪ آفلاین) می‌روند.",
+          "plainExample": "وسط کار حساس اگر کلید اصلی هوش مصنوعی خطای محدودیت بدهد، کاربر حتی توقفی حس نمی‌کند؛ سیستم خودکار روی ارائه‌دهنده سالم بعدی می‌پرد و در نبود کامل اینترنت، مدل محلی روی GPU و کش آفلاین کار را ادامه می‌دهند.",
+          "techExplain": "پیاده‌سازی خزانه‌های رمزنگاری سخت‌افزاری، مدارشکن‌های هوشمند (Circuit Breaker)، قرنطینه خودکار کلید خطادار، گارد SSRF و فعال‌سازی خودکار LLM محلی متناسب با RAM و VRAM آزاد سیستم.",
+          "techExample": "خزانه رمزنگاری Windows DPAPI (۱۰ تا ۱۲ ارائه‌دهنده + دلخواه) ➔ Failover دوطبقه (کلید-به-کلید و سرویس-به-سرویس) ➔ مسیر مستقیم داخلی / پروکسی بدون VPN ➔ فعال‌سازی Qwen2.5-VL-7B محلی (۱.۴۳–۱.۸۸ ثانیه) + کش آفلاین ۰.۵۴ms.",
+          "proof": "تأییدشده در اجرا: ۱۰ تا ۱۲ ارائه‌دهنده داخلی · مدارشکن ۰ms آفلاین · کش ۰.۵۴ms · پاسخ محلی ۱.۴۳–۱.۸۸ ثانیه · ۰ نشت کلید."
+        },
+        {
+          "title": "اجرای خودران کارهای ۱۶۰ مرحله‌ای روی ویندوز با کنترل امنیتی لحظه‌ای انسان",
+          "systems": [
+            "GeminiLiveCoPilot v5.3.0",
+            "قفس ایمنی SafetyCage",
+            "تأیید انسانی تک‌کلیک"
+          ],
+          "plainExplain": "سپردن کار واقعی روی کامپیوتر به هوش مصنوعی فقط وقتی ارزشمند است که ۱۰۰٪ ایمن باشد. لایو کوپایلت صفحه را می‌بیند، روی دکمه‌ها کلیک می‌کند و متن فارسی یا انگلیسی را بی‌غلط تایپ می‌کند — اما جلوی هر دستور خطرناک (مثل حذف فایل) می‌ایستد و به‌محض اینکه دست به موس بزنید یا توقف را بزنید در همان لحظه کنار می‌کشد.",
+          "plainExample": "به CoPilot می‌گویید از چند تب مرورگر گزارش بگیرد، فایل آماده کند و فرم پر کند. اگر مرحله‌ای به دستور حساس بخورد، پنل تأیید تک‌کلیک از شما اجازه می‌گیرد و کلید توقف اضطراری در ۰ مرحله سیستم را متوقف می‌کند.",
+          "techExplain": "ترکیب ادراک بصری (نشانه‌گذاری Set-of-Mark + OCR فارسی/انگلیسی)، حذف المان‌های کاذب خارج از صفحه، حرکت نرم Bézier موس، تزریق اتمیک کلیپ‌بورد Win32 و ثبت رمزنگاری‌شده تمام اقدامات.",
+          "techExample": "تصویر 1440p + Set-of-Mark [1..35] و OCR ➔ فیلتر UIA خارج از صفحه ➔ تزریق اتمیک Win32 ➔ موتور مأموریت ۱۶۰ مرحله‌ای با چک‌پوینت پاک‌سازی‌شده + تشخیص حرکت موس کاربر + توقف ۰-گامه + لاگ HMAC-SHA256 (۳٬۶۳۸/۳٬۶۳۸ معتبر).",
+          "proof": "تأییدشده در اجرا: ممیزی امنیتی ۹۵/Grade A (۰ رمز افشاشده) · زنجیره HMAC ۳٬۶۳۸/۳٬۶۳۸ معتبر · ۴/۴ تست جهشی ایمنی."
+        },
+        {
+          "title": "پیوند هسته مهندسی قطعی با کسب‌وکار واقعی (مالی، وردپرس و موتورهای ۶۰ فریم)",
+          "systems": [
+            "Mana / Zoho ERP",
+            "ZarDigit",
+            "Auro",
+            "۳ افزونه وردپرس",
+            "NeonRun Zero-GC"
+          ],
+          "plainExplain": "قدرت واقعی مهندسی این است که بدانی کجا باید هوش مصنوعی کار کند و کجا باید ریاضیات دقیق و بدون خطا حاکم باشد. حسابداری شرکت، موجودی فروشگاه و فیزیک ۶۰ فریم بازی هرگز به حدس AI سپرده نمی‌شوند؛ AI سرعت و هوش می‌دهد و کد قطعی امنیت پول و داده را تضمین می‌کند.",
+          "plainExample": "در حسابداری ابری ۲۰ زبانه، سند ثبت‌شده تغییرناپذیر است و تراز بدهکار/بستانکار قفل ریاضی دارد؛ در Auro هیچ پستی بدون تأیید انسانی در صف قرنطینه منتشر نمی‌شود؛ و در NeonRun بازی روی موبایل و VR قفل روی ۶۰ فریم می‌ماند.",
+          "techExplain": "حفظ مرز شفاف بین هسته قطعی (Deterministic Core) و لایه احتمالی AI در C# .NET 10، SQL Server، PHP 8.2+، Next.js 15 و Unity 6.3 با ایزوله‌سازی چندمستأجری، قفل سطری هم‌روندی و حلقه‌های Zero-GC.",
+          "techExample": "ایزوله‌سازی دقیق OrganizationId + دفترکل دوبل تغییرناپذیر (.NET 10) · قفل سطری SELECT FOR UPDATE (۵۳ جدول InnoDB) · پل HMAC/SSRF ووکامرس · حلقه‌های بدون تخصیص Span&lt;T&gt; + بیش از ۲۰۰ گارد NaN/Infinity.",
+          "proof": "تأییدشده در اجرا: تیم ۵ نفره ERP (۳۱۵ کامیت، ۱۱۸ صفحه، ۲۰ زبان) · ۳ افزونه اختصاصی وردپرس · ارائه‌دهنده منتخب Xelerate VR."
+        }
+      ],
+      "secTitle": "سپر محرمانگی نقشه سیستم‌سازی و تضمین‌های امنیتی",
+      "secSub": "چطور قدرت کامل مهندسی اثبات می‌شود در حالی که مالکیت فکری، نقشه داخلی و امنیت کارفرما کاملاً محفوظ می‌ماند",
+      "security": [
+        {
+          "t": "محرمانگی کامل نقشه سیستم‌سازی (Zero Blueprint Leakage)",
+          "d": "نمایش عمومی صرفاً روی قابلیت‌های جعبه‌سیاه، مثال‌های واقعی و بنچمارک‌های اثبات‌شده تمرکز دارد و هرگز سیم‌کشی داخلی، پورت‌های خصوصی، اسکریپت‌های اختصاصی یا ساختار محرمانه ارکستراسیون را افشا نمی‌کند."
+        },
+        {
+          "t": "ایزوله‌سازی سخت‌افزاری کلیدها و اسرار",
+          "d": "تمام کلیدهای API درون خزانه رمزنگاری Windows DPAPI یا نشست‌های HttpOnly سرور نگهداری می‌شوند و هرگز به شکل متن ساده در لاگ، گیت، فرانت‌اند یا پرامپت ظاهر نمی‌شوند."
+        },
+        {
+          "t": "اجرای Fail-Closed و قفل شبکه‌ای",
+          "d": "محافظت‌شده با ۷۸ رول سخت‌سازی فایروال، گارد SSRF، توقف اضطراری ۰-گامه، صف قرنطینه انسانی و تأییدیه اجباری برای دستورات حساس و مخرب."
+        },
+        {
+          "t": "ممیزی رمزنگاری‌شده و غیرقابل دستکاری",
+          "d": "عملیات حیاتی و اکشن‌های سیستم‌عامل درون دفترکل زنجیره‌ای HMAC-SHA256 (۳٬۶۳۸/۳٬۶۳۸ معتبر) ثبت می‌شوند تا پاسخ‌گویی و شفافیت کامل برقرار باشد."
+        }
+      ],
+      "closing": "<b>جمع‌بندی:</b> این پورتفولیو نمایش یک توان مهندسی واحد و یکپارچه است — پیوند معماری سیستم، هوش مصنوعی چندحالته خودران، بک‌اند سازمانی و عملکرد بلادرنگ، همراه با راستی‌آزمایی سخت‌گیرانه و حفاظت کامل از امنیت و مالکیت فکری."
     }
   },
   "en": {
@@ -1810,13 +1968,14 @@ const T = {
     "nav": {
       "home": "Home",
       "proj": "Projects (22)",
-      "monographs": "My R&D & Original Research (74)",
+      "monographs": "My R&D & Original Research (81)",
       "sys": "AI Factory & Systems",
       "multimodal": "Multimodal AI",
       "gate": "Verification Gate",
       "neon": "Neon Run",
       "honors": "Honors & Proofs",
-      "videos": "Videos"
+      "videos": "Videos",
+      "power": "Unified AI Power"
     },
     "hero": {
       "name": "Iman Mansouri",
@@ -1877,7 +2036,7 @@ const T = {
         },
         {
           "t": "4. Game Engines, Physics & Zero-GC Performance",
-          "d": "3D and 2D interactive games tuned to run at a locked 60 FPS even on budget smartphones. Engineered with Span<T>/Memory<T> zero-allocation hot loops, Burst/IL2CPP ARM64 compilation, cached shader IDs, and 222 NaN/Infinity defensive bounds guards."
+          "d": "3D and 2D interactive games tuned to run at a locked 60 FPS even on budget smartphones. Engineered with Span&lt;T&gt;/Memory<T> zero-allocation hot loops, Burst/IL2CPP ARM64 compilation, cached shader IDs, and 222 NaN/Infinity defensive bounds guards."
         }
       ]
     },
@@ -2840,11 +2999,11 @@ const T = {
             },
             {
               "title": "160-Step Checkpointed Mission Engine",
-              "desc": "Executes autonomous or step-by-step roadmaps across browsers, IDEs & terminals with secret-redacted mission_checkpoint.json resume."
+              "desc": "Executes autonomous or step-by-step roadmaps across browsers, IDEs & terminals with secret-redacted secret-redacted checkpoints resume."
             },
             {
               "title": "0-Step SafetyCage & Human Passive Yield",
-              "desc": "Instant 0-step hard_stop_active abort, 1-click HumanApprovalGate for destructive commands & GetLastInputInfo yield whenever the user moves the mouse."
+              "desc": "Instant 0-step 0-step kill switch abort, 1-click HumanApprovalGate for destructive commands & OS idle-input detection yield whenever the user moves the mouse."
             },
             {
               "title": "WDA Stealth HUD, Interview Cockpit & HMAC",
@@ -3381,16 +3540,16 @@ const T = {
     "footer": "Iman Mansouri — Architect & Multimodal AI Engineer",
     "monographs": {
       "title": "Original R&D Treatises — Born from My Own Research, Systems Mind & Experimentation",
-      "sub": "74 unabridged (0-to-100) monographs originating directly from Iman Mansouri’s independent R&D, original systems thinking, and hands-on architectural research",
+      "sub": "81 unabridged (0-to-100) monographs originating directly from Iman Mansouri’s independent R&D, original systems thinking, and hands-on architectural research",
       "chips": [
-        "74 Unabridged Original R&D Treatises",
-        "296 Localized Architectural Diagrams",
+        "81 Unabridged Original R&D Treatises",
+        "324 Localized Architectural Diagrams",
         "Systems Architecture, AI Swarms, Cybernetics & Cognition",
         "100% Personal Research & Original Systems Mind"
       ],
-      "searchPlaceholder": "Real-time search across 74 original R&D treatises, architectures, diagrams & tags...",
+      "searchPlaceholder": "Real-time search across 81 original R&D treatises, architectures, diagrams & tags...",
       "clearSearch": "Clear",
-      "filterAll": "All (74)",
+      "filterAll": "All (81)",
       "filterAI": "AI & LLMs",
       "filterSys": "Systems & Infrastructure",
       "filterSci": "Philosophy of Intelligence",
@@ -3408,14 +3567,171 @@ const T = {
       "clickToEnlarge": "Click to enlarge in full-screen lightbox",
       "tagsLabel": "Specialized Tags",
       "noResults": "No monographs matched your search query.",
-      "allCount": "Total 74 Original R&D Treatises",
+      "allCount": "Total 81 Original R&D Treatises",
       "showingCount": "Showing %1 of %2 R&D treatises",
       "originBanner": "🧠 100% Original R&D Authorship: Every single treatise and localized architectural diagram on this page originates directly from my own independent research, non-linear systems mind, and empirical R&D.",
       "viewFullInline": "📖 Show Complete 0-to-100 Text of All Treatises Inline",
       "viewCompactCards": "🗂 Compact Card Grid View",
       "expandInline": "Expand Full Text Here ▾",
       "collapseInline": "Collapse Text ▴",
-      "pageTitle": "Original R&D, Personal Research & Systems Mind — Iman Mansouri (74 Monographs)"
+      "pageTitle": "Original R&D, Personal Research & Systems Mind — Iman Mansouri (81 Monographs)"
+    },
+    "power": {
+      "title": "Unified AI & Systems Power — Combined Ecosystem",
+      "sub": "How UniversalSystem, GeminiLiveCoPilot v5.3.0 & All 22 Systems Work Together — Clear for Everyone, Deep for Engineers",
+      "intro": "Most portfolios show disconnected demos. My engineering advantage is an <b>interlocking ecosystem</b>: an autonomous systems-engineering backbone (<b>UniversalSystem</b>), a live voice/vision desktop copilot (<b>GeminiLiveCoPilot v5.3.0</b> + <b>RapScribe-AI</b>), enterprise cloud ERP & publishing engines, and 60 FPS real-time software — all operating under strict zero-hallucination verification.",
+      "shieldTitle": "Black-Box Capability Showcase · Intellectual Property & Security Protected",
+      "shieldDesc": "To protect proprietary engineering IP and operational security, this page intentionally demonstrates <b>real-world capabilities, end-to-end examples, and verified empirical benchmarks</b> without disclosing private orchestration blueprints, internal host topologies, secret keys, or copyable internal wiring.",
+      "kpis": [
+        [
+          "22 Systems",
+          "Interlocking AI, Enterprise, Web & Real-Time Products"
+        ],
+        [
+          "1,900+ Tests",
+          "1,543 Universal + 270 CoPilot + 87 RapScribe Passing"
+        ],
+        [
+          "100/100",
+          "Isolated Crisis-Resilience Probes Verified (Exit 0)"
+        ],
+        [
+          "10–12 AI",
+          "Multi-Provider Encrypted Vaults + Offline Local GPU Fallback"
+        ]
+      ],
+      "synergyTitle": "4-Ring Combined Power Architecture (Black-Box Capability Map)",
+      "synergySub": "How each layer amplifies the others — without revealing internal wiring",
+      "synergy": [
+        {
+          "title": "1. Systems Brain & Verification Core",
+          "badge": "UniversalSystem",
+          "systems": "Orchestration · Mutation QA · Crisis Resilience · Observability",
+          "plain": "<b>For everyone:</b> Think of a strict chief inspector paired with an automated factory — before any new app or update is allowed out the door, it is stress-tested, audited, and proven to work under real pressure.",
+          "tech": "<b>Technical capability:</b> 21 Compose services / 22 running containers, 1,543 automated pytest across 144 files, 198+ root-cause lessons, 100/100 isolated crisis probes, Windows standby/hibernation wake recovery, k6 158.5 RPS (0% fail), and HMAC-SHA256 audit ledgers."
+        },
+        {
+          "title": "2. Live Eyes, Voice & OS Hands",
+          "badge": "CoPilot v5.3.0 + RapScribe",
+          "systems": "1440p Vision · Multi-AI DPAPI Hub · <250ms CUDA · Offline LLM",
+          "plain": "<b>For everyone:</b> An invisible executive copilot right on Windows that watches your screen, translates live meetings in under a quarter of a second, handles repetitive clicks safely, and automatically switches to backup AI or offline mode if internet drops.",
+          "tech": "<b>Technical capability:</b> 10–12 built-in AI providers + custom APIs inside Windows DPAPI encrypted vaults, 2-level auto-failover, 0-step Emergency Stop, 160-step checkpointed missions, Set-of-Mark + Persian OCR, WDA screen-share stealth HUD, local Qwen2.5-VL-7B (1.4–1.9s), and 0.54ms offline cache."
+        },
+        {
+          "title": "3. Enterprise Finance, Publishing & Commerce",
+          "badge": "Mana · ZarDigit · Doc Factory · WP",
+          "systems": "Cloud Accounting · Citation-Locked Docs · 80-Arena EdTech · 3 WP Plugins",
+          "plain": "<b>For everyone:</b> The exact same engineering discipline powers real revenue tools: 20-language cloud accounting, error-proof executive PDF/Word/PowerPoint reports, adaptive language learning, and automated e-commerce plugins.",
+          "tech": "<b>Technical capability:</b> .NET 10 Clean Architecture + SQL Server strict multi-tenancy, immutable double-entry ledgers, Next.js 15 (118 pages), 5-stage citation-locked publishing (46.5K LOC), Zero-VPN proxies, SELECT FOR UPDATE locking, and SSRF/HMAC WooCommerce bridges."
+        },
+        {
+          "title": "4. Real-Time Graphics, Solvers & Hardware Edge",
+          "badge": "NeonRun · Commercial Games · MCP",
+          "systems": "Zero-GC C# · OpenXR VR · 200K-Node BFS/A* · Live Editor Bridge",
+          "plain": "<b>For everyone:</b> High-speed 3D/VR games and puzzle engines that stay silky-smooth at 60 FPS even on budget smartphones — proving deep mastery down to CPU memory and hardware limits.",
+          "tech": "<b>Technical capability:</b> Allocation-free hot loops (Span&lt;T&gt;), 200+ NaN/Infinity defensive bounds guards, Unity DOTS/ECS, 200,000-node BFS solvability validator + A* routing, and compile-gated Unity MCP tooling."
+        }
+      ],
+      "scenTitle": "5 Real-World Combined Power Scenarios (Plain + Technical Examples)",
+      "scenSub": "Switch between simple everyday examples, deep engineering specs, or compare both side by side",
+      "modeLabel": "Reading Mode:",
+      "modeBoth": "👥 Dual View (Everyone + Engineers)",
+      "modePlain": "🌍 For Everyone & Leaders (Simple Examples)",
+      "modeTech": "⚙ For Technical Engineers & Architects",
+      "plainBadge": "For Everyone & Business Leaders (Plain Language)",
+      "techBadge": "For Technical Engineers & CTOs (Architecture Deep-Dive)",
+      "exampleLabel": "Real-World Example",
+      "techExampleLabel": "Concrete Engineering Flow",
+      "scenarios": [
+        {
+          "title": "From Raw Idea to Stress-Tested Software Without False \"Done\" Claims",
+          "systems": [
+            "UniversalSystem",
+            "Mutation QA Gate",
+            "HMAC Audit"
+          ],
+          "plainExplain": "Most AI coding demos look impressive for 5 minutes and break the moment real users arrive. My systems-engineering core acts like an aircraft factory with mandatory flight inspections: nothing is marked complete until real tests prove it works.",
+          "plainExample": "Suppose a business requests a new invoicing service. Instead of hoping a chatbot wrote valid code, the platform builds the service, simulates sudden crashes and heavy traffic automatically, verifies zero data leaks, and only then clears it for launch.",
+          "techExplain": "Enforces a strict Fail-Closed Verification Contract separating deterministic infrastructure from probabilistic AI generation. Every regression lesson is encoded into automated harnesses so AI agents cannot hide broken code behind superficial green runs.",
+          "techExample": "Goal → Automated Scaffolding → 1,543 pytest + RED→GREEN Mutation Controls → 100/100 Isolated Crisis Probes → Load Gate (k6 158.5 RPS, 7.05ms p95 enqueue, 0% fail; 4-worker API 671 RPS) → Tamper-Evident HMAC-SHA256 Audit Entry.",
+          "proof": "Verified Live: 1,543 pytest passing · 198+ written RCAs · 100/100 isolated crisis probes (exit 0) · 0% load-test failure."
+        },
+        {
+          "title": "Live International Meeting: Invisible Copilot + Sub-Second Translation + Verified Report",
+          "systems": [
+            "GeminiLiveCoPilot v5.3.0",
+            "RapScribe-AI",
+            "Universal Doc Factory"
+          ],
+          "plainExplain": "Imagine joining a fast English or German executive meeting. Three of my systems work as one seamless team: live audio is translated instantaneously, an invisible desktop assistant pulls up exact facts on your screen without showing up on screen-share, and a citation-checked executive report is generated right after.",
+          "plainExample": "During a client call, RapScribe translates technical German speech in under 0.25 seconds; CoPilot stays completely invisible on Zoom/Teams screen-share while surfacing key data; afterward, Doc Factory exports matching PDF, Word, and PowerPoint decks with verified sources.",
+          "techExplain": "Decouples real-time audio capture, GPU inference, visual screen diffing, and document synthesis across isolated non-blocking threads and bridges—eliminating UI freezes, echo feedback, and fabricated statistics.",
+          "techExample": "WASAPI Loopback → CUDA FP16 Whisper (<250ms) → UDP Telemetry Bridge → WDA_EXCLUDEFROMCAPTURE PyQt6 Stealth HUD (1440p OpenCV SSIM >75% token savings) → 5-Stage Citation-Locked HTML→PDF / DOCX / PPTX Synthesis.",
+          "proof": "Verified Live: <250ms CUDA STT · 270/270 CoPilot pytest · 87/87 RapScribe pytest + 12 Playwright E2E · 46.5K LOC Doc Factory."
+        },
+        {
+          "title": "100% Survival Under Sanctions, Internet Drops & API Rate Limits (Online + Offline)",
+          "systems": [
+            "CoPilot v5.3.0 Hub",
+            "RapScribe Local LLM",
+            "NitroLango AI Vault"
+          ],
+          "plainExplain": "Ordinary AI tools die immediately if one API key runs out of quota, gets rate-limited, or loses international internet access. My platforms carry built-in backup generators: they automatically switch to another key, another AI provider, a direct domestic route, or a local AI running right on your own graphics card.",
+          "plainExample": "If your primary cloud AI hits a limit mid-task, the user does not even notice a crash: within milliseconds the hub rotates to a healthy backup provider—and if internet goes completely dark, local GPU models and offline caches keep working seamlessly.",
+          "techExplain": "Implements hardware-bound encrypted key vaults, deterministic circuit breakers, per-key cooldown quarantine, SSRF egress protection, and Win32 RAM/VRAM-aware local inference activation.",
+          "techExample": "Encrypted DPAPI Multi-Key Vault (10–12 providers + custom endpoints) → 2-Level Auto-Failover (Key→Key, Provider→Provider) → Domestic Direct Route / Zero-VPN Proxy → Resource-Guarded Local Qwen2.5-VL-7B (1.43–1.88s) + 0.54ms Offline LRU Cache.",
+          "proof": "Verified Live: 10–12 built-in providers · 0ms offline circuit breaker · 0.54ms LRU cache · 1.43–1.88s local GPU response · 0 plaintext secrets."
+        },
+        {
+          "title": "Autonomous 160-Step Desktop Workflows With Instant Human Safety Control",
+          "systems": [
+            "GeminiLiveCoPilot v5.3.0",
+            "SafetyCage",
+            "HumanApprovalGate"
+          ],
+          "plainExplain": "Delegating real computer work to AI is only valuable if it is 100% safe. CoPilot can visually read screens, click buttons, type accurately in English or Persian, and finish long multi-app tasks—yet it pauses for your approval on dangerous actions and yields the instant you touch your mouse.",
+          "plainExample": "Ask CoPilot to collect figures across browser tabs, format a summary, and prepare files. If any step attempts a destructive action (like deleting files), a 1-click safety gate blocks it until you approve; pressing stop halts execution in 0 steps.",
+          "techExplain": "Combines visual grounding (Set-of-Mark overlays fused with Persian/English OCR), off-screen UIA phantom filtering, smooth Bézier cursor trajectories, atomic Win32 clipboard injection, and cryptographically signed execution trails.",
+          "techExample": "1440p Frame + Set-of-Mark [1..35] & Sub-Word OCR → Off-Screen UIA Guard → Atomic Win32 Paste → Checkpointed 160-Step Mission Engine + OS Idle-Input Yield + 0-Step Kill Switch + HMAC-SHA256 Ledger (3,638/3,638 valid).",
+          "proof": "Verified Live: 95/Grade A QA Audit (0 secrets) · 3,638/3,638 valid HMAC chain · 4/4 RED→GREEN safety mutation controls."
+        },
+        {
+          "title": "Deterministic Business Core Meets High-Speed Real-Time Engineering",
+          "systems": [
+            "Mana / Zoho ERP",
+            "ZarDigit",
+            "Auro",
+            "3 WP Plugins",
+            "NeonRun Zero-GC"
+          ],
+          "plainExplain": "True engineering power means knowing where AI belongs—and where strict, bug-free math must rule. Financial ledgers, inventory orders, and 60 FPS game physics never gamble on AI guesses; AI assists around the edges while rock-solid code protects money, data, and speed.",
+          "plainExample": "In cloud accounting (20 languages), every debit equals credit immutably; in Auro, no AI social post publishes without human Quarantine approval; in WooCommerce plugins, stock and discounts sync safely; and in NeonRun 3D/VR, every frame stays locked at 60 FPS.",
+          "techExplain": "Maintains an explicit Deterministic-vs-Probabilistic boundary across C# .NET 10, SQL Server, PHP 8.2+, Next.js 15, and Unity 6.3—enforcing tenant isolation, row-level concurrency locks, anti-locking forms, and Zero-GC hot loops.",
+          "techExample": "Strict OrganizationId Tenancy + Immutable Reversal Ledgers (.NET 10) · Row-Level SELECT FOR UPDATE (53 InnoDB tables) · HMAC/SSRF WooCommerce Bridges · Allocation-Free Span&lt;T&gt; Hot Loops + 200+ NaN/Infinity Guards.",
+          "proof": "Verified Live: 5-contributor ERP team (315 commits, 118 pages, 20 languages) · 3 production WP plugins · Selected Exhibitor Xelerate VR."
+        }
+      ],
+      "secTitle": "IP Confidentiality & Defense-in-Depth Security Guarantees",
+      "secSub": "How my architecture proves maximum engineering power while keeping private blueprints and client assets locked down",
+      "security": [
+        {
+          "t": "Zero Blueprint Exposure (Protected IP)",
+          "d": "Public showcases present black-box capabilities, live demos, and empirical test metrics only—never exposing proprietary orchestration graphs, private ports, internal automation recipes, or internal system layouts."
+        },
+        {
+          "t": "Hardware-Bound Secret Isolation",
+          "d": "All API keys live inside Windows DPAPI encrypted vaults or HttpOnly BFF server sessions. Plaintext secrets are strictly excluded from logs, Git history, client bundles, and AI prompts."
+        },
+        {
+          "t": "Fail-Closed Execution & Network Lockdown",
+          "d": "Hardened with 78 firewall lockdown rules, SSRF outbound guards, 0-step emergency halts, Quarantine Queues, and destructive-action human approval gates."
+        },
+        {
+          "t": "Cryptographically Verifiable Auditability",
+          "d": "Critical automated runs and OS actions chain into tamper-evident HMAC-SHA256 ledgers (3,638/3,638 verified) so every decision remains auditable and accountable."
+        }
+      ],
+      "closing": "<b>Bottom line:</b> This portfolio represents a single unified engineering capability—connecting systems architecture, autonomous multimodal AI, enterprise backends, and real-time performance under ironclad verification and strict IP security."
     }
   },
   "de": {
@@ -3424,13 +3740,14 @@ const T = {
     "nav": {
       "home": "Startseite",
       "proj": "Projekte (22)",
-      "monographs": "Meine F&E & Forschung (74)",
+      "monographs": "Meine F&E & Forschung (81)",
       "sys": "KI-Fabrik & Systeme",
       "multimodal": "Multimodale KI",
       "gate": "Verifikations-Gate",
       "neon": "Neon Run",
       "honors": "Auszeichnungen",
-      "videos": "Videos (26)"
+      "videos": "Videos (26)",
+      "power": "Vernetzte KI-Power"
     },
     "hero": {
       "name": "Iman Mansouri",
@@ -3491,7 +3808,7 @@ const T = {
         },
         {
           "t": "4. Game Engines, Physik & Zero-GC-Performance",
-          "d": "3D- und 2D-Spiele, die selbst auf günstiger Mobile-Hardware konstant mit 60 FPS laufen. Technik: Zero-Allocation-Hot-Loops mit Span<T>/Memory<T>, Burst-/IL2CPP-ARM64-Kompilierung, zwischengespeicherte Shader-IDs und 222 NaN/Infinity-Schutzwächter."
+          "d": "3D- und 2D-Spiele, die selbst auf günstiger Mobile-Hardware konstant mit 60 FPS laufen. Technik: Zero-Allocation-Hot-Loops mit Span&lt;T&gt;/Memory<T>, Burst-/IL2CPP-ARM64-Kompilierung, zwischengespeicherte Shader-IDs und 222 NaN/Infinity-Schutzwächter."
         }
       ]
     },
@@ -4995,16 +5312,16 @@ const T = {
     "footer": "Iman Mansouri — Systemarchitekt & Ingenieur für multimodale KI",
     "monographs": {
       "title": "Eigene F&E-Monographien — Aus meiner persönlichen Forschung, Denkweise & Systempraxis",
-      "sub": "74 ungekürzte (0-bis-100) Abhandlungen direkt aus Iman Mansouris unabhängiger Forschung & Entwicklung (R&D), eigenem Systemdenken und praktischer Architekturarbeit",
+      "sub": "81 ungekürzte (0-bis-100) Abhandlungen direkt aus Iman Mansouris unabhängiger Forschung & Entwicklung (R&D), eigenem Systemdenken und praktischer Architekturarbeit",
       "chips": [
-        "74 Ungekürzte Original-F&E-Monographien",
-        "296 Lokalisierte Architekturdiagramme",
+        "81 Ungekürzte Original-F&E-Monographien",
+        "324 Lokalisierte Architekturdiagramme",
         "Systemarchitektur, KI-Schwärme, Kybernetik & Kognition",
         "100 % Unabhängige Eigenforschung & Systemdenken"
       ],
-      "searchPlaceholder": "Echtzeitsuche in 74 eigenen F&E-Monographien, Architekturen, Diagrammen & Tags...",
+      "searchPlaceholder": "Echtzeitsuche in 81 eigenen F&E-Monographien, Architekturen, Diagrammen & Tags...",
       "clearSearch": "Löschen",
-      "filterAll": "Alle (74)",
+      "filterAll": "Alle (81)",
       "filterAI": "KI & Sprachmodelle",
       "filterSys": "Systemarchitektur & Infrastruktur",
       "filterSci": "Philosophie der Intelligenz",
@@ -5022,14 +5339,171 @@ const T = {
       "clickToEnlarge": "Klicken für Vollbildansicht",
       "tagsLabel": "Fachbegriffe & Tags",
       "noResults": "Keine Monographien gefunden.",
-      "allCount": "Insgesamt 74 eigene F&E-Monographien",
+      "allCount": "Insgesamt 81 eigene F&E-Monographien",
       "showingCount": "Zeige %1 von %2 F&E-Monographien",
-      "originBanner": "🧠 100 % Eigene F&E & Geistige Urheberschaft: Sämtliche 74 Abhandlungen und 296 lokalisierten Architekturdiagramme stammen unmittelbar aus meiner eigenen Forschung (R&D), meinem nichtlinearen Systemdenken und realen Experimenten.",
+      "originBanner": "🧠 100 % Eigene F&E & Geistige Urheberschaft: Sämtliche 81 Abhandlungen und 324 lokalisierten Architekturdiagramme stammen unmittelbar aus meiner eigenen Forschung (R&D), meinem nichtlinearen Systemdenken und realen Experimenten.",
       "viewFullInline": "📖 Vollständigen Text (0–100 %) aller Beiträge auf der Seite anzeigen",
       "viewCompactCards": "🗂 Kompakte Kartenansicht",
       "expandInline": "Volltext hier ausklappen ▾",
       "collapseInline": "Text einklappen ▴",
-      "pageTitle": "Eigene F&E, Forschung & Systemdenken — Iman Mansouri (74 Monographien)"
+      "pageTitle": "Eigene F&E, Forschung & Systemdenken — Iman Mansouri (81 Monographien)"
+    },
+    "power": {
+      "title": "Vernetzte KI- & System-Power — Das Gesamtökosystem",
+      "sub": "Wie UniversalSystem, GeminiLiveCoPilot v5.3.0 & alle 22 Systeme zusammenspielen — klar für Entscheider, tief für Ingenieure",
+      "intro": "Statt isolierter Einzeldemos verbinde ich ein <b>ineinandergreifendes Engineering-Ökosystem</b>: ein verifiziertes System-Rückgrat (<b>UniversalSystem</b>), einen autonomen Desktop-Sprach-/Visions-Copiloten (<b>GeminiLiveCoPilot v5.3.0</b> + <b>RapScribe-AI</b>), Enterprise-ERP & Publishing sowie 60-FPS-Echtzeit-Engines — alles unter strikter Zero-Hallucination-Verifikation.",
+      "shieldTitle": "Black-Box-Leistungsnachweis · Geistiges Eigentum & Sicherheit Geschützt",
+      "shieldDesc": "Zum Schutz proprietärer System-Architektur und Betriebssicherheit zeigt diese Seite bewusst <b>reale Fähigkeiten, Praxisbeispiele und verifizierte Benchmarks</b> — ohne interne Blueprints, private Ports, geheime Schlüssel oder kopierbare interne Verdrahtung offenzulegen.",
+      "kpis": [
+        [
+          "22 Systeme",
+          "Vernetzte KI-, Enterprise-, Web- & Echtzeit-Plattformen"
+        ],
+        [
+          "1.900+ Tests",
+          "1.543 Universal + 270 CoPilot + 87 RapScribe bestanden"
+        ],
+        [
+          "100/100",
+          "Isolierte Krisen-Resilienz-Probes (Exit 0)"
+        ],
+        [
+          "10–12 KI",
+          "Verschlüsselte Multi-Provider-Vaults + Lokales GPU-LLM"
+        ]
+      ],
+      "synergyTitle": "4-Schichten-Power-Architektur (Black-Box-Fähigkeitskarte)",
+      "synergySub": "Wie jede Ebene die anderen verstärkt — ohne interne Baupläne preiszugeben",
+      "synergy": [
+        {
+          "title": "1. System-Gehirn & Verifikationskern",
+          "badge": "UniversalSystem",
+          "systems": "Orchestrierung · Mutation-QA · Krisen-Resilienz · Observability",
+          "plain": "<b>Für alle:</b> Wie eine automatisierte Software-Fabrik mit strengstem Prüfer — kein System geht live, bevor es Last, Ausfälle und Sicherheitsprüfungen nachweisbar bestanden hat.",
+          "tech": "<b>Technisch:</b> 21 Compose-Services / 22 Container, 1.543 pytest in 144 Dateien, 198+ RCAs, 100/100 Krisen-Probes, Windows-S0/Hibernate-Recovery, k6 158,5 RPS (0 % Fehler) und HMAC-Audit-Ledger."
+        },
+        {
+          "title": "2. Live-Augen, Stimme & OS-Steuerung",
+          "badge": "CoPilot v5.3.0 + RapScribe",
+          "systems": "1440p Vision · DPAPI Multi-AI-Hub · <250 ms CUDA · Offline-LLM",
+          "plain": "<b>Für alle:</b> Ein unsichtbarer Desktop-Assistent, der Bildschirme erkennt, Meetings in unter 0,25 s übersetzt, Routineaufgaben sicher ausführt und bei Internetausfall automatisch auf Backup-KI oder Offline-GPU umschaltet.",
+          "tech": "<b>Technisch:</b> 10–12 KI-Anbieter in Windows-DPAPI-Vaults, 2-Stufen-Failover, 0-Schritt-Notstopp, 160-Stufen-Missionen, Set-of-Mark + OCR, WDA-Stealth-HUD, lokales Qwen2.5-VL-7B (1,4–1,9 s) und 0,54 ms Offline-Cache."
+        },
+        {
+          "title": "3. Enterprise-Finanzen, Publishing & E-Commerce",
+          "badge": "Mana · ZarDigit · Doc Factory · WP",
+          "systems": "Cloud-ERP (20 Sprachen) · Zitat-gesperrte Dokumente · 80-Arenen-EdTech · 3 WP-Plugins",
+          "plain": "<b>Für alle:</b> Dieselbe Ingenieursdisziplin treibt produktive Geschäftssysteme an: 20-sprachige Cloud-Buchhaltung, quellenverifizierte PDF/Word/PPTX-Berichte, adaptives Lernen und WooCommerce-Automatisierung.",
+          "tech": "<b>Technisch:</b> .NET 10 Clean Architecture + SQL Server Mandantenisolation, unveränderliche doppelte Buchführung, Next.js 15 (118 Seiten), 5-Stufen-Publishing (46,5K LOC), Zero-VPN-Proxys, SELECT FOR UPDATE und HMAC/SSRF-Brücken."
+        },
+        {
+          "title": "4. Echtzeit-Grafik, Solver & Hardware-Nähe",
+          "badge": "NeonRun · Mobile Games · MCP",
+          "systems": "Zero-GC C# · OpenXR VR · 200K-Knoten-BFS/A* · Editor-Brücke",
+          "plain": "<b>Für alle:</b> Flüssige 60-FPS-3D/VR-Spiele und Logik-Engines selbst auf günstigen Smartphones — Beleg für tiefes Verständnis bis hinunter zum CPU-Speicher.",
+          "tech": "<b>Technisch:</b> Allokationsfreie Hot-Loops (Span&lt;T&gt;), 200+ NaN/Infinity-Guards, Unity DOTS/ECS, 200.000-Knoten-BFS + A*-Routing und Compile-Gated Unity-MCP-Tooling."
+        }
+      ],
+      "scenTitle": "5 Reale Verbund-Szenarien (Einfaches Beispiel + Technisches Beispiel)",
+      "scenSub": "Wechseln Sie zwischen klarer Alltagssprache, tiefer Architektur oder der parallelen Vergleichsansicht",
+      "modeLabel": "Ansichtsmodus:",
+      "modeBoth": "👥 Dual-Ansicht (Alle + Ingenieure)",
+      "modePlain": "🌍 Für alle & Entscheider (Einfache Beispiele)",
+      "modeTech": "⚙ Für Ingenieure & Architekten (Technik-Deep-Dive)",
+      "plainBadge": "Für alle & Entscheider (Klare Sprache)",
+      "techBadge": "Für Ingenieure & CTOs (Architektur-Tiefe)",
+      "exampleLabel": "Praxisbeispiel",
+      "techExampleLabel": "Konkreter Technik-Ablauf",
+      "scenarios": [
+        {
+          "title": "Von der Idee zum belastbaren System — ohne falsche «Fertig»-Meldungen",
+          "systems": [
+            "UniversalSystem",
+            "Mutation-QA",
+            "HMAC-Audit"
+          ],
+          "plainExplain": "Viele KI-Demos brechen unter echter Last sofort zusammen. Mein Systemkern arbeitet wie ein Flugzeugwerk mit Pflichtprüfung: Nichts gilt als fertig ohne echten Belastungs- und Sicherheitsbeweis.",
+          "plainExample": "Ein Unternehmen benötigt einen neuen Finanzdienst: Das System erzeugt die Struktur, simuliert Ausfälle und Lastspitzen automatisch und gibt erst nach vollständig grünem Beleg frei.",
+          "techExplain": "Erzwingt ein Fail-Closed-Verifikationsmodell zwischen deterministischem Code und probabilistischer KI. Mutation-Tests verhindern oberflächlich grüne Schein-Tests.",
+          "techExample": "Ziel → Scaffolding → 1.543 pytest + RED→GREEN-Mutation-Checks → 100/100 Krisen-Probes → Last-Gate (k6 158,5 RPS, 0 % Fehler; 4-Worker-API 671 RPS) → HMAC-SHA256-Nachweis.",
+          "proof": "Live verifiziert: 1.543 pytest · 198+ RCAs · 100/100 Krisen-Probes (Exit 0) · 0 % Lastfehler."
+        },
+        {
+          "title": "Internationales Live-Meeting: Unsichtbarer Copilot + <250 ms Übersetzung + Bericht",
+          "systems": [
+            "GeminiLiveCoPilot v5.3.0",
+            "RapScribe-AI",
+            "Universal Doc Factory"
+          ],
+          "plainExplain": "In einem schnellen internationalen Meeting greifen drei Systeme nahtlos ineinander: Live-Übersetzung unter 0,25 Sekunden, ein im Screenshare unsichtbarer Assistent und ein sofortiger quellenverifizierter Bericht.",
+          "plainExample": "RapScribe übersetzt Fachgespräche sofort, CoPilot bleibt auf Zoom/Teams unsichtbar und blendet Kennzahlen ein; danach exportiert Doc Factory PDF, Word und PowerPoint mit belegten Quellen.",
+          "techExplain": "Entkoppelt Audio-Capture, GPU-Inferenz, 1440p-Bildvergleich und Dokumenten-Rendering über nicht-blockierende Threads und Brücken.",
+          "techExample": "WASAPI Loopback → CUDA FP16 Whisper (<250 ms) → UDP-Brücke → WDA_EXCLUDEFROMCAPTURE PyQt6 Stealth-HUD (OpenCV SSIM >75 % Token-Ersparnis) → Zitat-gesperrtes HTML→PDF/DOCX/PPTX.",
+          "proof": "Live verifiziert: <250 ms CUDA STT · 270/270 CoPilot pytest · 87/87 RapScribe pytest + 12 E2E · 46,5K LOC Doc Factory."
+        },
+        {
+          "title": "100 % Ausfallsicherheit bei Internetabbruch, Sperren & API-Limits (Online + Offline)",
+          "systems": [
+            "CoPilot v5.3.0 Hub",
+            "RapScribe Local LLM",
+            "NitroLango AI-Vault"
+          ],
+          "plainExplain": "Normale KI-Apps fallen beim ersten API-Limit oder Netzabbruch aus. Meine Plattformen besitzen eingebaute Notstrom-Schaltungen: automatischer Wechsel auf Backup-Keys, andere Anbieter oder lokale GPU-KI.",
+          "plainExample": "Fällt ein Cloud-Anbieter mitten im Auftrag aus, wechselt der Hub in Millisekunden auf ein gesundes Backup — und selbst ohne Internet arbeiten lokales LLM und Offline-Cache weiter.",
+          "techExplain": "Kombiniert DPAPI-verschlüsselte Key-Vaults, Circuit Breaker, Key-Quarantäne, SSRF-Schutz und Win32-RAM/VRAM-gesteuerte lokale Inferenz.",
+          "techExample": "DPAPI-Vault (10–12 Anbieter) → 2-Stufen-Auto-Failover → Direktroute / Zero-VPN-Proxy → Lokales Qwen2.5-VL-7B (1,43–1,88 s) + 0,54 ms Offline-LRU-Cache.",
+          "proof": "Live verifiziert: 10–12 integrierte Anbieter · 0-ms-Offline-Breaker · 0,54 ms Cache · 1,43–1,88 s lokales LLM."
+        },
+        {
+          "title": "Autonome 160-Stufen-Desktop-Workflows mit sofortiger Menschenkontrolle",
+          "systems": [
+            "GeminiLiveCoPilot v5.3.0",
+            "SafetyCage",
+            "HumanApprovalGate"
+          ],
+          "plainExplain": "Autonome Desktop-KI ist nur wertvoll, wenn sie absolut sicher bleibt: CoPilot steuert Programme visuell, fragt vor riskanten Aktionen nach und stoppt sofort, sobald Sie die Maus bewegen.",
+          "plainExample": "Sammeln von Daten über Browser und Dateien läuft selbstständig; bei Löschbefehlen greift die 1-Klick-Freigabe, und Notstopp hält in 0 Schritten an.",
+          "techExplain": "Vereint Set-of-Mark + OCR, Off-Screen-UIA-Filter, Bézier-Mausbahnen, atomares Win32-Paste und kryptografische Audit-Logs.",
+          "techExample": "1440p + Set-of-Mark [1..35] & OCR → UIA-Schutz → Atomares Win32-Paste → 160-Stufen-Checkpoints + OS-Maus-Vorrang + 0-Schritt-Stopp + HMAC-SHA256 (3.638/3.638).",
+          "proof": "Live verifiziert: QA-Audit 95/Grade A (0 Leaks) · 3.638/3.638 gültige HMAC-Kette · 4/4 Sicherheits-Mutationstests."
+        },
+        {
+          "title": "Deterministischer Geschäftskern trifft Echtzeit-Performance",
+          "systems": [
+            "Mana / Zoho ERP",
+            "ZarDigit",
+            "Auro",
+            "3 WP-Plugins",
+            "NeonRun Zero-GC"
+          ],
+          "plainExplain": "Wahre Systemkompetenz kennt die Grenze zwischen KI und harter Mathematik: Buchhaltung, Lagerbestand und 60-FPS-Physik raten niemals — KI assistiert, deterministischer Code schützt Geld und Leistung.",
+          "plainExample": "In der 20-sprachigen Buchhaltung bleibt jedes Journal unveränderlich ausgeglichen; in Auro verhindert die Quarantäne-Queue ungeprüfte Posts; in NeonRun bleiben 60 FPS stabil.",
+          "techExplain": "Klare Trennung von Deterministik und KI über .NET 10, SQL Server, PHP 8.2+, Next.js 15 und Unity 6.3 mit Mandantenisolation, Zeilensperren und Zero-GC-Loops.",
+          "techExample": "OrganizationId-Isolation + Doppelte Buchführung (.NET 10) · SELECT FOR UPDATE (53 InnoDB-Tabellen) · HMAC/SSRF-WP-Brücken · Zero-GC Span&lt;T&gt; + 200+ NaN-Guards.",
+          "proof": "Live verifiziert: 5er-ERP-Team (315 Commits, 118 Seiten, 20 Sprachen) · 3 WP-Plugins · Offizieller Aussteller Xelerate VR."
+        }
+      ],
+      "secTitle": "IP-Schutz & Sicherheitsgarantien (Defense-in-Depth)",
+      "secSub": "Wie volle Engineering-Stärke bewiesen wird, während interne Baupläne und Kundendaten geschützt bleiben",
+      "security": [
+        {
+          "t": "Null Blueprint-Lecks (Geschütztes IP)",
+          "d": "Öffentliche Darstellungen belegen Fähigkeiten, Demos und Messwerte im Black-Box-Verfahren — ohne interne Orchestrierungspläne, private Ports oder proprietäre Skripte offenzulegen."
+        },
+        {
+          "t": "Hardware-gebundene Geheimnis-Tresore",
+          "d": "API-Schlüssel liegen ausschließlich in Windows-DPAPI-Vaults oder HttpOnly-BFF-Sessions — niemals im Klartext in Logs, Git, Frontend-Bundles oder Prompts."
+        },
+        {
+          "t": "Fail-Closed & Netzwerk-Härtung",
+          "d": "78 gehärtete Firewall-Regeln, SSRF-Ausgangsfilter, 0-Schritt-Notstopp, Quarantäne-Queues und menschliche Freigabe vor destruktiven Befehlen."
+        },
+        {
+          "t": "Kryptografische Nachweisbarkeit",
+          "d": "Kritische Abläufe werden in fälschungssicheren HMAC-SHA256-Ketten (3.638/3.638 verifiziert) protokolliert."
+        }
+      ],
+      "closing": "<b>Fazit:</b> Dieses Portfolio steht für eine geschlossene Engineering-Kompetenz — Systemarchitektur, multimodale KI, Enterprise-Backends und Echtzeit-Performance unter harter Verifikation und strengem IP-Schutz."
     }
   },
   "es": {
@@ -5038,13 +5512,14 @@ const T = {
     "nav": {
       "home": "Inicio",
       "proj": "Proyectos (22)",
-      "monographs": "Mi I+D e Investigación (74)",
+      "monographs": "Mi I+D e Investigación (81)",
       "sys": "Fábrica IA y Sistemas",
       "multimodal": "IA Multimodal",
       "gate": "Puerta de Verificación",
       "neon": "Neon Run",
       "honors": "Premios y Títulos",
-      "videos": "Videos (26)"
+      "videos": "Videos (26)",
+      "power": "Poder Unificado IA"
     },
     "hero": {
       "name": "Iman Mansouri",
@@ -5105,7 +5580,7 @@ const T = {
         },
         {
           "t": "4. Motores de Juego, Física y Rendimiento Zero-GC",
-          "d": "Juegos 3D y 2D optimizados para mantener 60 FPS estables incluso en móviles económicos. Implementado con bucles Zero-GC vía Span<T>/Memory<T>, compilación Burst / IL2CPP ARM64, caché de shaders y 222 guardas contra NaN/Infinity."
+          "d": "Juegos 3D y 2D optimizados para mantener 60 FPS estables incluso en móviles económicos. Implementado con bucles Zero-GC vía Span&lt;T&gt;/Memory<T>, compilación Burst / IL2CPP ARM64, caché de shaders y 222 guardas contra NaN/Infinity."
         }
       ]
     },
@@ -6609,16 +7084,16 @@ const T = {
     "footer": "Iman Mansouri — Arquitecto de Sistemas e Ingeniero de IA Multimodal",
     "monographs": {
       "title": "Monografías de I+D Propia — Nacidas de Mi Investigación, Mente Sistémica y Experimentación",
-      "sub": "74 tratados íntegros (de 0 a 100) surgidos directamente de la investigación y desarrollo (I+D) independiente, el pensamiento original y la práctica arquitectónica de Iman Mansouri",
+      "sub": "81 tratados íntegros (de 0 a 100) surgidos directamente de la investigación y desarrollo (I+D) independiente, el pensamiento original y la práctica arquitectónica de Iman Mansouri",
       "chips": [
-        "74 Tratados Íntegros de I+D Propia",
-        "296 Diagramas Arquitectónicos Localizados",
+        "81 Tratados Íntegros de I+D Propia",
+        "324 Diagramas Arquitectónicos Localizados",
         "Arquitectura de Sistemas, IA, Cibernética y Cognición",
         "100 % Investigación Personal y Mente Original"
       ],
-      "searchPlaceholder": "Búsqueda en tiempo real en 74 monografías de I+D propia, arquitecturas, diagramas y etiquetas...",
+      "searchPlaceholder": "Búsqueda en tiempo real en 81 monografías de I+D propia, arquitecturas, diagramas y etiquetas...",
       "clearSearch": "Borrar",
-      "filterAll": "Todas (74)",
+      "filterAll": "Todas (81)",
       "filterAI": "IA y Modelos de Lenguaje",
       "filterSys": "Arquitectura de Sistemas e Infraestructura",
       "filterSci": "Filosofía de la Inteligencia y Ciencia",
@@ -6636,14 +7111,171 @@ const T = {
       "clickToEnlarge": "Clic para ampliar en pantalla completa",
       "tagsLabel": "Etiquetas Especializadas",
       "noResults": "No se encontraron monografías que coincidan con la búsqueda.",
-      "allCount": "Total 74 Monografías de I+D Propia",
+      "allCount": "Total 81 Monografías de I+D Propia",
       "showingCount": "Mostrando %1 de %2 tratados de I+D",
-      "originBanner": "🧠 100 % Autoría e I+D Propia: Cada uno de los 74 tratados y 296 diagramas arquitectónicos proviene directamente de mi propia investigación independiente (R&D), mi mente analítico-sistémica y experimentación real.",
+      "originBanner": "🧠 100 % Autoría e I+D Propia: Cada uno de los 81 tratados y 324 diagramas arquitectónicos proviene directamente de mi propia investigación independiente (R&D), mi mente analítico-sistémica y experimentación real.",
       "viewFullInline": "📖 Mostrar Texto Completo (0 a 100 %) de Todo en Página",
       "viewCompactCards": "🗂 Vista Compacta de Tarjetas",
       "expandInline": "Desplegar Texto Completo Aquí ▾",
       "collapseInline": "Contraer Texto ▴",
-      "pageTitle": "I+D Propia, Investigación y Mente Sistémica — Iman Mansouri (74 Monografías)"
+      "pageTitle": "I+D Propia, Investigación y Mente Sistémica — Iman Mansouri (81 Monografías)"
+    },
+    "power": {
+      "title": "Poder Unificado de IA y Sistemas — Ecosistema Combinado",
+      "sub": "Cómo UniversalSystem, GeminiLiveCoPilot v5.3.0 y los 22 sistemas trabajan juntos — claro para todos, profundo para ingenieros",
+      "intro": "En lugar de demos sueltas, mi ventaja es un <b>ecosistema de ingeniería interconectado</b>: una columna vertebral de automatización verificada (<b>UniversalSystem</b>), un copiloto de escritorio de voz/visión en vivo (<b>GeminiLiveCoPilot v5.3.0</b> + <b>RapScribe-AI</b>), suites ERP/publicación y motores de 60 FPS — todo regido por verificación estricta Cero Alucinaciones.",
+      "shieldTitle": "Demostración Black-Box · Propiedad Intelectual y Seguridad Protegidas",
+      "shieldDesc": "Para proteger la propiedad intelectual y la seguridad operativa, esta página muestra <b>capacidades reales, ejemplos completos y métricas verificadas</b> sin revelar planos privados de orquestación, puertos internos, claves ni cableado interno copiable.",
+      "kpis": [
+        [
+          "22 Sistemas",
+          "Ecosistema conectado de IA, ERP, Web y Tiempo Real"
+        ],
+        [
+          "1.900+ Tests",
+          "1.543 Universal + 270 CoPilot + 87 RapScribe aprobados"
+        ],
+        [
+          "100/100",
+          "Sondas Aisladas de Resiliencia ante Crisis (Exit 0)"
+        ],
+        [
+          "10–12 IA",
+          "Bóvedas Multi-Proveedor Cifradas + LLM Local GPU"
+        ]
+      ],
+      "synergyTitle": "Arquitectura de 4 Anillos de Poder (Mapa Black-Box)",
+      "synergySub": "Cómo cada capa multiplica a las demás sin exponer planos internos",
+      "synergy": [
+        {
+          "title": "1. Cerebro de Sistemas y Núcleo de Verificación",
+          "badge": "UniversalSystem",
+          "systems": "Orquestación · Mutation QA · Resiliencia · Observabilidad",
+          "plain": "<b>Para todos:</b> Como una fábrica automatizada de software con un inspector implacable: nada sale a producción sin superar pruebas reales de carga, fallos y seguridad.",
+          "tech": "<b>Técnico:</b> 21 servicios Compose / 22 contenedores, 1.543 pytest en 144 archivos, 198+ RCAs, 100/100 sondas de crisis, recuperación Windows S0/Hibernate, k6 158,5 RPS (0 % fallos) y auditoría HMAC-SHA256."
+        },
+        {
+          "title": "2. Ojos, Voz y Manos en Vivo sobre el SO",
+          "badge": "CoPilot v5.3.0 + RapScribe",
+          "systems": "Visión 1440p · Hub DPAPI Multi-IA · <250 ms CUDA · LLM Offline",
+          "plain": "<b>Para todos:</b> Un asistente invisible en Windows que ve tu pantalla, traduce reuniones en menos de 0,25 s, automatiza tareas repetitivas con seguridad y cambia solo a IA de respaldo o modo offline si cae internet.",
+          "tech": "<b>Técnico:</b> 10–12 proveedores IA en bóvedas cifradas Windows DPAPI, failover de 2 niveles, parada en 0 pasos, misiones de 160 pasos, Set-of-Mark + OCR, HUD sigiloso WDA, Qwen2.5-VL-7B local (1,4–1,9 s) y caché offline de 0,54 ms."
+        },
+        {
+          "title": "3. Finanzas Empresariales, Publicación y Comercio",
+          "badge": "Mana · ZarDigit · Doc Factory · WP",
+          "systems": "ERP 20 Idiomas · Docs con Citas Verificadas · EdTech 80 Arenas · 3 Plugins WP",
+          "plain": "<b>Para todos:</b> La misma disciplina impulsa productos reales de negocio: contabilidad en la nube en 20 idiomas, informes PDF/Word/PowerPoint sin datos inventados, aprendizaje adaptativo y plugins WooCommerce.",
+          "tech": "<b>Técnico:</b> .NET 10 Clean Architecture + SQL Server multitenencia estricta, partida doble inmutable, Next.js 15 (118 páginas), publicación en 5 fases (46,5K LOC), proxies sin VPN, SELECT FOR UPDATE y puentes HMAC/SSRF."
+        },
+        {
+          "title": "4. Gráficos en Tiempo Real, Solvers y Hardware",
+          "badge": "NeonRun · Juegos Comerciales · MCP",
+          "systems": "C# Zero-GC · OpenXR VR · BFS 200K Nodos/A* · Puente Editor",
+          "plain": "<b>Para todos:</b> Videojuegos 3D/VR y motores de puzles que corren fluidos a 60 FPS incluso en teléfonos económicos — demostrando dominio hasta el nivel de memoria CPU.",
+          "tech": "<b>Técnico:</b> Bucles sin asignaciones GC (Span&lt;T&gt;), 200+ guardas NaN/Infinity, Unity DOTS/ECS, validador BFS de 200.000 nodos + rutas A* y puente Unity MCP con verificación de compilación."
+        }
+      ],
+      "scenTitle": "5 Escenarios Reales de Poder Combinado (Ejemplo Simple + Ejemplo Técnico)",
+      "scenSub": "Alterna entre explicación sencilla, profundidad técnica o vista dual lado a lado",
+      "modeLabel": "Modo de lectura:",
+      "modeBoth": "👥 Vista Dual (Todos + Ingenieros)",
+      "modePlain": "🌍 Para Todos y Directivos (Ejemplos Claros)",
+      "modeTech": "⚙ Para Ingenieros y Arquitectos (Profundidad Técnica)",
+      "plainBadge": "Para Todos y Directivos (Lenguaje Claro)",
+      "techBadge": "Para Ingenieros y CTOs (Profundidad Arquitectónica)",
+      "exampleLabel": "Ejemplo Real",
+      "techExampleLabel": "Flujo Técnico Concreto",
+      "scenarios": [
+        {
+          "title": "De Idea Inicial a Software Probado Bajo Carga — Sin Falsos «Listo»",
+          "systems": [
+            "UniversalSystem",
+            "Mutation QA",
+            "Auditoría HMAC"
+          ],
+          "plainExplain": "La mayoría de las demos de IA fallan al recibir tráfico real. Mi plataforma funciona como una fábrica aeronáutica con inspección obligatoria: nada se aprueba sin evidencia real bajo estrés.",
+          "plainExample": "Cuando una empresa pide un nuevo módulo de facturación, el sistema genera la base, simula fallos y alta demanda automáticamente y solo libera tras comprobar cero fugas y cero errores.",
+          "techExplain": "Impone un contrato Fail-Closed separando infraestructura determinista de generación probabilística de IA, con pruebas de mutación RED→GREEN contra falsos positivos.",
+          "techExample": "Objetivo → Scaffolding → 1.543 pytest + Mutación RED→GREEN → 100/100 Sondas de Crisis → Carga (k6 158,5 RPS, 0 % fallos; API 4 workers 671 RPS) → Registro HMAC-SHA256.",
+          "proof": "Verificado en vivo: 1.543 pytest · 198+ RCAs · 100/100 sondas de crisis (exit 0) · 0 % fallos bajo carga."
+        },
+        {
+          "title": "Reunión Internacional en Vivo: Copiloto Invisible + Traducción <250 ms + Informe",
+          "systems": [
+            "GeminiLiveCoPilot v5.3.0",
+            "RapScribe-AI",
+            "Universal Doc Factory"
+          ],
+          "plainExplain": "En una reunión ejecutiva rápida en inglés o alemán, tres sistemas trabajan en equipo: traducción instantánea en menos de 0,25 s, asistente invisible al compartir pantalla e informe final verificado.",
+          "plainExample": "RapScribe traduce en vivo el audio técnico; CoPilot permanece invisible en Zoom/Meet mostrando datos clave; al terminar, Doc Factory genera PDF, Word y PowerPoint con citas reales.",
+          "techExplain": "Desacopla captura de audio, inferencia GPU, diferenciación de pantalla 1440p y publicación documental en hilos no bloqueantes.",
+          "techExample": "WASAPI Loopback → CUDA FP16 Whisper (<250 ms) → Puente UDP → HUD sigiloso WDA_EXCLUDEFROMCAPTURE PyQt6 (OpenCV SSIM >75 % ahorro) → Publicación bloqueada por citas HTML→PDF/DOCX/PPTX.",
+          "proof": "Verificado en vivo: <250 ms CUDA STT · 270/270 CoPilot pytest · 87/87 RapScribe pytest + 12 E2E · 46,5K LOC Doc Factory."
+        },
+        {
+          "title": "Supervivencia 100 % ante Cortes de Internet, Bloqueos y Límites API (Online + Offline)",
+          "systems": [
+            "Hub CoPilot v5.3.0",
+            "LLM Local RapScribe",
+            "Bóveda NitroLango"
+          ],
+          "plainExplain": "Las apps comunes de IA se detienen al primer bloqueo o límite. Mis plataformas llevan generadores de respaldo integrados: rotan automáticamente a otra clave, otro proveedor o un modelo local en tu GPU.",
+          "plainExample": "Si la IA principal agota su cuota a mitad de una tarea, el hub cambia en milisegundos sin cortes; y si se cae internet por completo, el modelo local y la caché offline siguen operando.",
+          "techExplain": "Combina bóvedas cifradas DPAPI, cortacircuitos por clave, protección SSRF y activación de inferencia local guiada por telemetría RAM/VRAM.",
+          "techExample": "Bóveda DPAPI (10–12 proveedores) → Failover de 2 niveles → Ruta directa / Proxy sin VPN → Qwen2.5-VL-7B local (1,43–1,88 s) + caché LRU offline 0,54 ms.",
+          "proof": "Verificado en vivo: 10–12 proveedores · breaker offline 0 ms · caché 0,54 ms · respuesta local 1,43–1,88 s."
+        },
+        {
+          "title": "Flujos Autónomos de 160 Pasos en Escritorio con Control Humano Instantáneo",
+          "systems": [
+            "GeminiLiveCoPilot v5.3.0",
+            "SafetyCage",
+            "HumanApprovalGate"
+          ],
+          "plainExplain": "La automatización de escritorio solo sirve si es totalmente segura: CoPilot opera aplicaciones visualmente, pide permiso ante acciones destructivas y cede el control en cuanto mueves el ratón.",
+          "plainExample": "Recopila datos entre pestañas y archivos sin detenerse; ante cualquier borrado salta la aprobación en 1 clic, y la parada de emergencia frena en 0 pasos.",
+          "techExplain": "Integra Set-of-Mark + OCR, filtrado UIA fuera de pantalla, trayectorias Bézier, pegado atómico Win32 y auditoría criptográfica.",
+          "techExample": "1440p + Set-of-Mark [1..35] y OCR → Guardia UIA → Pegado Atómico Win32 → Misiones de 160 pasos con puntos de control + cesión pasiva + parada 0 pasos + HMAC-SHA256 (3.638/3.638).",
+          "proof": "Verificado en vivo: Auditoría QA 95/Grade A (0 fugas) · 3.638/3.638 cadena HMAC · 4/4 controles de mutación."
+        },
+        {
+          "title": "Núcleo Empresarial Determinista Unido a Ingeniería de Tiempo Real",
+          "systems": [
+            "Mana / Zoho ERP",
+            "ZarDigit",
+            "Auro",
+            "3 Plugins WP",
+            "NeonRun Zero-GC"
+          ],
+          "plainExplain": "El verdadero poder técnico consiste en saber dónde va la IA y dónde manda la matemática exacta: contabilidad, inventarios y física a 60 FPS nunca improvisan.",
+          "plainExample": "En contabilidad de 20 idiomas cada asiento queda equilibrado e inmutable; en Auro la Cola de Cuarentena frena publicaciones sin revisión; en NeonRun los 60 FPS no caen.",
+          "techExplain": "Mantiene fronteras explícitas entre núcleo determinista e IA probabilística en .NET 10, SQL Server, PHP 8.2+, Next.js 15 y Unity 6.3.",
+          "techExample": "Aislamiento OrganizationId + Partida Doble (.NET 10) · SELECT FOR UPDATE (53 tablas InnoDB) · Puentes HMAC/SSRF WooCommerce · Bucles Zero-GC Span&lt;T&gt; + 200+ guardas NaN.",
+          "proof": "Verificado en vivo: Equipo ERP de 5 personas (315 commits, 118 páginas, 20 idiomas) · 3 plugins WP · Expositor Xelerate VR."
+        }
+      ],
+      "secTitle": "Confidencialidad de Propiedad Intelectual y Seguridad en Profundidad",
+      "secSub": "Cómo demostrar máxima capacidad de ingeniería manteniendo cerrados los planos privados y activos del cliente",
+      "security": [
+        {
+          "t": "Cero Exposición de Planos Internos (IP Protegida)",
+          "d": "Las vistas públicas muestran capacidades black-box, demos vivas y benchmarks empíricos sin revelar topologías privadas, puertos internos ni recetas propietarias."
+        },
+        {
+          "t": "Aislamiento Criptográfico de Credenciales",
+          "d": "Las claves viven solo en bóvedas Windows DPAPI o sesiones HttpOnly BFF; jamás en texto plano en logs, Git, frontend ni prompts."
+        },
+        {
+          "t": "Ejecución Fail-Closed y Bloqueo de Red",
+          "d": "78 reglas de firewall endurecidas, guardas SSRF, parada de emergencia en 0 pasos, Colas de Cuarentena y aprobación humana obligatoria."
+        },
+        {
+          "t": "Auditoría Criptográfica Inmutable",
+          "d": "Cada flujo crítico se encadena en registros HMAC-SHA256 verificables (3.638/3.638 válidos) garantizando trazabilidad total."
+        }
+      ],
+      "closing": "<b>En resumen:</b> Este portafolio refleja una capacidad de ingeniería unificada: arquitectura de sistemas, IA multimodal autónoma, backends empresariales y rendimiento en tiempo real bajo verificación estricta y máxima protección de IP."
     }
   }
 };
